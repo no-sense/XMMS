@@ -10,7 +10,7 @@ DIST_SUBDIRS = libxmms xmms Output Input Effect General Visualization wmxmms po
 
 bin_SCRIPTS = xmms-config
 
-EXTRA_DIST = bootstrap xmms.spec xmms.spec.in FAQ xmms.m4 \
+EXTRA_DIST = bootstrap xmms.spec xmms.spec.in LICENSE README.md xmms.m4 doc/manual.txt \
 	debian/changelog debian/control debian/copyright debian/rules \
 	debian/source/format debian/xmms.install debian/xmms-dev.install \
 	debian/libxmms.install debian/xmms.docs
