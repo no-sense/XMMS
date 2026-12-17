@@ -1,0 +1,22 @@
+#!/usr/bin/make -f
+# Debian packaging for XMMS.  Built with "make deb" from the top level.
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- --disable-esd --disable-mod
+
+override_dh_auto_install:
+	dh_auto_install
+	# Plugins are loaded with dlopen; libtool archives are not needed
+	find debian/tmp -name '*.la' -delete
+	install -D -m 644 xmms/xmms.desktop debian/tmp/usr/share/applications/xmms.desktop
+	install -D -m 644 xmms/xmms_mini.xpm debian/tmp/usr/share/pixmaps/xmms_mini.xpm
+	install -D -m 644 xmms/xmms_48.xpm debian/tmp/usr/share/pixmaps/xmms_48.xpm
+	install -D -m 644 xmms/xmms_logo.xpm debian/tmp/usr/share/pixmaps/xmms_logo.xpm
+
+override_dh_missing:
+	dh_missing --fail-missing

@@ -1,0 +1,5373 @@
+# Copyright (C) 1999 Free Software Foundation, Inc.
+# Roger Kovacs <rkovacs@khujandcomptech.dyn.tj>, 2001
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xmms 1.2.4\n"
+"Report-Msgid-Bugs-To: http://bugs.xmms.org\n"
+"POT-Creation-Date: 2026-12-11 13:06+0100\n"
+"PO-Revision-Date: 2003-02-22 20:15+0500\n"
+"Last-Translator: Dilshod Marupov <dma165@hotmail.com>\n"
+"Language-Team: Tajik\n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 0.9.6\n"
+
+#: Effect/echo_plugin/echo.c:47
+#, c-format
+msgid "Echo Plugin %s"
+msgstr "Даровардани Акси Садои %s"
+
+#: Effect/echo_plugin/gui.c:8
+msgid ""
+"Echo Plugin\n"
+"By Johan Levin 1999.\n"
+"\n"
+"Surround echo by Carl van Schaik 1999"
+msgstr ""
+"Даровардани Акси Садо\n"
+"Бо Johan Levin 1999.\n"
+"\n"
+"Акси Садои атроф бо Carl van Schaik 1999"
+
+#: Effect/echo_plugin/gui.c:24
+msgid "About Echo Plugin"
+msgstr "Дар бораи Даровардани Акси Садо"
+
+#: Effect/echo_plugin/gui.c:25 Effect/echo_plugin/gui.c:144
+#: Effect/stereo_plugin/stereo.c:69 Effect/stereo_plugin/stereo.c:145
+#: Effect/surround/surround.c:484 Effect/surround/surround.c:672
+#: Effect/voice/about.c:36 General/ir/about.c:54 General/ir/configure.c:303
+#: General/ir/configure.c:481 General/joystick/about.c:37
+#: General/joystick/configure.c:293 General/song_change/song_change.c:309
+#: Input/cdaudio/configure.c:727 Input/ffmpeg/configure.c:279
+#: Input/ffmpeg/configure.c:647 Input/mod/plugin.c:124 Input/mod/plugin.c:713
+#: Input/tonegen/tonegen.c:55 Output/OSS/about.c:47 Output/OSS/configure.c:353
+#: Output/disk_writer/disk_writer.c:912 Output/esd/about.c:46
+#: Output/esd/configure.c:214 Output/pipewire/pipewire.c:103
+#: Output/pipewire/pipewire.c:259 Output/pulse/pulse.c:107
+#: Output/pulse/pulse.c:323 Output/solaris/about.c:26
+#: Output/solaris/configure.c:291 Output/sun/about.c:38
+#: Output/sun/configure.c:605 Output/alsa/about.c:48
+#: Output/alsa/configure.c:463 Visualization/blur_scope/config.c:110
+#: Visualization/opengl_spectrum/configure.c:87 libxmms/util.c:95
+#: xmms/equalizer.c:1650 xmms/equalizer.c:1670 xmms/equalizer.c:1737
+#: xmms/equalizer.c:1759 xmms/equalizer.c:2061 xmms/input.c:219
+#: xmms/main.c:3662 xmms/playlistwin.c:953 xmms/playlistwin.c:1078
+#: xmms/playlistwin.c:1734 xmms/playlistwin.c:1798 xmms/prefswin.c:513
+#: xmms/prefswin.c:1482 xmms/util.c:639 xmms/util.c:1026
+msgid "Ok"
+msgstr "Ok"
+
+#: Effect/echo_plugin/gui.c:84
+msgid "Configure Echo"
+msgstr "Танзимдарории Акси Садо"
+
+#: Effect/echo_plugin/gui.c:97
+msgid "Delay: (ms)"
+msgstr "Андармонӣ: (мс)"
+
+#: Effect/echo_plugin/gui.c:102
+msgid "Feedback: (%)"
+msgstr "Бозгашт: (%)"
+
+#: Effect/echo_plugin/gui.c:107
+msgid "Volume: (%)"
+msgstr "Баландӣ: (%)"
+
+#: Effect/echo_plugin/gui.c:130
+msgid "Surround echo"
+msgstr "Акси Садои атроф"
+
+#: Effect/echo_plugin/gui.c:152 Effect/stereo_plugin/stereo.c:154
+#: Effect/surround/surround.c:678 General/ir/configure.c:310
+#: General/ir/configure.c:488 General/joystick/configure.c:300
+#: General/song_change/song_change.c:315 Input/cdaudio/configure.c:736
+#: Input/ffmpeg/configure.c:652 Input/mod/plugin.c:720
+#: Output/OSS/configure.c:359 Output/disk_writer/disk_writer.c:919
+#: Output/esd/configure.c:221 Output/pipewire/pipewire.c:264
+#: Output/pulse/pulse.c:328 Output/solaris/configure.c:303
+#: Output/sun/configure.c:613 Output/alsa/configure.c:469
+#: Visualization/blur_scope/config.c:117
+#: Visualization/opengl_spectrum/configure.c:93 xmms/equalizer.c:1651
+#: xmms/equalizer.c:1671 xmms/equalizer.c:1738 xmms/equalizer.c:1760
+#: xmms/equalizer.c:2065 xmms/main.c:1468 xmms/playlistwin.c:1017
+#: xmms/playlistwin.c:1211 xmms/playlistwin.c:1799 xmms/prefswin.c:1486
+#: xmms/util.c:659 xmms/util.c:1025
+msgid "Cancel"
+msgstr "Бекор кардан"
+
+#: Effect/echo_plugin/gui.c:159 Effect/stereo_plugin/stereo.c:161
+#: Effect/surround/surround.c:683 General/joystick/configure.c:306
+#: Output/solaris/configure.c:298 xmms/equalizer.c:2071 xmms/prefswin.c:1490
+msgid "Apply"
+msgstr "Татбиқ кардан"
+
+#: Effect/stereo_plugin/stereo.c:30
+msgid ""
+"Extra Stereo Plugin\n"
+"\n"
+"By Johan Levin 1999."
+msgstr ""
+"Даровардани Экстра Стерео\n"
+"\n"
+"Бо Johan Levin 1999."
+
+#: Effect/stereo_plugin/stereo.c:42
+#, c-format
+msgid "Extra Stereo Plugin %s"
+msgstr "Даровардани Экстра Стерео %s"
+
+#: Effect/stereo_plugin/stereo.c:68
+msgid "About Extra Stereo Plugin"
+msgstr "Дар бораи Даровардани Экстра Стерео"
+
+#: Effect/stereo_plugin/stereo.c:122
+msgid "Configure Extra Stereo"
+msgstr "Танзимдарории Экстра Стерео"
+
+#: Effect/stereo_plugin/stereo.c:124
+msgid "Effect intensity:"
+msgstr "Шиддатнокии натиҷа:"
+
+#: Effect/surround/surround.c:161
+#, fuzzy, c-format
+msgid "Surround Plugin %s"
+msgstr "Даровардани Хуруҷии eSound %s"
+
+#: Effect/surround/surround.c:473
+#, fuzzy
+msgid "About Surround Plugin"
+msgstr "Дар бораи Даровардани ESounD"
+
+#: Effect/surround/surround.c:474
+msgid ""
+"Surround plugin\n"
+"By Eric Koldeweij 2026\n"
+"\n"
+"Spreads stereo over 3.0, 4.0, 5.0, 5.1, 6.1 or 7.1\n"
+"speakers: the front speakers play the stereo\n"
+"channels, the centre both, the left surround\n"
+"speakers the left and the right surround speakers\n"
+"the right channel; the LFE channel gets both,\n"
+"optionally low-pass filtered.\n"
+"Works on stereo audio only, mono and surround input are\n"
+"passed unchanged."
+msgstr ""
+
+#: Effect/surround/surround.c:593
+#, fuzzy
+msgid "Surround Configuration"
+msgstr "Танзимдарории MikMod"
+
+#: Effect/surround/surround.c:603
+msgid "Speakers:"
+msgstr ""
+
+#: Effect/surround/surround.c:604
+msgid "Layout:"
+msgstr ""
+
+#: Effect/surround/surround.c:614
+msgid "The surround setup to emulate."
+msgstr ""
+
+#: Effect/surround/surround.c:618
+msgid "Centre level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:621
+msgid "Level of the centre channel,No effect on the 4.0 layout."
+msgstr ""
+
+#: Effect/surround/surround.c:625
+#, fuzzy
+msgid "Surround level (%):"
+msgstr "Акси Садои атроф"
+
+#: Effect/surround/surround.c:628
+msgid "Level of the surround channels"
+msgstr ""
+
+#: Effect/surround/surround.c:631
+#, fuzzy
+msgid "Surround delay (ms):"
+msgstr "Акси Садои атроф"
+
+#: Effect/surround/surround.c:635
+msgid ""
+"Delays the surround channels to make the sound seem to come from the front. "
+"50ms maximum.\n"
+"0 = off, 10-20 ms is typical."
+msgstr ""
+
+#: Effect/surround/surround.c:642
+msgid "LFE (subwoofer):"
+msgstr ""
+
+#: Effect/surround/surround.c:643
+msgid "LFE level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:646
+msgid "Level of the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:649
+#, fuzzy
+msgid "Low-pass filter"
+msgstr "Пурбокунии файлҳо"
+
+#: Effect/surround/surround.c:652
+msgid "Only send low frequencies to the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:655
+msgid "Cutoff frequency (Hz):"
+msgstr ""
+
+#: Effect/surround/surround.c:659
+msgid "Cutoff frequency of the low-pass filter in Hz "
+msgstr ""
+
+#: Effect/voice/about.c:32
+msgid "About Voice Removal Plugin"
+msgstr "Дар бораи Даровардани Хориҷи Овоз"
+
+#: Effect/voice/about.c:33
+msgid ""
+"XMMS Voice Removal Plugin\n"
+"\n"
+"A simple voice removal plugin by Anders Carlsson <andersca@gnu.org>"
+msgstr ""
+"Даровардани Хориҷи Овози XMMS\n"
+"\n"
+"Оддӣ даровардани хориҷи овоз, бо Anders Carlsson <andersca@gnu.org>"
+
+#: Effect/voice/voice.c:31
+#, c-format
+msgid "Voice removal plugin %s"
+msgstr "Даровардани хориҷи овози %s"
+
+#: General/ir/about.c:30 xmms/prefswin.c:1049 xmms/prefswin.c:1083
+#: xmms/prefswin.c:1151 xmms/prefswin.c:1206 xmms/prefswin.c:1266
+msgid "About"
+msgstr "Дар бораи"
+
+#: General/ir/about.c:38
+msgid "XMMS IRman Plugin:"
+msgstr "Даровардани XMMS IRman:"
+
+#: General/ir/about.c:44
+msgid ""
+"Created by Charles Sielski <stray@teklabs.net>\n"
+"Control XMMS with your TV / VCR / Stereo remote \n"
+"IRman page - http://www.evation.com/irman/"
+msgstr ""
+"Charles Sielski <stray@teklabs.net> офаридааст\n"
+"XMMS-ро бо дурдасти TV / VCR / Стереои худ идора кунед\n"
+"Саҳифаи IRman - http://www.evation.com/irman/"
+
+#: General/ir/configure.c:27 xmms/main.c:3057 xmms/util.c:955
+msgid "Play"
+msgstr "Навозиш"
+
+#: General/ir/configure.c:27 General/joystick/configure.c:25 xmms/main.c:3059
+msgid "Stop"
+msgstr "Ист"
+
+#: General/ir/configure.c:27 xmms/main.c:3058
+msgid "Pause"
+msgstr "Таваққуф"
+
+#: General/ir/configure.c:28
+msgid "Prev"
+msgstr "Пешина"
+
+#: General/ir/configure.c:28 xmms/main.c:3060
+msgid "Next"
+msgstr "Оянда"
+
+#: General/ir/configure.c:28
+msgid "Vol +"
+msgstr "Баландӣ +"
+
+#: General/ir/configure.c:29
+msgid "Seek -5s"
+msgstr "5с Қафо"
+
+#: General/ir/configure.c:29
+msgid "Seek +5s"
+msgstr "5с Пеш"
+
+#: General/ir/configure.c:29
+msgid "Vol -"
+msgstr "Баландӣ -"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:27 xmms/main.c:2968
+msgid "Shuffle"
+msgstr "Омехта"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:28 xmms/main.c:2967
+msgid "Repeat"
+msgstr "Такрор"
+
+#: General/ir/configure.c:30 xmms/playlistwin.c:316 xmms/prefswin.c:1411
+msgid "Playlist"
+msgstr "Рӯйхати суруд"
+
+#: General/ir/configure.c:31
+msgid "+100"
+msgstr "+100"
+
+#: General/ir/configure.c:35
+msgid "0"
+msgstr "0"
+
+#: General/ir/configure.c:35
+msgid "1"
+msgstr "1"
+
+#: General/ir/configure.c:35
+msgid "2"
+msgstr "2"
+
+#: General/ir/configure.c:35
+msgid "3"
+msgstr "3"
+
+#: General/ir/configure.c:35
+msgid "4"
+msgstr "4"
+
+#: General/ir/configure.c:36
+msgid "5"
+msgstr "5"
+
+#: General/ir/configure.c:36
+msgid "6"
+msgstr "6"
+
+#: General/ir/configure.c:36
+msgid "7"
+msgstr "7"
+
+#: General/ir/configure.c:36
+msgid "8"
+msgstr "8"
+
+#: General/ir/configure.c:36
+msgid "9"
+msgstr "9"
+
+#: General/ir/configure.c:210
+#, c-format
+msgid "`%s' Button Setup"
+msgstr "Омодасозии Дагмаи `%s'"
+
+#: General/ir/configure.c:220
+msgid "Enter code or use remote"
+msgstr "Рамз гузоред ё дурдаст истифода баред"
+
+#: General/ir/configure.c:358
+msgid "XMMS IRman Configuration"
+msgstr "Танзимдарории XMMS IRman"
+
+#: General/ir/configure.c:372 Input/cdaudio/configure.c:457
+#: Input/cdaudio/configure.c:465 Output/pipewire/pipewire.c:229
+#: Output/pulse/pulse.c:297
+msgid "Device:"
+msgstr "Дастгоҳ:"
+
+#: General/ir/configure.c:381
+msgid "Device: "
+msgstr "Дастгоҳ: "
+
+#: General/ir/configure.c:391
+msgid "IR code length: "
+msgstr "Дарозии рамзи IR: "
+
+#: General/ir/configure.c:404
+msgid "Controls:"
+msgstr "Идораҳо:"
+
+#: General/ir/configure.c:444
+msgid "Playlists:"
+msgstr "Рӯйхати сурудҳо:"
+
+#: General/ir/configure.c:473 Input/ffmpeg/configure.c:521
+msgid "General"
+msgstr "Умумӣ"
+
+#: General/ir/ir.c:50
+#, c-format
+msgid "IRman Control %s"
+msgstr "Идоракунии IRman %s"
+
+#: General/ir/ir.c:208
+#, c-format
+msgid "unable to open port `%s' (%s)\n"
+msgstr "Номумкин кушодани бандари `%s' (%s)\n"
+
+#: General/joystick/about.c:30
+msgid "About Joystick Driver"
+msgstr "Дар бораи Ҷойстик Гардон"
+
+#: General/joystick/about.c:31
+msgid ""
+"Joystick Control Plugin\n"
+"\n"
+"Created by Tim Ferguson <timf@dgs.monash.edu.au>.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"5+ button support by Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"Control XMMS with one or two joysticks.\n"
+msgstr ""
+"Даровардани Идораи Ҷойстик\n"
+"\n"
+"Tim Ferguson <timf@dgs.monash.edu.au> офаридааст.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"5+ дагма бо дастгирии Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"XMMS-ро бо як ё ду ҷойстик идора кунед.\n"
+
+#: General/joystick/configure.c:25
+msgid "Play/Pause"
+msgstr "Навозиш/Таваққуф"
+
+#: General/joystick/configure.c:25
+msgid "Next Track"
+msgstr "Суруди Оянда"
+
+#: General/joystick/configure.c:25
+msgid "Prev Track"
+msgstr "Суруди Пешина"
+
+#: General/joystick/configure.c:26
+msgid "Fwd 5 tracks"
+msgstr "5 Суруд пеш"
+
+#: General/joystick/configure.c:26
+msgid "Back 5 tracks"
+msgstr "5 Суруд пушт"
+
+#: General/joystick/configure.c:26
+msgid "Volume Up"
+msgstr "Баландтар"
+
+#: General/joystick/configure.c:27
+msgid "Volume Down"
+msgstr "Пасттар"
+
+#: General/joystick/configure.c:27
+msgid "Forward 5s"
+msgstr "5 сон пеш"
+
+#: General/joystick/configure.c:27
+msgid "Rewind 5s"
+msgstr "5 сон пушт"
+
+#: General/joystick/configure.c:28
+msgid "Alternate"
+msgstr "Алтернативӣ"
+
+#: General/joystick/configure.c:28
+msgid "Nothing"
+msgstr "Ҳеҷчиз"
+
+#: General/joystick/configure.c:103
+msgid "XMMS Joystick Configuration"
+msgstr "Танзимдарории Ҷойстики XMMS"
+
+#: General/joystick/configure.c:127
+msgid "Devices:"
+msgstr "Дастгоҳҳо:"
+
+#: General/joystick/configure.c:137
+msgid "Joystick 1:"
+msgstr "Ҷойстики 1:"
+
+#: General/joystick/configure.c:149
+msgid "Joystick 2:"
+msgstr "Ҷойстики 2:"
+
+#: General/joystick/configure.c:161
+msgid "Sensitivity (10-32767):"
+msgstr "Ҳассосият (10-32767):"
+
+#: General/joystick/configure.c:192
+msgid "Directionals:"
+msgstr "Равияҳо:"
+
+#: General/joystick/configure.c:224
+msgid "Directionals (alternate):"
+msgstr "Равияҳо (тағир):"
+
+#: General/joystick/configure.c:256
+msgid "Buttons:"
+msgstr "Дагмаҳо:"
+
+#: General/joystick/configure.c:267
+#, c-format
+msgid "Button %d:"
+msgstr "Дагмаи %d:"
+
+#: General/joystick/joy.c:59
+#, c-format
+msgid "Joystick Control %s"
+msgstr "Идораи Ҷойстики %s"
+
+#: General/joystick/joy.c:169
+msgid "Joystick Control"
+msgstr "Идораи Ҷойстик"
+
+#: General/joystick/joy.c:247 General/joystick/joy.c:323
+msgid ""
+"\n"
+"Joystick Control: error reading"
+msgstr ""
+"\n"
+"Идораи Ҷойстик: хатогии хондан"
+
+#: General/song_change/song_change.c:46
+#, c-format
+msgid "Song Change %s"
+msgstr "Ивази Суруди %s"
+
+#: General/song_change/song_change.c:132 xmms/prefswin.c:504
+msgid "Warning"
+msgstr "Огоҳӣ"
+
+#: General/song_change/song_change.c:143
+msgid ""
+"Filename and song title tags should be inside double quotes (\").  Not doing "
+"so might be a security risk.  Continue anyway?"
+msgstr ""
+
+#: General/song_change/song_change.c:156 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "Yes"
+msgstr "Ҳа"
+
+#: General/song_change/song_change.c:166 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "No"
+msgstr "Не"
+
+#: General/song_change/song_change.c:234
+msgid "Song Change Configuration"
+msgstr "Танзимдарории Ивази Суруд"
+
+#: General/song_change/song_change.c:241
+msgid "Song change"
+msgstr "Ивази Суруд"
+
+#: General/song_change/song_change.c:247
+msgid "Playlist end"
+msgstr "Охири Рӯйхати суруд"
+
+#: General/song_change/song_change.c:254
+#, c-format
+msgid ""
+"Shell-command to run when xmms changes song.  It can optionally include the "
+"string %%s which will be replaced by the new song title."
+msgstr ""
+"Ҷилд-фармони корандозӣ ҳангоми ивази суруди xmms. Ин метавонад интихобан "
+"сатри %%s дарбар гирад, кадоме, ки бо номи суруди нав иваз мешад."
+
+#: General/song_change/song_change.c:267 General/song_change/song_change.c:291
+msgid "Command:"
+msgstr "Фармон:"
+
+#: General/song_change/song_change.c:281
+msgid "Shell-command to run when xmms reaches the end of the playlist."
+msgstr "Ҷилд-фармони корандозӣ ҳангоми xmms то ба охири рӯхати суруд мерасад."
+
+#: Input/cdaudio/cdaudio.c:163
+#, c-format
+msgid "CD Audio Player %s"
+msgstr "Навозандаи Аудио CD %s"
+
+#: Input/cdaudio/cdaudio.c:851 Input/cdaudio/cdaudio.c:861
+#, c-format
+msgid "CD Audio Track %02u"
+msgstr "Суруди Аудио CD %02u"
+
+#: Input/cdaudio/cddb.c:883 xmms/about.c:356 xmms/equalizer.c:1817
+#: xmms/equalizer.c:1833 xmms/input.c:447 xmms/main.c:1895 xmms/skinwin.c:125
+#: xmms/util.c:949
+msgid "Close"
+msgstr "Пӯшидан"
+
+#: Input/cdaudio/cdinfo.c:158 Input/cdaudio/cdinfo.c:159
+#: Input/cdaudio/cdinfo.c:160
+msgid "(unknown)"
+msgstr "(номаълум)"
+
+#: Input/cdaudio/configure.c:235 Input/cdaudio/configure.c:251
+#: Input/cdaudio/configure.c:624
+#, c-format
+msgid "Drive %d"
+msgstr "Гардони %d"
+
+#: Input/cdaudio/configure.c:305
+#, c-format
+msgid ""
+"Failed to open device %s\n"
+"Error: %s\n"
+"\n"
+msgstr ""
+"Ғалат дар кушодани дастгоҳи %s\n"
+"Хатогӣ: %s\n"
+"\n"
+
+#: Input/cdaudio/configure.c:316
+msgid ""
+"Failed to read \"Table of Contents\"\n"
+"Maybe no disc in the drive?\n"
+"\n"
+msgstr ""
+"Хондани \"Ҷадвали Таркибҳо\" нагузашт\n"
+"Мумкин дар гардон диск набошад?\n"
+"\n"
+
+#: Input/cdaudio/configure.c:322
+#, c-format
+msgid ""
+"Device %s OK.\n"
+"Disc has %d tracks"
+msgstr ""
+"Дастгоҳи %s OK.\n"
+"Диск суруди %d дорад"
+
+#: Input/cdaudio/configure.c:340
+#, c-format
+msgid " (%d data tracks)"
+msgstr " (сурудҳои маълумотдор %d)"
+
+#: Input/cdaudio/configure.c:344
+#, fuzzy, c-format
+msgid ""
+"\n"
+"Total length: %d:%.2d\n"
+msgstr ""
+"\n"
+"Ҳамагӣ дарозӣ: %d:%d\n"
+"\n"
+
+#: Input/cdaudio/configure.c:352
+msgid "Digital audio extraction not tested as the disc has no audio tracks\n"
+msgstr ""
+
+#: Input/cdaudio/configure.c:377
+msgid ""
+"Digital audio extraction test: OK\n"
+"\n"
+msgstr ""
+
+#: Input/cdaudio/configure.c:383
+#, c-format
+msgid ""
+"Digital audio extraction test failed: %s\n"
+"\n"
+msgstr ""
+
+#: Input/cdaudio/configure.c:399
+#, c-format
+msgid ""
+"Failed to check directory %s\n"
+"Error: %s"
+msgstr ""
+"Ғалат дар тафтиши феҳристи %s\n"
+"Хатогӣ: %s"
+
+#: Input/cdaudio/configure.c:408
+#, fuzzy, c-format
+msgid "Error: %s exists, but is not a directory"
+msgstr "Хатогӣ: %s вуҷудаст, лекин ин феҳрист не"
+
+#: Input/cdaudio/configure.c:413
+#, c-format
+msgid "Directory %s OK."
+msgstr "Феҳристи %s OK."
+
+#: Input/cdaudio/configure.c:474
+msgid "Directory:"
+msgstr "Феҳрист:"
+
+#: Input/cdaudio/configure.c:483
+#, fuzzy
+msgid "Play mode:"
+msgstr "/Навозиши файлҳо"
+
+#: Input/cdaudio/configure.c:489
+msgid "Analog"
+msgstr ""
+
+#: Input/cdaudio/configure.c:493
+msgid "Digital audio extraction"
+msgstr ""
+
+#: Input/cdaudio/configure.c:503
+msgid "Volume control:"
+msgstr "Идораи Баландӣ:"
+
+#: Input/cdaudio/configure.c:509
+msgid "No mixer"
+msgstr "Омезанда нест"
+
+#: Input/cdaudio/configure.c:512
+#, fuzzy
+msgid "CD-ROM drive"
+msgstr "CDROM гардон"
+
+#: Input/cdaudio/configure.c:515
+msgid "OSS mixer"
+msgstr "OSS Омезанда"
+
+#: Input/cdaudio/configure.c:548
+msgid "Check drive..."
+msgstr "Тафтиши гардон..."
+
+#: Input/cdaudio/configure.c:554
+msgid "Remove drive"
+msgstr "Хориҷи гардон"
+
+#: Input/cdaudio/configure.c:600
+msgid "CD Audio Player Configuration"
+msgstr "Танзимдарории Аудио CD Навозанда"
+
+#: Input/cdaudio/configure.c:635
+msgid "Add drive"
+msgstr "Иловаи гардон"
+
+#: Input/cdaudio/configure.c:646
+msgid "Device"
+msgstr "Дастгоҳ"
+
+#: Input/cdaudio/configure.c:655
+msgid "CDDB:"
+msgstr "CDDB:"
+
+#: Input/cdaudio/configure.c:666
+msgid "Use CDDB"
+msgstr "CDDB истифода баред"
+
+#: Input/cdaudio/configure.c:670
+msgid "Show network window"
+msgstr "Тирезаи шабака нишон диҳед"
+
+#: Input/cdaudio/configure.c:680
+msgid "CDDB server:"
+msgstr "CDDB хидматгор:"
+
+#: Input/cdaudio/configure.c:691
+msgid "Track names:"
+msgstr "Номҳои суруд:"
+
+#: Input/cdaudio/configure.c:697 Input/ffmpeg/configure.c:526
+msgid "Override generic titles"
+msgstr "Умумӣ сарлавҳаҳро рад кунед"
+
+#: Input/cdaudio/configure.c:710
+msgid "Name format:"
+msgstr "Андозакунии ном:"
+
+#: Input/cdaudio/configure.c:720
+msgid "CD Info"
+msgstr "Ахбороти CD"
+
+#: Input/ffmpeg/configure.c:269
+#, c-format
+msgid ""
+"XMMS FFmpeg driver\n"
+"\n"
+"Plays the audio formats of FFmpeg (libavformat %s, libavcodec %s)\n"
+"that the other input plugins don't handle: AAC, ALAC, AC-3, Opus,\n"
+"Musepack, Monkey's Audio, WMA, RealAudio, VQF, WavPack and more.\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"Author: Eric Koldeweij (eric@no-sense.net)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:279
+#, fuzzy
+msgid "About FFmpeg Input Plugin"
+msgstr "Дароварданҳои Дохила"
+
+#: Input/ffmpeg/configure.c:418 Output/OSS/configure.c:309
+#: Output/esd/configure.c:169 Output/pipewire/pipewire.c:239
+#: Output/pulse/pulse.c:306 Output/solaris/configure.c:256
+#: Output/sun/configure.c:285
+msgid "Buffering:"
+msgstr "Миёнгирӣ:"
+
+#: Input/ffmpeg/configure.c:422
+msgid "Buffer size (kb):"
+msgstr "Андозаи миёнгир (кб):"
+
+#: Input/ffmpeg/configure.c:425 Output/OSS/configure.c:330
+#: Output/esd/configure.c:196 Output/solaris/configure.c:277
+#: Output/sun/configure.c:316
+msgid "Pre-buffer (percent):"
+msgstr "Пешмиёнгир (фоиз):"
+
+#: Input/ffmpeg/configure.c:428
+msgid "Proxy:"
+msgstr "Ноиб:"
+
+#: Input/ffmpeg/configure.c:429
+msgid "Use proxy"
+msgstr "Ноиб истифода баред"
+
+#: Input/ffmpeg/configure.c:439 Output/esd/configure.c:111
+#: Output/esd/configure.c:142
+msgid "Host:"
+msgstr "Хидматгор:"
+
+#: Input/ffmpeg/configure.c:443 Output/esd/configure.c:151
+msgid "Port:"
+msgstr "Бандар:"
+
+#: Input/ffmpeg/configure.c:445
+msgid "Use authentication"
+msgstr "Аслӣ истифода баред"
+
+#: Input/ffmpeg/configure.c:455
+msgid "Username:"
+msgstr "Номи корванд:"
+
+#: Input/ffmpeg/configure.c:459
+msgid "Password:"
+msgstr "Гузарвожа:"
+
+#: Input/ffmpeg/configure.c:468
+msgid "Save stream to disk:"
+msgstr "Ҷараёнро ба диск нигоҳ доред:"
+
+#: Input/ffmpeg/configure.c:469
+msgid "Save stream to disk"
+msgstr "Ҷараёнро ба диск нигоҳ доред"
+
+#: Input/ffmpeg/configure.c:472
+msgid ""
+"The stream is saved as received, named after the station or the URL, with "
+"the extension of its format"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:479
+#, fuzzy
+msgid "Select directory"
+msgstr "Феҳрист интихоб кунед барои илова:"
+
+#: Input/ffmpeg/configure.c:483 Output/disk_writer/disk_writer.c:864
+msgid "Path:"
+msgstr "Роҳ:"
+
+#: Input/ffmpeg/configure.c:488
+#, fuzzy
+msgid "Stream titles:"
+msgstr "Ҷараёнро ба диск нигоҳ доред:"
+
+#: Input/ffmpeg/configure.c:489
+#, fuzzy
+msgid "Show SHOUTcast/Icecast stream titles"
+msgstr "Ҷараёнии сарлавҳаи SHOUT/Icecast даргиронед"
+
+#: Input/ffmpeg/configure.c:508
+#, fuzzy
+msgid "FFmpeg Configuration"
+msgstr "Танзимдарории MikMod"
+
+#: Input/ffmpeg/configure.c:522
+msgid "Streaming"
+msgstr "Ҷараёнкунӣ"
+
+#: Input/ffmpeg/configure.c:525 Input/ffmpeg/ffmpeg.c:1833
+msgid "Title:"
+msgstr "Сарлавҳа:"
+
+#: Input/ffmpeg/configure.c:536 xmms/prefswin.c:1463
+msgid "Title format:"
+msgstr "Андозаи сарлавҳа:"
+
+#: Input/ffmpeg/configure.c:546
+#, fuzzy
+msgid "ReplayGain:"
+msgstr "ReplayGain"
+
+#: Input/ffmpeg/configure.c:547
+msgid "Use ReplayGain information from the tags"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:550
+msgid ""
+"REPLAYGAIN_* tags, Opus R128 gain tags and the gain fields in Musepack "
+"headers"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:562
+msgid "Gain:"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:565
+#, fuzzy
+msgid "Track"
+msgstr "Суруди Оянда"
+
+#: Input/ffmpeg/configure.c:567 libxmms/titlestring.c:318
+msgid "Album"
+msgstr "Албом"
+
+#: Input/ffmpeg/configure.c:571
+msgid "Falls back to the album gain if a file has no track gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:573
+msgid "Falls back to the track gain if a file has no album gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:579
+msgid "Preamp (dB):"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:585
+msgid ""
+"Added to the ReplayGain value; files without ReplayGain tags are not changed"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:590
+msgid "Prevent clipping (uses the peak tags)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:596 Output/pipewire/pipewire.c:221
+#: Output/pulse/pulse.c:269
+#, fuzzy
+msgid "Output:"
+msgstr "Бандарҳои хуруҷӣ"
+
+#: Input/ffmpeg/configure.c:597
+msgid "Dither after ReplayGain and equalizer"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:600
+msgid ""
+"Lossless files are played at their own bit depth, lossy files at 24 bit.  "
+"When ReplayGain or the equalizer change the samples, they are dithered "
+"instead of rounded."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:607
+#, fuzzy
+msgid "Detect file type by:"
+msgstr "Муқаррари навъи файл:"
+
+#: Input/ffmpeg/configure.c:608
+msgid "Content"
+msgstr "Таркиб"
+
+#: Input/ffmpeg/configure.c:610
+msgid "Extension"
+msgstr "Васегӣ"
+
+#: Input/ffmpeg/configure.c:612
+msgid "Extension and content"
+msgstr "Васегӣ ва таркиб"
+
+#: Input/ffmpeg/configure.c:614
+msgid ""
+"Open every file added to the playlist and let FFmpeg look for an audio "
+"stream.  Finds files with any name, but adding large directories is slow.  "
+"WAV and module files are then played by FFmpeg too."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:620
+msgid ""
+"Files with a known extension are accepted by name, all other files are "
+"opened and checked."
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:166
+#, fuzzy, c-format
+msgid "FFmpeg %s input plugin"
+msgstr "Даровардани ҳосилкунӣ нест"
+
+#: Input/ffmpeg/ffmpeg.c:1701 Input/mod/plugin.c:576
+msgid "Stereo"
+msgstr "Стерео"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Joint stereo"
+msgstr "Пайваста стерео"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Dual channel"
+msgstr "Дутогӣ канал"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Single channel"
+msgstr "Яктогӣ канал"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "None"
+msgstr "Нест"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "50/15 ms"
+msgstr "50/15 мс"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "Reserved"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1705
+#, fuzzy
+msgid "CCITT J.17"
+msgstr "CCIT J.17"
+
+#: Input/ffmpeg/ffmpeg.c:1747
+#, fuzzy, c-format
+msgid ""
+"MPEG-%s Layer %d, %s\n"
+"Error protection: %s\n"
+"Copyright: %s\n"
+"Original: %s\n"
+"Emphasis: %s"
+msgstr ""
+"%s\n"
+"Муҳофизтаи хатогӣ: %s\n"
+"Ҳуқуқи муаллифӣ: %s\n"
+"Оригиналӣ: %s\n"
+"Зада: %s"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Album gain"
+msgstr "Шиддати албом:"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Track gain"
+msgstr "Шиддати суруд:"
+
+#: Input/ffmpeg/ffmpeg.c:1773
+#, c-format
+msgid ", peak %.4f"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1784
+#, fuzzy
+msgid "ReplayGain:\n"
+msgstr "ReplayGain"
+
+#: Input/ffmpeg/ffmpeg.c:1813 xmms/input.c:412
+msgid "Filename:"
+msgstr "Номи Файл:"
+
+#: Input/ffmpeg/ffmpeg.c:1826
+#, fuzzy
+msgid "Tags:"
+msgstr "ID3 Тэгҳо:"
+
+#: Input/ffmpeg/ffmpeg.c:1834
+msgid "Artist:"
+msgstr "Артист:"
+
+#: Input/ffmpeg/ffmpeg.c:1835
+msgid "Album:"
+msgstr "Албом:"
+
+#: Input/ffmpeg/ffmpeg.c:1836
+msgid "Comment:"
+msgstr "Тавзеҳ:"
+
+#: Input/ffmpeg/ffmpeg.c:1837
+msgid "Year:"
+msgstr "Сол:"
+
+#: Input/ffmpeg/ffmpeg.c:1838
+msgid "Track number:"
+msgstr "Рақами суруд:"
+
+#: Input/ffmpeg/ffmpeg.c:1839
+msgid "Genre:"
+msgstr "Жанр:"
+
+#: Input/ffmpeg/ffmpeg.c:1846
+msgid "OK"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1852
+#, fuzzy
+msgid "Stream Info:"
+msgstr "Ҷараёнкунӣ"
+
+#: Input/ffmpeg/ffmpeg.c:1881 xmms/input.c:401
+#, c-format
+msgid "File Info - %s"
+msgstr "Ахбороти Файл - %s"
+
+#: Input/ffmpeg/ffmpeg.c:1913
+#, c-format
+msgid "Format: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1915
+#, c-format
+msgid "Codec: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1917
+#, c-format
+msgid "Channels: %d"
+msgstr "Каналҳо: %d"
+
+#: Input/ffmpeg/ffmpeg.c:1919
+#, c-format
+msgid "Bits per sample: %d"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1920
+msgid "Bits per sample: lossy"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1921
+#, c-format
+msgid "Samplerate: %d Hz"
+msgstr "Зуддии намунагирӣ: %d Hz"
+
+#: Input/ffmpeg/ffmpeg.c:1924
+#, fuzzy, c-format
+msgid "Length: %d:%02d"
+msgstr "Дарозӣ: %d:%.2d"
+
+#: Input/ffmpeg/ffmpeg.c:1927
+#, fuzzy
+msgid "File size: %"
+msgstr "Ҳаҷми файл: %d B"
+
+#: Input/ffmpeg/ffmpeg.c:1931
+#, fuzzy, c-format
+msgid "Encoder: %s"
+msgstr "Рамзкушо:"
+
+#: Input/ffmpeg/ffmpeg.c:1950
+#, fuzzy
+msgid "Bitrate: variable, average %"
+msgstr ""
+"Зуддии Бит: Ивазшаванда,\n"
+"миёна зуддии бит: %d kb/s"
+
+#: Input/ffmpeg/ffmpeg.c:1957 Input/ffmpeg/ffmpeg.c:1965
+#, fuzzy
+msgid "Bitrate: %"
+msgstr "Зуддии Бит: %d kb/s"
+
+#: Input/ffmpeg/stream.c:506
+#, c-format
+msgid "PRE-BUFFERING: %dKB/%dKB"
+msgstr "ПЕШМИЁНГИРӢ: %dKB/%dKB"
+
+#: Input/ffmpeg/stream.c:643
+#, fuzzy
+msgid "CONNECTING"
+msgstr "ПАЙВАСТШАВӢ БА %s:%d"
+
+#: Input/mod/plugin.c:87
+msgid "About mikmod plugin"
+msgstr "Дар бораи даровардани mikmod"
+
+#: Input/mod/plugin.c:114
+msgid ""
+"Mikmod Plugin\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"Ported to xmms by J. Nick Koston"
+msgstr ""
+"Даровардани Mikmod\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"J. Nick Koston ба xmms табдил кардааст"
+
+#: Input/mod/plugin.c:191
+#, c-format
+msgid "MikMod Player %s"
+msgstr "Навозандаи MikMod %s"
+
+#: Input/mod/plugin.c:442
+msgid "Couldn't load mod"
+msgstr "Модул пурбор карда нашуд"
+
+#: Input/mod/plugin.c:507
+msgid "MikMod Configuration"
+msgstr "Танзимдарории MikMod"
+
+#: Input/mod/plugin.c:532
+msgid "Resolution:"
+msgstr "Ҳал:"
+
+#: Input/mod/plugin.c:543
+msgid "16 bit"
+msgstr "16 бит"
+
+#: Input/mod/plugin.c:554
+msgid "8 bit"
+msgstr "8 бит"
+
+#: Input/mod/plugin.c:565
+msgid "Channels:"
+msgstr "Каналҳо:"
+
+#: Input/mod/plugin.c:587
+msgid "Mono"
+msgstr "Моно"
+
+#: Input/mod/plugin.c:598
+#, fuzzy
+msgid "Downsample:"
+msgstr "Зудии намунагирӣ:"
+
+#: Input/mod/plugin.c:609
+msgid "1:1 (44 kHz)"
+msgstr "1:1 (44 kHz)"
+
+#: Input/mod/plugin.c:620
+msgid "1:2 (22 kHz)"
+msgstr "1:2 (22 kHz)"
+
+#: Input/mod/plugin.c:631
+msgid "1:4 (11 kHz)"
+msgstr "1:4 (11 kHz)"
+
+#: Input/mod/plugin.c:646
+msgid "Look for hidden patterns in modules "
+msgstr "Дар модулҳо нусхаҳои пинҳонӣ ёбед "
+
+#: Input/mod/plugin.c:656
+msgid "Use surround mixing"
+msgstr "Омехтани атроф истифода баред"
+
+#: Input/mod/plugin.c:666
+msgid "Force volume fade at the end of the module"
+msgstr "Баландиро дар охири модул кам-кам паст кунед"
+
+#: Input/mod/plugin.c:676
+msgid "Use interpolation"
+msgstr "Интерполятсия"
+
+#: Input/mod/plugin.c:686
+msgid "Default panning separation"
+msgstr "Тақсимоти пешфарз"
+
+#: Input/mod/plugin.c:698
+msgid "Quality"
+msgstr "Сифат"
+
+#: Input/mod/plugin.c:703 xmms/equalizer.c:2013 xmms/equalizer.c:2049
+#: xmms/main.c:3053 xmms/prefswin.c:1285 xmms/prefswin.c:1397
+#: xmms/prefswin.c:1404
+msgid "Options"
+msgstr "Интихобҳо"
+
+#: Input/tonegen/tonegen.c:49
+msgid "About Tone Generator"
+msgstr "Дар бораи Чашмаи Оҳангӣ"
+
+#: Input/tonegen/tonegen.c:51
+#, fuzzy
+msgid ""
+"Sine tone generator by Haavard Kvaalen <havardk@xmms.org>\n"
+"Modified by Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"To use it, add a URL: tone://frequency1;frequency2;frequency3;...\n"
+"e.g. tone://2000;2005 to play a 2000Hz tone and a 2005Hz tone"
+msgstr ""
+"Чашмаи ОЉангии Синус, бо Haavard Kvaalen <havardk@xmms.org>\n"
+"Бо Daniel J. Peng <danielpeng@bigfoot.com> тағир ёфтааст\n"
+"\n"
+"Барои истифода, URL илова кунед: оҳанг://зуддӣ1;зуддӣ2;зуддӣ3;...\n"
+"ҳамчун оҳанг://2000;2005 ба навохтан 2000Hz оҳанг ва 2005Hz оҳанг"
+
+#: Input/tonegen/tonegen.c:189
+msgid "Tone Generator: "
+msgstr "Чашмаи Оҳангӣ: "
+
+#: Input/tonegen/tonegen.c:300
+#, c-format
+msgid "Tone Generator %s"
+msgstr "Чашмаи Оҳангии %s"
+
+#: Input/wav/wav.c:57
+#, c-format
+msgid "Wave Player %s"
+msgstr "Навозандаи Мавҷии %s"
+
+#: Output/OSS/OSS.c:44
+#, c-format
+msgid "OSS Driver %s"
+msgstr "OSS Гардони %s"
+
+#: Output/OSS/about.c:32
+msgid "About OSS Driver"
+msgstr "Дар бораи OSS Гардон"
+
+#: Output/OSS/about.c:33
+msgid ""
+"XMMS OSS Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"OSS Гардони XMMS\n"
+"\n"
+"Ин барнома нармафзори озод мебошад; шумо инро метавонед паҳн кунед\n"
+"ва/ё иваз намоед мувофиқи шартҳои Лисензияи Умумии Ҷамъиятии GNU,\n"
+"ки бо Фонди Озоди Нармафзор нашр шудааст (Free Software Foundation);\n"
+"ё ин, ки мувофиқи ривояти 2-ми Лисензия, ё (бо интихоби худ) ҳар\n"
+"кадом ривояти охирон.\n"
+"\n"
+"Ин барнома бо умеди фоиданок шудан паҳн карда мешавад, лекин\n"
+"БЕ ЯГОН КАФОЛАТ; то ҳатто бе кафолате, ки он БА ЯГОН МАҚСАДИ МУАЯАН\n"
+"КОРОЯМ МЕШАВАД. Барои муфассалии зиёд ба Лисензияи Умумии Ҷамъиятии\n"
+"GNU нигаред.\n"
+"\n"
+"Шумо бояд нусхаи Лисензияи Умумии Ҷамъиятии GNU-ро ҳамроҳи ин\n"
+"барнома гирифта бошед; Агар набошад, ба Фонди Озоди Нармафзор - Free\n"
+"Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA\n"
+"02111-1307, USA нависед."
+
+#: Output/OSS/configure.c:156
+#, c-format
+msgid "Default (%s)"
+msgstr "Пешфарз (%s)"
+
+#: Output/OSS/configure.c:178 Output/pipewire/pipewire.c:135
+#: Output/pulse/pulse.c:141 Output/pulse/pulse.c:281 xmms/equalizer.c:136
+#: xmms/equalizer.c:148
+msgid "Default"
+msgstr "Пешфарз"
+
+#: Output/OSS/configure.c:203
+msgid "OSS Driver configuration"
+msgstr "Танзимдарории OSS Гардон"
+
+#: Output/OSS/configure.c:217 Output/sun/configure.c:210
+#: Output/alsa/configure.c:338
+msgid "Audio device:"
+msgstr "Аудио дастгоҳ:"
+
+#: Output/OSS/configure.c:236 Output/OSS/configure.c:281
+msgid "Use alternate device:"
+msgstr "Дастгоҳи алтернативӣ истифода баред:"
+
+#: Output/OSS/configure.c:262 Output/sun/configure.c:247
+#: Output/alsa/configure.c:401
+msgid "Mixer device:"
+msgstr "Дастгоҳи омезанда:"
+
+#: Output/OSS/configure.c:307 Output/solaris/configure.c:254
+#: Output/sun/configure.c:274
+msgid "Devices"
+msgstr "Дастгоҳҳо"
+
+#: Output/OSS/configure.c:321 Output/esd/configure.c:182
+#: Output/solaris/configure.c:268 Output/sun/configure.c:298
+msgid "Buffer size (ms):"
+msgstr "Андозаи миёнгир (мс):"
+
+#: Output/OSS/configure.c:337 Output/esd/configure.c:207
+#: Output/solaris/configure.c:284 Output/sun/configure.c:330
+msgid "Buffering"
+msgstr "Миёнгирӣ"
+
+#: Output/OSS/configure.c:338
+msgid "Mixer Settings:"
+msgstr "Гузоришҳои Омезанда:"
+
+#: Output/OSS/configure.c:343
+msgid "Volume controls Master not PCM"
+msgstr "Идораи Баландӣ бо Master на бо PCM"
+
+#: Output/OSS/configure.c:346 Output/sun/configure.c:422
+msgid "Mixer"
+msgstr "Омезанда"
+
+#: Output/disk_writer/disk_writer.c:215
+#, c-format
+msgid "Disk Writer Plugin %s"
+msgstr "Даровардани Диск Нависандаи %s"
+
+#: Output/disk_writer/disk_writer.c:270
+#, c-format
+msgid ""
+"The file \"%s\" already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:274
+#, fuzzy
+msgid "Disk Writer"
+msgstr "Даровардани Диск Нависандаи %s"
+
+#: Output/disk_writer/disk_writer.c:393
+msgid ""
+"You cannot use the Disk Writer plugin\n"
+"when you're running in realtime mode."
+msgstr ""
+"Шумо Даровардани Диск Нависанда истифода бурда наметавонед\n"
+"ҳангоми коркунии xmms дар усули вақтивоқеӣ"
+
+#: Output/disk_writer/disk_writer.c:791
+msgid "Select the directory where you want to store the output files:"
+msgstr "Феҳрист интихоб кунед барои нигоҳ доштани файлҳои хуруҷӣ:"
+
+#: Output/disk_writer/disk_writer.c:853
+msgid "Disk Writer Configuration"
+msgstr "Танзимдарории Диск Нависанда"
+
+#: Output/disk_writer/disk_writer.c:879 xmms/prefswin.c:1421
+#: xmms/prefswin.c:1440
+msgid "Browse"
+msgstr "Назаркунӣ"
+
+#: Output/disk_writer/disk_writer.c:886
+msgid "Apply the active effect plugin"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:889
+msgid ""
+"Write the audio as processed by the effect plugin selected in the "
+"preferences.  Takes effect from the next song."
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:895
+msgid "Write 16-bit WAV files only"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:898
+msgid ""
+"Convert 24-bit audio to 16 bit instead of writing 24-bit WAV files.  Takes "
+"effect from the next song."
+msgstr ""
+
+#: Output/esd/about.c:31
+msgid "About ESounD Plugin"
+msgstr "Дар бораи Даровардани ESounD"
+
+#: Output/esd/about.c:32
+msgid ""
+"XMMS ESounD Plugin\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"Даровардани XMMS ESounD\n"
+"\n"
+"Ин барнома нармафзори озод мебошад; шумо инро метавонед паҳн кунед\n"
+"ва/ё иваз намоед мувофиқи шартҳои Лисензияи Умумии Ҷамъиятии GNU,\n"
+"ки бо Фонди Озоди Нармафзор нашр шудааст (Free Software Foundation);\n"
+"ё ин, ки мувофиқи ривояти 2-ми Лисензия, ё (бо интихоби худ) ҳар\n"
+"кадом ривояти охирон.\n"
+"\n"
+"Ин барнома бо умеди фоиданок шудан паҳн карда мешавад, лекин\n"
+"БЕ ЯГОН КАФОЛАТ; то ҳатто бе кафолате, ки он БА ЯГОН МАҚСАДИ МУАЯАН\n"
+"КОРОЯМ МЕШАВАД. Барои муфассалии зиёд ба Лисензияи Умумии Ҷамъиятии\n"
+"GNU нигаред.\n"
+"\n"
+"Шумо бояд нусхаи Лисензияи Умумии Ҷамъиятии GNU-ро ҳамроҳи ин\n"
+"барнома гирифта бошед; Агар набошад, ба Фонди Озоди Нармафзор - Free\n"
+"Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA\n"
+"02111-1307, USA нависед."
+
+#: Output/esd/configure.c:101
+msgid "ESD Plugin configuration"
+msgstr "Танзимдарории Даровардани ESD"
+
+#: Output/esd/configure.c:123
+msgid "Use remote host"
+msgstr "Хидматгори дурдаст истифода баред"
+
+#: Output/esd/configure.c:130
+msgid "Volume controls OSS mixer"
+msgstr "Идораи баландӣ бо омезандаи OSS идора мекунад"
+
+#: Output/esd/configure.c:167
+msgid "Server"
+msgstr "Хидматгор"
+
+#: Output/esd/esd.c:44
+#, c-format
+msgid "eSound Output Plugin %s"
+msgstr "Даровардани Хуруҷии eSound %s"
+
+#: Output/pipewire/pipewire.c:49
+#, fuzzy, c-format
+msgid "PipeWire %s output plugin"
+msgstr "Даровардани ҳосилкунӣ нест"
+
+#: Output/pipewire/pipewire.c:100
+#, fuzzy
+msgid "About PipeWire Output Plugin"
+msgstr "Даровардани Беруна"
+
+#: Output/pipewire/pipewire.c:101
+msgid ""
+"XMMS PipeWire output plugin\n"
+"\n"
+"Plays audio directly through PipeWire."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:212
+#, fuzzy
+msgid "PipeWire Configuration"
+msgstr "Танзимдарории Диск Нависанда"
+
+#: Output/pipewire/pipewire.c:234
+msgid "The PipeWire sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:245 Output/pulse/pulse.c:312
+#, fuzzy
+msgid "Buffer length (ms):"
+msgstr "Андозаи миёнгир (мс):"
+
+#: Output/pipewire/pipewire.c:250
+msgid ""
+"Audio buffered by XMMS ahead of PipeWire.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:49
+#, fuzzy, c-format
+msgid "PulseAudio %s output plugin"
+msgstr "Даровардани ҳосилкунӣ нест"
+
+#: Output/pulse/pulse.c:104
+#, fuzzy
+msgid "About PulseAudio Output Plugin"
+msgstr "Даровардани Хуруҷии eSound %s"
+
+#: Output/pulse/pulse.c:105
+msgid ""
+"PulseAudio output plugin\n"
+"\n"
+"Plays audio through a PulseAudio sound server."
+msgstr ""
+
+#: Output/pulse/pulse.c:260
+#, fuzzy
+msgid "PulseAudio Configuration"
+msgstr "Танзимдарории MikMod"
+
+#: Output/pulse/pulse.c:277
+#, fuzzy
+msgid "Server:"
+msgstr "Хидматгор"
+
+#: Output/pulse/pulse.c:289
+msgid ""
+"Leave empty to use the default server.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:302
+msgid "The PulseAudio sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/solaris/Sun.c:31
+#, c-format
+msgid "Solaris audio plugin %s"
+msgstr "Даровардани аудио Соларис %s"
+
+#: Output/solaris/about.c:22
+msgid "About Solaris Audio Driver"
+msgstr "Дар бораи Аудио Соларис Гардон"
+
+#: Output/solaris/about.c:23
+msgid ""
+"XMMS Solaris Audio Driver\n"
+"\n"
+"Written by John Riddoch (jr@scms.rgu.ac.uk)\n"
+"with help from many contributors."
+msgstr ""
+"Аудио Соларис Гардони XMMS\n"
+"\n"
+"Бо John Riddoch (jr@scms.rgu.ac.uk) навишташудааст\n"
+"бо кӯмак аз бисёр ҳамкорон."
+
+#: Output/solaris/configure.c:116
+#, c-format
+msgid "Default - %s"
+msgstr "Пешфарз - %s"
+
+#: Output/solaris/configure.c:139
+#, c-format
+msgid "Soundcard #%d - %s"
+msgstr "Картисадо #%d - %s"
+
+#: Output/solaris/configure.c:172
+msgid "Configure Solaris driver"
+msgstr "Танзимдарории Соларис гардон"
+
+#: Output/solaris/configure.c:213
+msgid "Always use AUDIODEV environment variable"
+msgstr "Ҳамеша муҳити AUDIODEV тағъирпазир истифода баред"
+
+#: Output/solaris/configure.c:219
+msgid "Output ports:"
+msgstr "Бандарҳои хуруҷӣ"
+
+#: Output/solaris/configure.c:229
+msgid "Line out"
+msgstr "Рахи баромад"
+
+#: Output/solaris/configure.c:230
+msgid "Headphones"
+msgstr "Гӯшмонак"
+
+#: Output/solaris/configure.c:231
+msgid "Internal speaker"
+msgstr "Карнайи дохила"
+
+#: Output/sun/about.c:34
+#, fuzzy
+msgid "About the Sun Driver"
+msgstr "Дар бораи OSS Гардон"
+
+#: Output/sun/about.c:35
+msgid ""
+"XMMS BSD Sun Driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"Maintainer: <vedge at csoft.org>.\n"
+msgstr ""
+
+#: Output/sun/configure.c:228
+#, fuzzy
+msgid "Audio control device:"
+msgstr "Аудио дастгоҳ:"
+
+#: Output/sun/configure.c:375
+#, fuzzy
+msgid "Volume controls device:"
+msgstr "Идораи Баландӣ:"
+
+#: Output/sun/configure.c:388
+msgid "XMMS uses mixer exclusively."
+msgstr ""
+
+#: Output/sun/configure.c:523
+msgid "Status"
+msgstr ""
+
+#: Output/sun/configure.c:584
+#, fuzzy
+msgid "Sun driver configuration"
+msgstr "Танзимдарории OSS Гардон"
+
+#: Output/sun/sun.c:51
+#, fuzzy, c-format
+msgid "BSD Sun Driver %s"
+msgstr "OSS Гардони %s"
+
+#: Output/alsa/about.c:32
+#, fuzzy
+msgid "About ALSA Driver"
+msgstr "Дар бораи OSS Гардон"
+
+#: Output/alsa/about.c:33
+#, fuzzy
+msgid ""
+"XMMS ALSA Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA.\n"
+"Author: Matthieu Sozeau (mattam@altern.org)"
+msgstr ""
+"OSS Гардони XMMS\n"
+"\n"
+"Ин барнома нармафзори озод мебошад; шумо инро метавонед паҳн кунед\n"
+"ва/ё иваз намоед мувофиқи шартҳои Лисензияи Умумии Ҷамъиятии GNU,\n"
+"ки бо Фонди Озоди Нармафзор нашр шудааст (Free Software Foundation);\n"
+"ё ин, ки мувофиқи ривояти 2-ми Лисензия, ё (бо интихоби худ) ҳар\n"
+"кадом ривояти охирон.\n"
+"\n"
+"Ин барнома бо умеди фоиданок шудан паҳн карда мешавад, лекин\n"
+"БЕ ЯГОН КАФОЛАТ; то ҳатто бе кафолате, ки он БА ЯГОН МАҚСАДИ МУАЯАН\n"
+"КОРОЯМ МЕШАВАД. Барои муфассалии зиёд ба Лисензияи Умумии Ҷамъиятии\n"
+"GNU нигаред.\n"
+"\n"
+"Шумо бояд нусхаи Лисензияи Умумии Ҷамъиятии GNU-ро ҳамроҳи ин\n"
+"барнома гирифта бошед; Агар набошад, ба Фонди Озоди Нармафзор - Free\n"
+"Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA\n"
+"02111-1307, USA нависед."
+
+#: Output/alsa/alsa.c:44
+#, fuzzy, c-format
+msgid "ALSA %s output plugin"
+msgstr "Даровардани ҳосилкунӣ нест"
+
+#: Output/alsa/configure.c:163
+#, c-format
+msgid "Card %d (not present)"
+msgstr ""
+
+#: Output/alsa/configure.c:203
+msgid "Unknown soundcard"
+msgstr ""
+
+#: Output/alsa/configure.c:259
+#, fuzzy, c-format
+msgid "Default PCM device (%s)"
+msgstr "Пешфарз (%s)"
+
+#: Output/alsa/configure.c:325
+#, fuzzy
+msgid "ALSA Driver configuration"
+msgstr "Танзимдарории OSS Гардон"
+
+#: Output/alsa/configure.c:362
+#, fuzzy
+msgid "Mixer:"
+msgstr "Омезанда"
+
+#: Output/alsa/configure.c:370
+#, fuzzy
+msgid "Use software volume control"
+msgstr "Идораи Баландӣ:"
+
+#: Output/alsa/configure.c:384
+#, fuzzy
+msgid "Mixer card:"
+msgstr "Дастгоҳи омезанда:"
+
+#: Output/alsa/configure.c:407
+#, fuzzy
+msgid "Device settings"
+msgstr "Гузоришҳои Омезанда:"
+
+#: Output/alsa/configure.c:409
+#, fuzzy
+msgid "Advanced settings:"
+msgstr "Гузоришҳои Омезанда:"
+
+#: Output/alsa/configure.c:422
+#, fuzzy
+msgid "Buffer time (ms):"
+msgstr "Андозаи миёнгир (мс):"
+
+#: Output/alsa/configure.c:436
+#, fuzzy
+msgid "Period time (ms):"
+msgstr "Андозаи миёнгир (мс):"
+
+#: Output/alsa/configure.c:450
+msgid "Mmap mode"
+msgstr ""
+
+#: Output/alsa/configure.c:456
+msgid "Advanced settings"
+msgstr ""
+
+#: Visualization/blur_scope/blur_scope.c:64
+#, c-format
+msgid "Blur Scope %s"
+msgstr "'òÁÚÍÙÔÙÊ ÏÓÃÉÌÏÓËÏÐ %s"
+
+#: Visualization/blur_scope/blur_scope.c:184
+msgid "Blur scope"
+msgstr "'òÁÚÍÙÔÙÊ ÏÓÃÉÌÏÓËÏÐ"
+
+#: Visualization/blur_scope/config.c:78
+msgid "Color Entry"
+msgstr "Дохили Ранг"
+
+#: Visualization/blur_scope/config.c:86
+#: Visualization/opengl_spectrum/configure.c:61
+msgid "Options:"
+msgstr "Интихобҳо:"
+
+#: Visualization/opengl_spectrum/configure.c:53
+msgid "OpenGL Spectrum configuration"
+msgstr "Танзимдарории Спектри OpenGL"
+
+#: Visualization/opengl_spectrum/configure.c:67
+#, fuzzy
+msgid "Full screen"
+msgstr "Усули Пурэкрании 3DFX"
+
+#: Visualization/opengl_spectrum/configure.c:70
+msgid ""
+"Show the spectrum analyzer full screen.  While it is shown, F switches "
+"between full screen and a window and Escape leaves full screen."
+msgstr ""
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:128
+#: Visualization/opengl_spectrum/opengl_spectrum.c:129
+msgid "OpenGL Spectrum analyzer"
+msgstr "Таҳлилгари Спектри OpenGL"
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:161
+#, c-format
+msgid "OpenGL Spectrum analyzer %s"
+msgstr "Таҳлилгари Спектри OpenGL %s"
+
+#: Visualization/sanalyzer/spectrum.c:66
+#, c-format
+msgid "Simple spectrum analyzer %s"
+msgstr "Таҳлилгари оддии спектри %s"
+
+#: Visualization/sanalyzer/spectrum.c:115
+msgid "Spectrum analyzer"
+msgstr "Таҳлилгари спектр"
+
+#: libxmms/dirbrowser.c:61
+#, fuzzy
+msgid "_Cancel"
+msgstr "Бекор кардан"
+
+#: libxmms/dirbrowser.c:62
+msgid "_OK"
+msgstr ""
+
+#: libxmms/titlestring.c:317
+msgid "Performer/Artist"
+msgstr "Иҷрокунанда/Артист"
+
+#: libxmms/titlestring.c:319
+msgid "Genre"
+msgstr "Жанр"
+
+#: libxmms/titlestring.c:320
+msgid "File name"
+msgstr "Номи Файл"
+
+#: libxmms/titlestring.c:321
+msgid "File path"
+msgstr "Роҳи файл"
+
+#: libxmms/titlestring.c:322
+msgid "File extension"
+msgstr "Васегии файл"
+
+#: libxmms/titlestring.c:323
+msgid "Track name"
+msgstr "Номи суруд"
+
+#: libxmms/titlestring.c:324
+msgid "Track number"
+msgstr "Рақами суруд"
+
+#: libxmms/titlestring.c:325
+msgid "Date"
+msgstr "Сана"
+
+#: libxmms/titlestring.c:326
+msgid "Year"
+msgstr "Сол"
+
+#: libxmms/titlestring.c:327
+msgid "Comment"
+msgstr "Тавзеҳ"
+
+#: libxmms/util.c:95
+msgid "Error"
+msgstr "Хато"
+
+#: wmxmms/getopt.c:676 xmms/getopt.c:676
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr "%s: интихоби `%s' норавшанаст\n"
+
+#: wmxmms/getopt.c:707 xmms/getopt.c:707
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr "%s: интихоби `--%s' далелро иҷозат намедиҳад\n"
+
+#: wmxmms/getopt.c:714 xmms/getopt.c:714
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr "%s: интихоби `%c%s' далелро иҷозат намедиҳад\n"
+
+#: wmxmms/getopt.c:736 wmxmms/getopt.c:957 xmms/getopt.c:736 xmms/getopt.c:957
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr "%s: интихоби `%s' далел талаб мекунад\n"
+
+#: wmxmms/getopt.c:774 xmms/getopt.c:774
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr "%s: интихоби нофаҳмои `--%s'\n"
+
+#: wmxmms/getopt.c:780 xmms/getopt.c:780
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr "%s: интихоби нофаҳмои `%c%s'\n"
+
+#: wmxmms/getopt.c:811 xmms/getopt.c:811
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr "%s: интихоби ғайриқонунӣ -- %c\n"
+
+#: wmxmms/getopt.c:816 xmms/getopt.c:816
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr "%s: интихоби ғалатӣ -- %c\n"
+
+#: wmxmms/getopt.c:849 wmxmms/getopt.c:1019 xmms/getopt.c:849
+#: xmms/getopt.c:1019
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr "%s: интихоб далел талаб мекунад -- %c\n"
+
+#: wmxmms/getopt.c:912 xmms/getopt.c:912
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr "%s: интихоби `-W %s' норавшанаст\n"
+
+#: wmxmms/getopt.c:937 xmms/getopt.c:937
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr "%s: интихоби `-W %s' далелро иҷозат намедиҳад\n"
+
+#: wmxmms/wmxmms.c:812
+#, c-format
+msgid "ERROR: Couldn't find %s\n"
+msgstr "ХАТОГӢ: %s ёфта нашуд\n"
+
+#: wmxmms/wmxmms.c:904
+#, c-format
+msgid ""
+"Usage: %s [options]\n"
+"\n"
+"Options:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tDisplay this text and exit.\n"
+"-g, --geometry\t\tSet the geometry (for example +20+20)\n"
+"-s, --session\t\tSet the xmms session to use (Default: 0)\n"
+"-c, --command\t\tCommand to launch xmms (Default: xmms)\n"
+"-i, --icon\t\tSet the icon to use when xmms is not running\n"
+"-n, --single\t\tOnly a single click is needed to start xmms\n"
+"-t, --title\t\tDisplay song title when mouse is in window\n"
+"-v, --version\t\tDisplay version information and exit\n"
+"\n"
+msgstr ""
+"Истифода: %s [интихобҳо]\n"
+"\n"
+"Интихобҳо:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tМатнро намоиш диҳед ва бароед.\n"
+"-g, --geometry\t\tГеометрия гузоред (масалан +20+20)\n"
+"-s, --session\t\tСессияи xmms гузоред барои истифода (Пешфарз: 0)\n"
+"-c, --command\t\tФармон барои сар додани xmms (Пешфарз: xmms)\n"
+"-i, --icon\t\tБарои истифода тасвир гузоред вақти корнакардани xmms\n"
+"-n, --single\t\tТанҳо як қарс лозим барои сар кардани xmms\n"
+"-t, --title\t\tСарлавҳаи суруд намоиш диҳед ҳангоми муш дар тирезааст\n"
+"-v, --version\t\tАхбороти ривоят намоиш диҳед ва бароед\n"
+"\n"
+
+#: xmms/about.c:29
+msgid "Main Programming:"
+msgstr "Барномасозии Асосӣ:"
+
+#: xmms/about.c:30
+msgid "Peter Alm"
+msgstr "Peter Alm"
+
+#: xmms/about.c:32
+msgid "Additional Programming:"
+msgstr "Барномасозии Иловагӣ:"
+
+#: xmms/about.c:34 xmms/about.c:179
+msgid "Haavard Kvaalen"
+msgstr "Haavard Kvaalen"
+
+#: xmms/about.c:35
+msgid "Derrik Pates"
+msgstr "Derik Pates"
+
+#: xmms/about.c:37
+msgid "With Additional Help:"
+msgstr "Бо Ёрии Иловагӣ:"
+
+#: xmms/about.c:38
+msgid "Tony Arcieri"
+msgstr ""
+
+#: xmms/about.c:39
+msgid "Sean Atkinson"
+msgstr "Sean Atkison"
+
+#: xmms/about.c:40 xmms/about.c:134
+msgid "Jorn Baayen"
+msgstr "Jorn Baayen"
+
+#: xmms/about.c:41
+msgid "James M. Cape"
+msgstr "James M. Cape"
+
+#: xmms/about.c:42
+msgid "Anders Carlsson (effect plugins)"
+msgstr "Anders Carlsson (дароварданҳои натиҷа)"
+
+#: xmms/about.c:43
+msgid "Chun-Chung Chen (xfont patch)"
+msgstr "Chun-Chung Chen (дарбеҳи xfont)"
+
+#: xmms/about.c:44
+msgid "Tim Ferguson (joystick plugin)"
+msgstr "Tim Ferguson (даровардани ҷойстик)"
+
+#: xmms/about.c:45
+msgid "Ben Gertzfield"
+msgstr "Ben Gertzfield"
+
+#: xmms/about.c:46
+msgid "Vesa Halttunen"
+msgstr "Vesa Halttunen"
+
+#: xmms/about.c:47
+msgid "Logan Hanks"
+msgstr "Logan Hanks"
+
+#: xmms/about.c:48
+msgid "Eric L. Hernes (FreeBSD patches)"
+msgstr "Erci L. Hernes (дарбеҳҳои FreeBSD)"
+
+#: xmms/about.c:49
+msgid "Ville Herva"
+msgstr "Ville Herva"
+
+#: xmms/about.c:50
+msgid "higway (MMX)"
+msgstr "higway (MMX)"
+
+#: xmms/about.c:51
+#, fuzzy
+msgid "Michael Hipp and others (original MPG123 engine)"
+msgstr "Michael Hipp ва дигарҳо (Муҳаррики MPG123)"
+
+#: xmms/about.c:53
+msgid "Olle Hallnas (compiling fixes)"
+msgstr "Olle Hallnas (ҷамъкунии масъалаҳо)"
+
+#: xmms/about.c:54
+msgid "David Jacoby"
+msgstr "David Jacoby"
+
+#: xmms/about.c:55
+msgid "Osamu Kayasono (3DNow!/MMX)"
+msgstr "Osamu Kayasono (3DNow!/MMX)"
+
+#: xmms/about.c:56
+msgid "Lyle B Kempler"
+msgstr "Lyle B Kempler"
+
+#: xmms/about.c:57
+msgid "J. Nick Koston (MikMod plugin)"
+msgstr "J. Nick Koston (Даровардани MikMod)"
+
+#: xmms/about.c:58
+msgid "Aaron Lehmann"
+msgstr "Aaron Lehmann"
+
+#: xmms/about.c:59
+msgid "Johan Levin (echo + stereo plugin)"
+msgstr "Johan Levin (акси садо + даровардани стерео)"
+
+#: xmms/about.c:60
+msgid "Eric Lindvall"
+msgstr "Eric Lindvall"
+
+#: xmms/about.c:61 xmms/about.c:152
+msgid "Colin Marquardt"
+msgstr "Colin Marquardt"
+
+#: xmms/about.c:62
+msgid "Willem Monsuwe"
+msgstr "Willem Monsuwe"
+
+#: xmms/about.c:63
+msgid "Gian-Carlo Pascutto"
+msgstr ""
+
+#: xmms/about.c:64
+msgid "John Riddoch (Solaris plugin)"
+msgstr "John Riddoch (Даровардани Соларис)"
+
+#: xmms/about.c:65
+msgid "Josip Rodin"
+msgstr "Josip Rodin"
+
+#: xmms/about.c:66
+msgid "Pablo Saratxaga (i18n)"
+msgstr "Pablo Saratxaga (i18n)"
+
+#: xmms/about.c:67
+msgid "Carl van Schaik (pro logic plugin)"
+msgstr "Carl van Schaik (даровардани pro logic)"
+
+#: xmms/about.c:69
+msgid "Joerg Schuler"
+msgstr "Joerg Schuler"
+
+#: xmms/about.c:70
+msgid "Charles Sielski (irman plugin)"
+msgstr "Charles Sielski (даровардани irman)"
+
+#: xmms/about.c:71 xmms/about.c:180
+msgid "Espen Skoglund"
+msgstr "Espen Skoglund"
+
+#: xmms/about.c:72
+msgid "Matthieu Sozeau (ALSA plugin)"
+msgstr ""
+
+#: xmms/about.c:73
+msgid "Kimura Takuhiro (3DNow!)"
+msgstr "Kimura Takuhiro (3DNow!)"
+
+#: xmms/about.c:74
+msgid "Zinx Verituse"
+msgstr "Zinx Verituse"
+
+#: xmms/about.c:75
+msgid "Ryan Weaver (RPMs among other things)"
+msgstr "Ryan Weaver (RPM-ҳо ва дигар чизҳо)"
+
+#: xmms/about.c:76
+msgid "Chris Wilson"
+msgstr "Chris Wilson"
+
+#: xmms/about.c:77
+msgid "Dave Yearke"
+msgstr "Dave Yearke"
+
+#: xmms/about.c:78
+msgid "Stephan K. Zitz"
+msgstr "Stephan K. Zitz"
+
+#: xmms/about.c:80
+msgid "Default skin:"
+msgstr "Пӯсти пешфарз:"
+
+#: xmms/about.c:81
+msgid "Leonard \"Blayde\" Tan"
+msgstr "Leonard \"Blayde\" Tan"
+
+#: xmms/about.c:82
+msgid "Robin Sylvestre (Equalizer and Playlist)"
+msgstr "Robin Sylvestre (Баробарсоз ва Рӯйхати суруд)"
+
+#: xmms/about.c:83
+#, fuzzy
+msgid "Thomas Nilsson (New titles and cleanups)"
+msgstr "Thomas Nilsson (Сарлавҳаҳои нав ва тозакуниҳо)"
+
+#: xmms/about.c:85
+msgid "Homepage and Graphics:"
+msgstr "Саҳифаи хонагӣ ва Графикҳо:"
+
+#: xmms/about.c:86 xmms/about.c:204
+msgid "Thomas Nilsson"
+msgstr "Thomas Nilsson"
+
+#: xmms/about.c:88
+msgid "Support and Docs:"
+msgstr "Дастгирӣ ва Ҳуҷҷатҳо:"
+
+#: xmms/about.c:90 xmms/about.c:203
+msgid "Olle Hallnas"
+msgstr "Olle Hallnas"
+
+#: xmms/about.c:96
+msgid "Afrikaans:"
+msgstr "Африкаанс:"
+
+#: xmms/about.c:98
+msgid "Schalk W. Cronje"
+msgstr "Schalk W. Cronje"
+
+#: xmms/about.c:99
+#, fuzzy
+msgid "Albanian:"
+msgstr "Шиддати албом:"
+
+#: xmms/about.c:100
+#, fuzzy
+msgid "Naim Daka"
+msgstr "Nazmi Savga"
+
+#: xmms/about.c:101
+msgid "Azerbaijani:"
+msgstr "Озарбойҷонӣ:"
+
+#: xmms/about.c:103
+msgid "Metin Amiroff"
+msgstr ""
+
+#: xmms/about.c:105
+msgid "Vasif Ismailoglu"
+msgstr "Vasif Ismailoglu"
+
+#: xmms/about.c:106
+msgid "Basque:"
+msgstr "Баскӣ:"
+
+#: xmms/about.c:108
+msgid "Inigo Salvador Azurmendi"
+msgstr ""
+
+#: xmms/about.c:109
+#, fuzzy
+msgid "Belarusian:"
+msgstr "Миёнгирӣ:"
+
+#: xmms/about.c:110
+msgid "Smaliakou Zmicer"
+msgstr ""
+
+#: xmms/about.c:111
+#, fuzzy
+msgid "Bosnian:"
+msgstr "Румынӣ:"
+
+#: xmms/about.c:113
+msgid "Amila Akagic"
+msgstr ""
+
+#: xmms/about.c:114
+msgid "Grabovica Eldin"
+msgstr ""
+
+#: xmms/about.c:114
+msgid "Vedran Ljubovic"
+msgstr ""
+
+#: xmms/about.c:115
+msgid "Brazilian Portuguese:"
+msgstr "Португалии Бразилиягӣ"
+
+#: xmms/about.c:116
+msgid "Juan Carlos Castro y Castro"
+msgstr "Juan Carlos Castro y Castro"
+
+#: xmms/about.c:117
+msgid "Bulgarian:"
+msgstr "Булғорӣ:"
+
+#: xmms/about.c:118
+msgid "Boyan Ivanov"
+msgstr ""
+
+#: xmms/about.c:118
+msgid "Yovko D. Lambrev"
+msgstr "Yovko D. Lambrev"
+
+#: xmms/about.c:119
+msgid "Catalan:"
+msgstr "Каталанӣ:"
+
+#: xmms/about.c:120
+msgid "Albert Astals Cid"
+msgstr ""
+
+#: xmms/about.c:120
+msgid "Quico Llach"
+msgstr "Quico Llach"
+
+#: xmms/about.c:120 xmms/about.c:199
+msgid "Jordi Mallach"
+msgstr "Jordi Mallach"
+
+#: xmms/about.c:121
+msgid "Chinese:"
+msgstr "Хитоӣ:"
+
+#: xmms/about.c:122
+msgid "Chun-Chung Chen"
+msgstr "Chun-Chung Chen"
+
+#: xmms/about.c:122
+msgid "Jouston Huang"
+msgstr "Jouston Huang"
+
+#: xmms/about.c:122
+msgid "Andrew Lee"
+msgstr "Andrew Lee"
+
+#: xmms/about.c:123
+msgid "Chih-Wei Huang"
+msgstr "Chih-Wei Huang"
+
+#: xmms/about.c:123
+msgid "Shiyu Tang"
+msgstr ""
+
+#: xmms/about.c:123
+msgid "Danny Zeng"
+msgstr "Danny Zeng"
+
+#: xmms/about.c:124
+msgid "Croatian:"
+msgstr "Хорватӣ:"
+
+#: xmms/about.c:125
+msgid "Vlatko Kosturjak"
+msgstr "Vlatko Kosturjak"
+
+#: xmms/about.c:125
+msgid "Vladimir Vuksan"
+msgstr "Vladimir Vuksan"
+
+#: xmms/about.c:126
+msgid "Czech:"
+msgstr "Чехӣ:"
+
+#: xmms/about.c:128
+msgid "Vladimir Marek"
+msgstr ""
+
+#: xmms/about.c:129
+msgid "Radek Vybiral"
+msgstr "Radek Vybiral"
+
+#: xmms/about.c:130
+msgid "Danish:"
+msgstr "Даниягӣ:"
+
+#: xmms/about.c:131
+msgid "Nikolaj Berg Amondsen"
+msgstr "Nikolaj Berg Amondsen"
+
+#: xmms/about.c:131
+msgid "Troels Liebe Bentsen"
+msgstr "Troels Liebe Bentsen"
+
+#: xmms/about.c:132
+msgid "Kenneth Christiansen"
+msgstr "Kenneth Christiansen"
+
+#: xmms/about.c:132
+msgid "Keld Simonsen"
+msgstr "Keld Simonsen"
+
+#: xmms/about.c:133
+msgid "Dutch:"
+msgstr "Голландӣ"
+
+#: xmms/about.c:134
+msgid "Bart Coppens"
+msgstr ""
+
+#: xmms/about.c:134
+msgid "Wilmer van der Gaast"
+msgstr "Wilmer van der Gaast"
+
+#: xmms/about.c:135
+msgid "Tom Laermans"
+msgstr "Tom Laermans"
+
+#: xmms/about.c:136
+msgid "Esperanto:"
+msgstr "Эсперанто:"
+
+#: xmms/about.c:137
+msgid "D. Dale Gulledge"
+msgstr "D. Dale Gulledge"
+
+#: xmms/about.c:138
+#, fuzzy
+msgid "Estonian:"
+msgstr "Румынӣ:"
+
+#: xmms/about.c:139
+msgid "Marek Laane"
+msgstr ""
+
+#: xmms/about.c:140
+#, fuzzy
+msgid "Finnish:"
+msgstr "Даниягӣ:"
+
+#: xmms/about.c:141
+#, fuzzy
+msgid "Thomas Backlund"
+msgstr "Thomas Nilsson"
+
+#: xmms/about.c:141
+msgid "Matias Griese"
+msgstr ""
+
+#: xmms/about.c:142
+msgid "French:"
+msgstr "Фаронсавӣ:"
+
+#: xmms/about.c:143
+msgid "Arnaud Boissinot"
+msgstr "Arnaud Boissinot"
+
+#: xmms/about.c:143
+msgid "Eric Fernandez-Bellot"
+msgstr "Eric Fernandez-Bellot"
+
+#: xmms/about.c:144
+msgid "Galician:"
+msgstr "Галисӣ"
+
+#: xmms/about.c:146
+msgid "Alberto Garcia"
+msgstr ""
+
+#: xmms/about.c:148
+msgid "David Fernandez Vaamonde"
+msgstr ""
+
+#: xmms/about.c:149
+#, fuzzy
+msgid "Georgian:"
+msgstr "Немисӣ:"
+
+#: xmms/about.c:150
+msgid "Aiet Kolkhi"
+msgstr ""
+
+#: xmms/about.c:151
+msgid "German:"
+msgstr "Немисӣ:"
+
+#: xmms/about.c:152
+msgid "Stefan Siegel"
+msgstr "Stefan Siegel"
+
+#: xmms/about.c:153
+msgid "Greek:"
+msgstr "Юнонӣ:"
+
+#: xmms/about.c:154
+msgid "Kyritsis Athanasios"
+msgstr "Kyritsis Athanasios"
+
+#: xmms/about.c:155
+msgid "Hungarian:"
+msgstr "Венгерӣ:"
+
+#: xmms/about.c:156
+msgid "Arpad Biro"
+msgstr "Arpad Biro"
+
+#: xmms/about.c:157
+msgid "Indonesian:"
+msgstr "Индонезӣ:"
+
+#: xmms/about.c:158
+msgid "Budi Rachmanto"
+msgstr "Budi Rachmanto"
+
+#: xmms/about.c:159
+msgid "Irish:"
+msgstr "Ирландӣ:"
+
+#: xmms/about.c:160
+msgid "Alastair McKinstry"
+msgstr "Alastair McKinstry"
+
+#: xmms/about.c:161
+msgid "Italian:"
+msgstr "Итолиёӣ:"
+
+#: xmms/about.c:162
+msgid "Paolo Lorenzin"
+msgstr "Paolo Lorenzin"
+
+#: xmms/about.c:162
+msgid "Daniele Pighin"
+msgstr ""
+
+#: xmms/about.c:163
+msgid "Japanese:"
+msgstr "Ҷопонӣ:"
+
+#: xmms/about.c:164
+msgid "Hiroshi Takekawa"
+msgstr "Hiroshi Takekawa"
+
+#: xmms/about.c:165
+msgid "Korean:"
+msgstr "Кореягӣ:"
+
+#: xmms/about.c:166
+msgid "Jaegeum Choe"
+msgstr "Jaegeum Choe"
+
+#: xmms/about.c:166
+msgid "Sang-Jin Hwang"
+msgstr "Sang-Jin Hwang"
+
+#: xmms/about.c:166
+msgid "Byeong-Chan Kim"
+msgstr "Byeong-Chan Kim"
+
+#: xmms/about.c:167
+msgid "Man-Yong Lee"
+msgstr "Man-Yong Lee"
+
+#: xmms/about.c:168
+msgid "Lithuanian:"
+msgstr "Литвонӣ:"
+
+#: xmms/about.c:169
+msgid "Gediminas Paulauskas"
+msgstr "Gediminas Paulauskas"
+
+#: xmms/about.c:170
+msgid "Latvian:"
+msgstr "Латвиягӣ:"
+
+#: xmms/about.c:172
+msgid "Juris Kudins"
+msgstr "Juris Kudins"
+
+#: xmms/about.c:173
+msgid "Vitauts Stochka"
+msgstr "Vitauts Stochka"
+
+#: xmms/about.c:174
+#, fuzzy
+msgid "Malay:"
+msgstr "навозиш"
+
+#: xmms/about.c:175
+msgid "Muhammad Najmi Ahmad Zabidi"
+msgstr ""
+
+#: xmms/about.c:176
+msgid "Norwegian:"
+msgstr "Норвегиягӣ:"
+
+#: xmms/about.c:178
+msgid "Andreas Bergstrom"
+msgstr ""
+
+#: xmms/about.c:179
+msgid "Terje Bjerkelia"
+msgstr "Terje Bjerkelia"
+
+#: xmms/about.c:179
+msgid "Roy-Magne Mo"
+msgstr "Roy-Magne Mo"
+
+#: xmms/about.c:181
+msgid "Polish:"
+msgstr "Полякӣ:"
+
+#: xmms/about.c:182
+msgid "Grzegorz Kowal"
+msgstr "Grzegorz Kowal"
+
+#: xmms/about.c:183
+msgid "Portuguese:"
+msgstr "Португалӣ:"
+
+#: xmms/about.c:184
+msgid "Jorge Costa"
+msgstr "Jorge Costa"
+
+#: xmms/about.c:185
+msgid "Romanian:"
+msgstr "Румынӣ:"
+
+#: xmms/about.c:186
+msgid "Florin Grad"
+msgstr "Florin Grad"
+
+#: xmms/about.c:188
+msgid "Misu Moldovan"
+msgstr ""
+
+#: xmms/about.c:189
+msgid "Russian:"
+msgstr "Русӣ:"
+
+#: xmms/about.c:190
+msgid "Valek Filippov"
+msgstr "Валек Филипов"
+
+#: xmms/about.c:190
+msgid "Alexandr P. Kovalenko"
+msgstr "Александр П. Коваленко"
+
+#: xmms/about.c:191
+msgid "Maxim Koshelev"
+msgstr "Максим Кошелев"
+
+#: xmms/about.c:191
+msgid "Aleksey Smirnov"
+msgstr "Алексей Смирнов"
+
+#: xmms/about.c:192
+msgid "Serbian:"
+msgstr "Сербӣ:"
+
+#: xmms/about.c:193
+msgid "Tomislav Jankovic"
+msgstr "Tomislav Jankovic"
+
+#: xmms/about.c:194
+msgid "Slovak:"
+msgstr "Словакӣ:"
+
+#: xmms/about.c:195
+msgid "Pavol Cvengros"
+msgstr "Pavol Cvengros"
+
+#: xmms/about.c:196
+msgid "Slovenian:"
+msgstr ""
+
+#: xmms/about.c:197
+msgid "Tadej Panjtar"
+msgstr ""
+
+#: xmms/about.c:197
+msgid "Tomas Hornocek"
+msgstr "Tomas Hornocek"
+
+#: xmms/about.c:197
+msgid "Jan Matis"
+msgstr "Jan Matis"
+
+#: xmms/about.c:198
+msgid "Spanish:"
+msgstr "Испанӣ:"
+
+#: xmms/about.c:199
+msgid "Fabian Mandelbaum"
+msgstr "Fabian Mandelbaum"
+
+#: xmms/about.c:201
+msgid "Juan Manuel Garcia Molina"
+msgstr ""
+
+#: xmms/about.c:202
+msgid "Swedish:"
+msgstr "Шведӣ:"
+
+#: xmms/about.c:203
+msgid "David Hedbor"
+msgstr "David Hedbor"
+
+#: xmms/about.c:204
+msgid "Christian Rose"
+msgstr "Садбарги Насронӣ"
+
+#: xmms/about.c:204
+msgid "Fuad Sabanovic"
+msgstr "Fuad Sabanovic"
+
+#: xmms/about.c:205
+msgid "Tajik:"
+msgstr "Тоҷикӣ:"
+
+#: xmms/about.c:206
+msgid "Roger Kovacs"
+msgstr "Роҷер Ковакс"
+
+#: xmms/about.c:206
+msgid "Dilshod Marupov"
+msgstr "Дилшод Марупов"
+
+#: xmms/about.c:207
+msgid "Thai:"
+msgstr "Таиландӣ:"
+
+#: xmms/about.c:208
+msgid "Pramote Khuwijitjaru"
+msgstr ""
+
+#: xmms/about.c:208
+msgid "Supphachoke Suntiwichaya"
+msgstr "Supphachoke Suntiwichaya"
+
+#: xmms/about.c:209
+msgid "Turkish:"
+msgstr "Туркӣ:"
+
+#: xmms/about.c:210
+msgid "Nazmi Savga"
+msgstr "Nazmi Savga"
+
+#: xmms/about.c:212
+msgid "Omer Fadil Usta"
+msgstr ""
+
+#: xmms/about.c:213
+msgid "Ukrainian:"
+msgstr "Украинӣ:"
+
+#: xmms/about.c:214
+msgid "Dmytro Koval'ov"
+msgstr "Дмитро Ковальов"
+
+#: xmms/about.c:215
+msgid "Uzbek:"
+msgstr ""
+
+#: xmms/about.c:216
+msgid "Mashrab Kuvatov"
+msgstr ""
+
+#: xmms/about.c:217
+msgid "Vietnamese:"
+msgstr "Ветнамӣ:"
+
+#: xmms/about.c:218
+msgid "Trinh Minh Thanh"
+msgstr "Trinh Minh Thanh"
+
+#: xmms/about.c:219
+msgid "Walloon:"
+msgstr "Валунӣ:"
+
+#: xmms/about.c:220
+msgid "Lucyin Mahin"
+msgstr "Lucyin Mahin"
+
+#: xmms/about.c:220
+msgid "Pablo Saratxaga"
+msgstr "Pablo Saratxaga"
+
+#: xmms/about.c:221
+msgid "Welsh:"
+msgstr ""
+
+#: xmms/about.c:222
+msgid "Rhoslyn Prys"
+msgstr ""
+
+#: xmms/about.c:299 xmms/main.c:3042
+msgid "About XMMS"
+msgstr "Дар бораи XMMS"
+
+#: xmms/about.c:328
+#, c-format
+msgid "XMMS %s - Cross platform multimedia player"
+msgstr "XMMS %s - Навозандаи бисёрмуҳити платформаи гузаранда"
+
+#: xmms/about.c:335
+#, fuzzy
+msgid "Copyright (C) 1997-2004 4Front Technologies and The XMMS Team"
+msgstr "Ҳуқуқи муаллифӣ (C) 1997-2004 4Front Technologies"
+
+#: xmms/about.c:345
+msgid "Credits"
+msgstr "Инкишоф додагон"
+
+#: xmms/about.c:350
+msgid "Translators"
+msgstr "Тарҷумонҳо"
+
+#: xmms/eq_slider.c:114
+msgid "PREAMP"
+msgstr "PREAMP"
+
+#: xmms/eq_slider.c:114
+msgid "60HZ"
+msgstr "60HZ"
+
+#: xmms/eq_slider.c:114
+msgid "170HZ"
+msgstr "170HZ"
+
+#: xmms/eq_slider.c:115
+msgid "310HZ"
+msgstr "310HZ"
+
+#: xmms/eq_slider.c:115
+msgid "600HZ"
+msgstr "600HZ"
+
+#: xmms/eq_slider.c:115
+msgid "1KHZ"
+msgstr "1KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "3KHZ"
+msgstr "3KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "6KHZ"
+msgstr "6KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "12KHZ"
+msgstr "12KHZ"
+
+#: xmms/eq_slider.c:117
+msgid "14KHZ"
+msgstr "14KHZ"
+
+#: xmms/eq_slider.c:117
+msgid "16KHZ"
+msgstr "16KHZ"
+
+#: xmms/equalizer.c:132
+#, fuzzy
+msgid "Load"
+msgstr "/Пурборкунӣ"
+
+#: xmms/equalizer.c:134 xmms/equalizer.c:146 xmms/equalizer.c:153
+#, fuzzy
+msgid "Preset"
+msgstr "Додашудаҳо"
+
+#: xmms/equalizer.c:135 xmms/equalizer.c:147 xmms/equalizer.c:154
+#, fuzzy
+msgid "Auto-load preset"
+msgstr "/Пурборкунӣ/Худпурборкуни додашуда"
+
+#: xmms/equalizer.c:138
+msgid "Zero"
+msgstr ""
+
+#: xmms/equalizer.c:140
+#, fuzzy
+msgid "From file"
+msgstr "/Пурборкунӣ/Аз файл"
+
+#: xmms/equalizer.c:141
+#, fuzzy
+msgid "From WinAMP EQF file"
+msgstr "/Пурборкунӣ/Аз файли WinAMP EQF"
+
+#: xmms/equalizer.c:142
+#, fuzzy
+msgid "Import"
+msgstr "/Воридот"
+
+#: xmms/equalizer.c:143
+#, fuzzy
+msgid "WinAMP Presets"
+msgstr "/Воридот/WinAMP Додашудаҳо"
+
+#: xmms/equalizer.c:144 xmms/playlistwin.c:1212 xmms/util.c:1026
+msgid "Save"
+msgstr "Нигоҳ доштан"
+
+#: xmms/equalizer.c:150
+#, fuzzy
+msgid "To file"
+msgstr "Пурбокунии файлҳо"
+
+#: xmms/equalizer.c:151
+#, fuzzy
+msgid "To WinAMP EQF file"
+msgstr "/Нигоҳ доштан/Ба файли WinAMP EQF"
+
+#: xmms/equalizer.c:152 xmms/equalizer.c:1816 xmms/equalizer.c:1832
+msgid "Delete"
+msgstr "Нобуд кардан"
+
+#: xmms/equalizer.c:155 xmms/equalizer.c:2001
+msgid "Configure Equalizer"
+msgstr "Танзимдарории Баробарсоз"
+
+#: xmms/equalizer.c:891
+msgid "XMMS Equalizer"
+msgstr "Баробарсози XMMS"
+
+#: xmms/equalizer.c:1577
+msgid "Presets"
+msgstr "Додашудаҳо"
+
+#: xmms/equalizer.c:1646
+msgid "Load preset"
+msgstr "Пурборкунии додашуда"
+
+#: xmms/equalizer.c:1666
+msgid "Load auto-preset"
+msgstr "Пурборкунии худдодашуда"
+
+#: xmms/equalizer.c:1702 xmms/equalizer.c:1710
+msgid "Load equalizer preset"
+msgstr "Пурборкунии баробарсози додашуда"
+
+#: xmms/equalizer.c:1721
+msgid "Import equalizer presets"
+msgstr "Воридоти додашудаҳои баробарсоз"
+
+#: xmms/equalizer.c:1733
+msgid "Save preset"
+msgstr "Нигоҳ доштани додашуда"
+
+#: xmms/equalizer.c:1755
+msgid "Save auto-preset"
+msgstr "Нигоҳ доштани худдодашуда"
+
+#: xmms/equalizer.c:1791 xmms/equalizer.c:1801
+msgid "Save equalizer preset"
+msgstr "Нигоҳ доштани баробарсози додашуда"
+
+#: xmms/equalizer.c:1812
+msgid "Delete preset"
+msgstr "Нобуд кардани додашуда"
+
+#: xmms/equalizer.c:1828
+msgid "Delete auto-preset"
+msgstr "Нобуд кардани худдодашуда"
+
+#: xmms/equalizer.c:2022
+msgid "Directory preset file:"
+msgstr "Феҳристи файли додашуда:"
+
+#: xmms/equalizer.c:2030
+msgid "File preset extension:"
+msgstr "Васегии файли додашуда:"
+
+#: xmms/equalizer.c:2037
+msgid ""
+"If \"Auto\" is enabled on the equalizer, xmms will try to load equalizer "
+"presets like this:\n"
+"1: Look for a preset file in the directory of the file we are about to "
+"play.\n"
+"2: Look for a directory preset file in the same directory.\n"
+"3: Look for a preset saved with the \"auto-load\" feature\n"
+"4: Finally, try to load the \"default\" preset"
+msgstr ""
+"Агар \"Авто\" дар баробарсоз даргиронда бошад, xmms додашудаҳои баробарсозро "
+"чунин пурбор мекунад:\n"
+"1: Ҷустуҷӯи файли додашуда дар феҳристи файле, ки мо менавозем.\n"
+"2: Ҷустуҷӯи файли феҳристи додашуда дар ҳамон феҳрист.\n"
+"3: Ҷустуҷӯи додашудаи нигоҳ дошта бо хислати \"авто-пурборкунӣ\"\n"
+"4: Оқибат, ҳаракати пуоборкунии додашудаи \"пешфарз\" кардан"
+
+#: xmms/input.c:217
+msgid "No output plugin"
+msgstr "Даровардани ҳосилкунӣ нест"
+
+#: xmms/input.c:218
+msgid "No output plugin has been selected"
+msgstr "Ягон даровардани хуруҷ интихоб нашудааст"
+
+#: xmms/input.c:432
+msgid "No input plugin recognized this file"
+msgstr "Ягон даровардани дохилкунӣ ин файлро эътироф накард"
+
+#: xmms/input.c:435
+#, c-format
+msgid "Input plugin: %s"
+msgstr "Даровардани дохила: %s"
+
+#: xmms/main.c:1417
+msgid "Jump to time"
+msgstr "Бар вақт паридан"
+
+#: xmms/main.c:1426
+msgid "Jump to:"
+msgstr "Паридан бар:"
+
+#: xmms/main.c:1442
+msgid "minutes:seconds"
+msgstr "дақиқа:сония"
+
+#: xmms/main.c:1449
+msgid "Track length:"
+msgstr "Дарозии Суруд:"
+
+#: xmms/main.c:1463 xmms/main.c:1883
+msgid "Jump"
+msgstr "Паридан"
+
+#: xmms/main.c:1540 xmms/main.c:1830
+#, fuzzy
+msgid "Queue"
+msgstr "Дар навбат"
+
+#: xmms/main.c:1545
+#, fuzzy
+msgid "Unqueue"
+msgstr "Дар навбат"
+
+#: xmms/main.c:1820
+msgid "Jump to file"
+msgstr "Бар файл паридан"
+
+#: xmms/main.c:1842
+msgid "Files"
+msgstr "Файлҳо"
+
+#: xmms/main.c:1855
+msgid "Search: "
+msgstr "Ҷустуҷӯ: "
+
+#: xmms/main.c:1984 xmms/playlistwin.c:877
+msgid "Select directory to add:"
+msgstr "Феҳрист интихоб кунед барои илова:"
+
+#: xmms/main.c:2048
+msgid "Enter location to play:"
+msgstr "Маҳал дохил кунед барои навозиш:"
+
+#: xmms/main.c:2173
+#, c-format
+msgid "SEEK TO: %d:%-2.2d/%d:%-2.2d (%d%%)"
+msgstr "ҶУСТАН БАР: %d:%-2.2d/%d:%-2.2d (%d%%)"
+
+#: xmms/main.c:2199 xmms/main.c:2550
+#, c-format
+msgid "VOLUME: %d%%"
+msgstr "БАЛАНДӢ: %d%%"
+
+#: xmms/main.c:2236 xmms/main.c:2556
+#, c-format
+msgid "BALANCE: %d%% LEFT"
+msgstr "БАЛАНС: %d%% ЧАП"
+
+#: xmms/main.c:2241 xmms/main.c:2560
+msgid "BALANCE: CENTER"
+msgstr "БАЛАНС: МАРКАЗ"
+
+#: xmms/main.c:2246 xmms/main.c:2564
+#, c-format
+msgid "BALANCE: %d%% RIGHT"
+msgstr "БАЛАНС: %d%% РОСТ"
+
+#: xmms/main.c:2383
+msgid "OPTIONS MENU"
+msgstr "МЕНЮИ ИНТИХОБҲО"
+
+#: xmms/main.c:2391
+msgid "DISABLE ALWAYS ON TOP (N/A)"
+msgstr "КУШТАН ҲАМАВАҚТ ДАР БОЛО (Ҳ/Н)"
+
+#: xmms/main.c:2395
+msgid "ENABLE ALWAYS ON TOP (N/A)"
+msgstr "ДАРГИРОНДАН ҲАМАВАҚТ ДАР БОЛО (Ҳ/Н)"
+
+#: xmms/main.c:2400
+msgid "DISABLE ALWAYS ON TOP"
+msgstr "КУШТАН ҲАМАВАҚТ ДАР БОЛО"
+
+#: xmms/main.c:2404
+msgid "ENABLE ALWAYS ON TOP"
+msgstr "ДАРГИРОНДАН ҲАМАВАҚТ ДАР БОЛО"
+
+#: xmms/main.c:2409
+msgid "FILE INFO BOX"
+msgstr "ТИРЕЗАИ АХБОРИ ФАЙЛ"
+
+#: xmms/main.c:2415
+msgid "DISABLE DOUBLESIZE"
+msgstr "КУШТАНИ ДУАНДОЗА"
+
+#: xmms/main.c:2419
+msgid "ENABLE DOUBLESIZE"
+msgstr "ДАРГИРОНДАНИ ДУАНДОЗА"
+
+#: xmms/main.c:2424
+msgid "VISUALIZATION MENU"
+msgstr "МЕНЮИ ТАҶАССУМКОРӢ"
+
+#: xmms/main.c:2963 xmms/prefswin.c:993
+msgid "Preferences"
+msgstr "Афзалиятҳо"
+
+#: xmms/main.c:2964
+#, fuzzy
+msgid "Skin Browser"
+msgstr "/Браузери Пӯст"
+
+#: xmms/main.c:2965
+#, fuzzy
+msgid "Reload skin"
+msgstr "/Азнав пурборкунии пӯст"
+
+#: xmms/main.c:2969
+#, fuzzy
+msgid "No Playlist Advance"
+msgstr "/Рӯйхати Суруди Нотараққӣ"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Elapsed"
+msgstr "/Вақти Гузашта"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Remaining"
+msgstr "/Вақти Монда"
+
+#: xmms/main.c:2976
+#, fuzzy
+msgid "Always On Top"
+msgstr "/Ҳамавақт Дар Боло"
+
+#: xmms/main.c:2977
+msgid "Show on all desktops"
+msgstr ""
+
+#: xmms/main.c:2978
+#, fuzzy
+msgid "WindowShade Mode"
+msgstr "/Усули WindowShade"
+
+#: xmms/main.c:2979
+#, fuzzy
+msgid "Playlist WindowShade Mode"
+msgstr "/Усули WindowShade Рӯхати суруд"
+
+#: xmms/main.c:2980
+#, fuzzy
+msgid "Equalizer WindowShade Mode"
+msgstr "/Усули WindowShade Баробарсоз"
+
+#: xmms/main.c:2981
+#, fuzzy
+msgid "DoubleSize"
+msgstr "/ДуАндоза"
+
+#: xmms/main.c:2982
+#, fuzzy
+msgid "Easy Move"
+msgstr "/Сабук Ҷунбондан"
+
+#: xmms/main.c:2990
+msgid "File Info"
+msgstr "Ахбороти файл"
+
+#: xmms/main.c:2991
+#, fuzzy
+msgid "Jump To File"
+msgstr "/Бар Файл Паридан"
+
+#: xmms/main.c:2992
+#, fuzzy
+msgid "Jump To Time"
+msgstr "/Бар Вақт Паридан"
+
+#: xmms/main.c:2993
+#, fuzzy
+msgid "Autoscroll Song Name"
+msgstr "/Аутоскрол Номи суруд"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Analyzer"
+msgstr "/Усули Таҳлилгар"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Scope"
+msgstr "/Усули Имконият"
+
+#: xmms/main.c:3000
+msgid "Off"
+msgstr ""
+
+#: xmms/main.c:3001 xmms/main.c:3004
+msgid "Normal"
+msgstr ""
+
+#: xmms/main.c:3001
+msgid "Fire"
+msgstr ""
+
+#: xmms/main.c:3001
+#, fuzzy
+msgid "Vertical Lines"
+msgstr "/Усули Таҳлилгар/Сатрҳои Амудӣ"
+
+#: xmms/main.c:3002
+#, fuzzy
+msgid "Lines"
+msgstr "Рахи баромад"
+
+#: xmms/main.c:3002
+msgid "Bars"
+msgstr ""
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Dot Scope"
+msgstr "/Усули Имконият/Имконият Нуқта"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Line Scope"
+msgstr "Рахи баромад"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Solid Scope"
+msgstr "/Усули Имконият/Имконият Асосдор"
+
+#: xmms/main.c:3004
+msgid "Smooth"
+msgstr ""
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Full (~50 fps)"
+msgstr "/Навсозии Зуддӣ/Пурра (~50 fps)"
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Half (~25 fps)"
+msgstr "/Навсозии Зуддӣ/Нима (~25 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Quarter (~13 fps)"
+msgstr "/Навсозии Зуддӣ/Чоряк (~13 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Eighth (~6 fps)"
+msgstr "/Навсозии Зуддӣ/Ҳаштяк (~6 fps)"
+
+#: xmms/main.c:3010
+msgid "Slowest"
+msgstr ""
+
+#: xmms/main.c:3010
+#, fuzzy
+msgid "Slow"
+msgstr "Суст Ҷем"
+
+#: xmms/main.c:3010
+msgid "Medium"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fast"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fastest"
+msgstr ""
+
+#: xmms/main.c:3014
+#, fuzzy
+msgid "Visualization Mode"
+msgstr "/Усули Таҷассумкорӣ"
+
+#: xmms/main.c:3016
+#, fuzzy
+msgid "Analyzer Mode"
+msgstr "/Усули Таҳлилгар"
+
+#: xmms/main.c:3022
+#, fuzzy
+msgid "Peaks"
+msgstr "Сол:"
+
+#: xmms/main.c:3023
+#, fuzzy
+msgid "Scope Mode"
+msgstr "/Усули Имконият"
+
+#: xmms/main.c:3025
+#, fuzzy
+msgid "WindowShade VU Mode"
+msgstr "/Усули WindowShade VU"
+
+#: xmms/main.c:3027
+#, fuzzy
+msgid "Refresh Rate"
+msgstr "/Навсозии Зуддӣ"
+
+#: xmms/main.c:3029
+#, fuzzy
+msgid "Analyzer Falloff"
+msgstr "/Ғалтиши Таҳлилгар"
+
+#: xmms/main.c:3031
+#, fuzzy
+msgid "Peaks Falloff"
+msgstr "/Ғалтиши Қуллаҳо"
+
+#: xmms/main.c:3033 xmms/prefswin.c:1234
+msgid "Visualization plugins"
+msgstr "Дароварданҳои таҷассумкорӣ"
+
+#: xmms/main.c:3044
+#, fuzzy
+msgid "Play File"
+msgstr "/Навозиши Файл"
+
+#: xmms/main.c:3045
+#, fuzzy
+msgid "Play Directory"
+msgstr "/Навозиши Феҳрист"
+
+#: xmms/main.c:3046
+#, fuzzy
+msgid "Play Location"
+msgstr "/Навозиши Маҳаллӣ"
+
+#: xmms/main.c:3047 xmms/playlistwin.c:294
+#, fuzzy
+msgid "View File Info"
+msgstr "/Назари Ахбори Файл"
+
+#: xmms/main.c:3049 xmms/prefswin.c:1426
+msgid "Main Window"
+msgstr "Тирезаи Асосӣ"
+
+#: xmms/main.c:3050
+#, fuzzy
+msgid "Playlist Editor"
+msgstr "/Таҳрири Рӯйхати Суруд"
+
+#: xmms/main.c:3051
+#, fuzzy
+msgid "Graphical EQ"
+msgstr "/EQ Графикӣ"
+
+#: xmms/main.c:3054
+#, fuzzy
+msgid "Playback"
+msgstr "/Азнав Навозиш"
+
+#: xmms/main.c:3056
+#, fuzzy
+msgid "Previous"
+msgstr "Пешина"
+
+#: xmms/main.c:3062
+#, fuzzy
+msgid "Back 5 Seconds"
+msgstr "/Азнав Навозиш/5 сония ба пушт"
+
+#: xmms/main.c:3063
+#, fuzzy
+msgid "Fwd 5 Seconds"
+msgstr "/Азнав Навозиш/5 сония ба пеш"
+
+#: xmms/main.c:3064
+#, fuzzy
+msgid "Start of List"
+msgstr "/Азнав Навозиш/Сари Рӯйхат"
+
+#: xmms/main.c:3065
+#, fuzzy
+msgid "10 Tracks Back"
+msgstr "/Азнав Навозиш/10 Суруд ба Пушт"
+
+#: xmms/main.c:3066
+#, fuzzy
+msgid "10 Tracks Fwd"
+msgstr "/Азнав Навозиш/10 Суруд ба Пеш"
+
+#: xmms/main.c:3068
+#, fuzzy
+msgid "Jump to Time"
+msgstr "Бар вақт паридан"
+
+#: xmms/main.c:3069
+#, fuzzy
+msgid "Jump to File"
+msgstr "Бар файл паридан"
+
+#: xmms/main.c:3070
+#, fuzzy
+msgid "Clear Queue"
+msgstr "/Азнав Навозиш/Таваққуф"
+
+#: xmms/main.c:3071
+#, fuzzy
+msgid "Visualization"
+msgstr "/Таҷассумкорӣ"
+
+#: xmms/main.c:3073
+#, fuzzy
+msgid "Exit"
+msgstr "/Хуруҷ"
+
+#: xmms/main.c:3657
+msgid "Couldn't open audio"
+msgstr "Аудио кушода нашуд"
+
+#: xmms/main.c:3658
+#, fuzzy
+msgid ""
+"Please check that:\n"
+"\n"
+"Your soundcard is configured properly\n"
+"You have the correct output plugin selected\n"
+"No other program is blocking the soundcard"
+msgstr ""
+"Илтимос тафтиш кунед, ки:\n"
+"\n"
+"1.Шумо даровардани хуруҷии дуруст интихоб кардед\n"
+"2.Ягон дигар барномаҳо картисадоро банд накардаанд\n"
+"3.Картисадои шумо мувофиқан танзимдарорӣ шудааст"
+
+#: xmms/main.c:3892
+#, c-format
+msgid ""
+"Usage: xmms [options] [files] ...\n"
+"\n"
+"Options:\n"
+"--------\n"
+msgstr ""
+"Истифода: xmms [хосиятҳо] [файлҳо] ...\n"
+"\n"
+"Хосиятҳо:\n"
+"--------\n"
+
+#: xmms/main.c:3897
+#, c-format
+msgid "Display this text and exit."
+msgstr "Ин матнро нишон дода ва хуруҷ шавед."
+
+#: xmms/main.c:3900
+#, c-format
+msgid "Select XMMS session (Default: 0)"
+msgstr "Интихоби сессияи XMMS (Пешфарз: 0)"
+
+#: xmms/main.c:3903
+#, c-format
+msgid "Skip backwards in playlist"
+msgstr "Ба қафо паридан дар рӯйхати суруд"
+
+#: xmms/main.c:3906
+#, c-format
+msgid "Start playing current playlist"
+msgstr "Оғози навозиши рӯйхати суруди равона"
+
+#: xmms/main.c:3909
+#, c-format
+msgid "Pause current song"
+msgstr "Таваққуфи суруди равона"
+
+#: xmms/main.c:3912
+#, c-format
+msgid "Stop current song"
+msgstr "Қарори суруди равона"
+
+#: xmms/main.c:3915
+#, c-format
+msgid "Pause if playing, play otherwise"
+msgstr "Таваққуф ҳангоми навозиш, навозиш дар дигар ҳол"
+
+#: xmms/main.c:3918
+#, c-format
+msgid "Skip forward in playlist"
+msgstr "Ба пеш паридан дар рӯйхати суруд"
+
+#: xmms/main.c:3921
+#, c-format
+msgid "Don't clear the playlist"
+msgstr "Рӯйхати сурудро тоза накунед"
+
+#: xmms/main.c:3924
+#, c-format
+msgid "Show the main window."
+msgstr "Тирезаи асосиро нишон диҳед."
+
+#: xmms/main.c:3927
+#, c-format
+msgid "Previous session ID"
+msgstr ""
+
+#: xmms/main.c:3930
+#, c-format
+msgid "Print version number and exit."
+msgstr "Чопи рақами нашр ва хуруҷ."
+
+#: xmms/main.c:4203
+#, fuzzy
+msgid ""
+"\n"
+"Segmentation fault\n"
+"\n"
+"You've probably found a bug in XMMS, sorry for that\n"
+msgstr ""
+"\n"
+"Кисматбандии вайрона\n"
+"\n"
+"Шумо шояд ки дар XMMS ғалат ёфтед, лутфан ба\n"
+"http://bugs.xmms.org зиёрат оред ва маърӯзаи ғалат пур кунед.\n"
+"\n"
+
+#: xmms/playlist.c:604
+#, c-format
+msgid "ADDING FILES: %d"
+msgstr ""
+
+#: xmms/playlistwin.c:270
+#, fuzzy
+msgid "Sort List"
+msgstr "/Мураттаби Рӯйхат"
+
+#: xmms/playlistwin.c:271 xmms/playlistwin.c:276
+#, fuzzy
+msgid "By Title"
+msgstr "Сарлавҳа"
+
+#: xmms/playlistwin.c:272 xmms/playlistwin.c:277
+#, fuzzy
+msgid "By Filename"
+msgstr "Номи Файл:"
+
+#: xmms/playlistwin.c:273 xmms/playlistwin.c:278
+#, fuzzy
+msgid "By Path + Filename"
+msgstr "/Мураттаби Рӯйхат/Бо Роҳ + Номифайл"
+
+#: xmms/playlistwin.c:274 xmms/playlistwin.c:279
+#, fuzzy
+msgid "By Date"
+msgstr "Сана"
+
+#: xmms/playlistwin.c:275
+#, fuzzy
+msgid "Sort Selection"
+msgstr "/Мураттаби Интихобот"
+
+#: xmms/playlistwin.c:281
+#, fuzzy
+msgid "Randomize List"
+msgstr "/Рӯйхати Тасодуфӣ"
+
+#: xmms/playlistwin.c:282
+#, fuzzy
+msgid "Reverse List"
+msgstr "/Чаппа кардани Рӯйхат"
+
+#: xmms/playlistwin.c:287
+#, fuzzy
+msgid "Remove Dead Files"
+msgstr "/Хориҷи Файлҳои Мурда"
+
+#: xmms/playlistwin.c:288
+#, fuzzy
+msgid "Physically Delete Files"
+msgstr "/Файлҳоро Ҷисман Нобуд кардан"
+
+#: xmms/playlistwin.c:295
+#, fuzzy
+msgid "Queue - Unqueue"
+msgstr "/Азнав Навозиш/-"
+
+#: xmms/playlistwin.c:297 xmms/util.c:954 xmms/util.c:959
+msgid "Add"
+msgstr "Илова"
+
+#: xmms/playlistwin.c:298
+#, fuzzy
+msgid "File"
+msgstr "Файлҳо"
+
+#: xmms/playlistwin.c:299
+#, fuzzy
+msgid "Directory"
+msgstr "Феҳрист:"
+
+#: xmms/playlistwin.c:300
+msgid "Url"
+msgstr ""
+
+#: xmms/playlistwin.c:301
+msgid "Cancel Adding Files"
+msgstr ""
+
+#: xmms/playlistwin.c:302
+#, fuzzy
+msgid "Remove"
+msgstr "/Хориҷ"
+
+#: xmms/playlistwin.c:303
+#, fuzzy
+msgid "Selected"
+msgstr "/Хориҷ/Интихобшуда"
+
+#: xmms/playlistwin.c:304
+msgid "Crop"
+msgstr ""
+
+#: xmms/playlistwin.c:305
+#, fuzzy
+msgid "All"
+msgstr "Алт"
+
+#: xmms/playlistwin.c:306
+msgid "Misc"
+msgstr ""
+
+#: xmms/playlistwin.c:307
+#, fuzzy
+msgid "Selection"
+msgstr "/Интихобот"
+
+#: xmms/playlistwin.c:309
+#, fuzzy
+msgid "Select All"
+msgstr "/Интихобот/Интихоби Ҳамаш"
+
+#: xmms/playlistwin.c:310
+#, fuzzy
+msgid "Select None"
+msgstr "/Интихобот"
+
+#: xmms/playlistwin.c:311
+#, fuzzy
+msgid "Invert Selection"
+msgstr "/Мураттаби Интихобот"
+
+#: xmms/playlistwin.c:313
+#, fuzzy
+msgid "Read Extended Info"
+msgstr "/Интихобот/Хондани Маълумоти Васеъ"
+
+#: xmms/playlistwin.c:315
+#, fuzzy
+msgid "Sort"
+msgstr "/Мураттаби"
+
+#: xmms/playlistwin.c:317
+#, fuzzy
+msgid "Load List"
+msgstr "Пурбокунии файлҳо"
+
+#: xmms/playlistwin.c:318
+#, fuzzy
+msgid "Save List"
+msgstr "Нигоҳ доштани рӯйхати суруд"
+
+#: xmms/playlistwin.c:319
+#, fuzzy
+msgid "New List"
+msgstr "/Рӯйхати Суруд/Рӯйхати Нав"
+
+#: xmms/playlistwin.c:850
+msgid "Enter URL to add:"
+msgstr "URL гузоред барои иловаи:"
+
+#: xmms/playlistwin.c:938
+msgid "Unable to write playlist!"
+msgstr "Навиштани рӯйхати суруд номумкин!"
+
+#: xmms/playlistwin.c:941
+#, c-format
+msgid "Error writing playlist \"%s\": %s"
+msgstr "Хатогии навиштани рӯйхати суруд \"%s\": %s"
+
+#: xmms/playlistwin.c:994
+msgid "File exists!"
+msgstr "Файл вуҷудаст!"
+
+#: xmms/playlistwin.c:997
+#, fuzzy, c-format
+msgid "%s already exists."
+msgstr "%s аллакай вуҷудаст."
+
+#: xmms/playlistwin.c:1008
+msgid "Overwrite"
+msgstr "Бознавиштан"
+
+#: xmms/playlistwin.c:1075
+#, fuzzy, c-format
+msgid "Unknown file type for %s"
+msgstr "Навъи номаълуми файл %s"
+
+#: xmms/playlistwin.c:1077
+msgid "Unable to save playlist"
+msgstr "Нигоҳ доштани рӯйхати суруд номумкин"
+
+#: xmms/playlistwin.c:1157
+msgid "Load playlist"
+msgstr "Пурборкунии рӯйхати суруд"
+
+#: xmms/playlistwin.c:1209
+msgid "Save playlist"
+msgstr "Нигоҳ доштани рӯйхати суруд"
+
+#: xmms/playlistwin.c:1233
+msgid "Save options"
+msgstr "Нигоҳ доштани хосиятҳо"
+
+#: xmms/playlistwin.c:1237
+msgid "Determine file type:"
+msgstr "Муқаррари навъи файл:"
+
+#: xmms/playlistwin.c:1241
+#, fuzzy
+msgid "By extension"
+msgstr "/Бо Васегӣ"
+
+#: xmms/playlistwin.c:1708
+#, c-format
+msgid "Failed to delete \"%s\": %s."
+msgstr "Ғалат дар нобудкунии \"%s\": %s."
+
+#: xmms/playlistwin.c:1729
+#, c-format
+msgid "%d of %d files successfully deleted."
+msgstr "Файлҳои %d аз %d хуб нобуд шуданд"
+
+#: xmms/playlistwin.c:1734
+msgid "XMMS: Files deleted"
+msgstr "XMMS: Файлҳо нобуд шуданд"
+
+#: xmms/playlistwin.c:1771
+msgid "XMMS: Delete files?"
+msgstr "XMMS: Файлҳоро нобуд кунад?"
+
+#: xmms/playlistwin.c:1782
+#, c-format
+msgid "Really delete %d files?"
+msgstr "Ҳақиқатан файли %d -ро нобуд кунад?"
+
+#: xmms/playlistwin.c:1786
+#, c-format
+msgid "Really delete: \"%s\"?"
+msgstr "Ҳақиқатан \"%s\"-ро нобуд кунад?"
+
+#: xmms/playlistwin.c:2508
+msgid "XMMS Playlist"
+msgstr "Рӯйхати суруди XMMS"
+
+#: xmms/prefswin.c:141
+msgid "Effects plugins"
+msgstr "Дароварданҳои натиҷа"
+
+#: xmms/prefswin.c:505
+#, fuzzy
+msgid ""
+"Realtime priority is a way for XMMS to get a higher\n"
+"priority  for CPU time.  This might give less \"skips\".\n"
+"\n"
+"This requires that XMMS is run with root privileges and\n"
+"may, although it's very unusual, lock up your computer.\n"
+"Running XMMS with root privileges might also have other\n"
+"security implications.\n"
+"\n"
+"Using this feature is not recommended.\n"
+"To activate this you need to restart XMMS."
+msgstr ""
+"Афзалияти вақтивоқеӣ ин роҳи XMMS барои гирифтани афзалияти\n"
+"баландтар барои вақти ВПМ.  Ин аз \"мавқуфҳо\" нигоҳ медорад\n"
+"\n"
+"Ин XMMS-ро бо имтиёзҳои root кор карданашро талаб мекунад ва\n"
+"ҳарчанд ғайриоддӣ бошадҳам баъзан компютерро муҳосира мекунад.\n"
+"Коркунии XMMS бо имтиёзҳои root ҳамчунин метавонад дигар\n"
+"вайронкуниҳои бехатари дошта бошад. \n"
+"Истифодаи ин хислат тавсия намешавад.\n"
+"Барои фаъолкунии ин XMMS-ро бозоғоз кунед."
+
+#: xmms/prefswin.c:698
+msgid "Select playlist font:"
+msgstr "Ҳуруфи рӯйхати суруд интихоб кунед:"
+
+#: xmms/prefswin.c:707
+msgid "Select main window font:"
+msgstr "Ҳуруфи тирезаи асосиро интихоб кунед:"
+
+#: xmms/prefswin.c:1014
+msgid "Input Plugins"
+msgstr "Дароварданҳои Дохила"
+
+#: xmms/prefswin.c:1022
+msgid "Input plugins"
+msgstr "Дароварданҳои дохила"
+
+#: xmms/prefswin.c:1041 xmms/prefswin.c:1079 xmms/prefswin.c:1140
+#: xmms/prefswin.c:1195 xmms/prefswin.c:1255
+msgid "Configure"
+msgstr "Танзимдарорӣ"
+
+#: xmms/prefswin.c:1053 xmms/prefswin.c:1155 xmms/prefswin.c:1210
+#: xmms/prefswin.c:1270
+msgid "Enable plugin"
+msgstr "Даргирондани даровардан"
+
+#: xmms/prefswin.c:1062
+msgid "Output Plugin"
+msgstr "Даровардани Беруна"
+
+#: xmms/prefswin.c:1088
+msgid "Audio I/O Plugins"
+msgstr "Дароварданҳои Аудио Б/Д"
+
+#: xmms/prefswin.c:1094 xmms/prefswin.c:1163
+msgid "Effects Plugins"
+msgstr "Дароварданҳои Натиҷа"
+
+#: xmms/prefswin.c:1119
+msgid "Move up (called earlier)"
+msgstr ""
+
+#: xmms/prefswin.c:1125
+msgid "Move down (called later)"
+msgstr ""
+
+#: xmms/prefswin.c:1169 xmms/prefswin.c:1218
+msgid "General Plugins"
+msgstr "Дароварданҳои Умумӣ"
+
+#: xmms/prefswin.c:1175
+msgid "General plugins"
+msgstr "Дароварданҳои умумӣ"
+
+#: xmms/prefswin.c:1226 xmms/prefswin.c:1278
+msgid "Visualization Plugins"
+msgstr "Дароварданҳои Таҷассумкорӣ"
+
+#: xmms/prefswin.c:1293
+msgid "Read info on"
+msgstr "Ахборотро хонед"
+
+#: xmms/prefswin.c:1295
+msgid "play"
+msgstr "навозиш"
+
+#: xmms/prefswin.c:1296
+msgid "Read song title and length only when starting to play"
+msgstr "Хондани сарлавҳа ва дарозии суруд танҳо ҳангоми навозиш"
+
+#: xmms/prefswin.c:1298
+msgid "demand"
+msgstr "талабкунӣ"
+
+#: xmms/prefswin.c:1299
+msgid "Read song title and length when the song is visible in the playlist"
+msgstr ""
+
+#: xmms/prefswin.c:1301
+msgid "load"
+msgstr "Пурборкунӣ"
+
+#: xmms/prefswin.c:1303
+msgid ""
+"Read song title and length as soon as the song is loaded to the playlist"
+msgstr "Хондани сарлавҳа ва дарозӣ ҳангоме ки суруд ба рӯйхат пурбор карда шуд"
+
+#: xmms/prefswin.c:1306
+msgid "Allow multiple instances"
+msgstr "Иҷозати мисолҳои бисёр"
+
+#: xmms/prefswin.c:1310
+msgid "Convert %20 to space"
+msgstr "Ба фосила %20 нигаронед"
+
+#: xmms/prefswin.c:1314
+msgid "Always show clutterbar"
+msgstr "Ҳамавақт clutterbar нишон диҳед"
+
+#: xmms/prefswin.c:1316
+msgid ""
+"The \"clutterbar\" is the row of buttons at the left side of the main window"
+msgstr "\"clutterbar\" ин қатори дагмаҳо дар тарафи чапи оинаи асосӣ"
+
+#: xmms/prefswin.c:1318
+msgid "Convert underscore to space"
+msgstr "Дар фосила зерхат нигаронед"
+
+#: xmms/prefswin.c:1320
+msgid "Save window positions"
+msgstr "Нигоҳ доштани мавқеъи тиреза"
+
+#: xmms/prefswin.c:1324
+msgid "Dim titlebar when inactive"
+msgstr "Хира кардани сарлавҳа ҳангоми беғайратӣ"
+
+#: xmms/prefswin.c:1328
+msgid "Show numbers in playlist"
+msgstr "Нишон додани рақам дар рӯйхати суруд"
+
+#: xmms/prefswin.c:1332
+#, fuzzy
+msgid "Sort \"Jump to file\" alphabetically"
+msgstr "Мураттаби \"Ба файл паридан\" алифбоӣ"
+
+#: xmms/prefswin.c:1336
+msgid "Equalizer doublesize linked"
+msgstr "Баробарсози дуандоза қӯш шуд"
+
+#: xmms/prefswin.c:1340
+msgid "Use realtime priority when available"
+msgstr "Истифодаи афзалияти вақтивоқеӣ агар дастрас бошад"
+
+#: xmms/prefswin.c:1344
+#, fuzzy
+msgid "Run XMMS with higher priority (not recommended)"
+msgstr "Корандозии XMMS бо афзалияти баланд (тавсия намешавад)"
+
+#: xmms/prefswin.c:1347
+msgid "Smooth title scroll"
+msgstr "Ҳамвор тобдиҳии сарлавҳа"
+
+#: xmms/prefswin.c:1354
+msgid "Pause between songs for"
+msgstr "Таваққуф байни сурудҳо ба"
+
+#: xmms/prefswin.c:1359
+msgid "seconds"
+msgstr "сония"
+
+#: xmms/prefswin.c:1365
+msgid "Snap windows at"
+msgstr "Тирезаҳоро ҷумбонед ба"
+
+#: xmms/prefswin.c:1370
+msgid "pixels"
+msgstr "воҳидҳои тасвир"
+
+#: xmms/prefswin.c:1375
+#, fuzzy
+msgid "Show window manager decorations"
+msgstr "Ороишҳои windowmanager нишон диҳед"
+
+#: xmms/prefswin.c:1379
+msgid "Use '\\' as a directory delimiter"
+msgstr "'\\' ҳамчун тақсимкунандаи феҳрист истифода баред"
+
+#: xmms/prefswin.c:1381
+msgid ""
+"Recommended if you want to load playlists that was created in MS Windows"
+msgstr ""
+
+#: xmms/prefswin.c:1385
+msgid "Mouse Wheel adjusts Volume by (%)"
+msgstr "Ғилдираки муш Баландиро иваз мекунад бо (%)"
+
+#: xmms/prefswin.c:1394
+#, fuzzy
+msgid "Use meta-data in playlists"
+msgstr "Истифодаи фавқдода дар рӯйхати сурудҳо"
+
+#: xmms/prefswin.c:1433
+msgid "Use X font"
+msgstr "Ҳуруфи X истифода баред"
+
+#: xmms/prefswin.c:1448
+msgid "Fonts"
+msgstr "Ҳуруфҳо"
+
+#: xmms/prefswin.c:1454 xmms/prefswin.c:1471
+msgid "Title"
+msgstr "Сарлавҳа"
+
+#: xmms/prefswin.c:1652 xmms/prefswin.c:1684
+msgid " (enabled)"
+msgstr " (даргиронда)"
+
+#: xmms/prefswin.c:1716
+msgid " (disabled)"
+msgstr " (хомӯш)"
+
+#: xmms/skinwin.c:85
+msgid "Skin selector"
+msgstr "Интихоби пӯст"
+
+#: xmms/skinwin.c:96
+msgid "Skins"
+msgstr "Пӯстҳо"
+
+#: xmms/skinwin.c:116
+msgid "Select random skin on play"
+msgstr "Пӯст интихоб кардан дар вақти навозиш"
+
+#: xmms/skinwin.c:276
+msgid "(none)"
+msgstr "(нест)"
+
+#: xmms/util.c:651
+msgid "Enqueue"
+msgstr "Дар навбат"
+
+#: xmms/util.c:938
+msgid "Play files"
+msgstr "/Навозиши файлҳо"
+
+#: xmms/util.c:942
+msgid "Load files"
+msgstr "Пурбокунии файлҳо"
+
+#: xmms/util.c:947
+msgid "Add selected files"
+msgstr "Иловаи файлҳои интихобшуда"
+
+#: xmms/util.c:948
+msgid "Add all files in directory"
+msgstr "Иловаи ҳамаи файлҳо аз феҳрист"
+
+#, fuzzy
+#~ msgid "Downmix to stereo"
+#~ msgstr "Пайваста стерео"
+
+#, fuzzy
+#~ msgid "Vorbis Tag:"
+#~ msgstr "Тэги Ogg Vorbis:"
+
+#, fuzzy
+#~ msgid "FLAC Info:"
+#~ msgstr "Ахбороти CD"
+
+#~ msgid "Select the directory where you want to store the MPEG streams:"
+#~ msgstr "Феҳрист интихоб кунед барои нигоҳ доштани ҷараёнҳои MPEG:"
+
+#~ msgid "MPG123 Configuration"
+#~ msgstr "Танзимдарории MPG123"
+
+#~ msgid "Stereo (if available)"
+#~ msgstr "Стерео (агар бошад)"
+
+#~ msgid "Down sample:"
+#~ msgstr "Зудии намунагирӣ:"
+
+#~ msgid "Decoder"
+#~ msgstr "Рамзкушо"
+
+#~ msgid "SHOUT/Icecast:"
+#~ msgstr "SHOUT/Icecast:"
+
+#~ msgid "Enable Icecast Metadata UDP Channel"
+#~ msgstr "Канали Icecast Metadata UDP даргиронед"
+
+#~ msgid "Disable ID3V2 tags"
+#~ msgstr "ID3V2 тэгҳоро кушед"
+
+#~ msgid "ID3 format:"
+#~ msgstr "Андозаи ID3:"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to read from file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Навишта намешавад ба файли: %s"
+
+#~ msgid "Couldn't write tag!"
+#~ msgstr "Тэг навишта нашуд!"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to write to file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Навишта намешавад ба файли: %s"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to open file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Кушодани файл номумкин: %s"
+
+#~ msgid "No tag to remove!"
+#~ msgstr "Тэг нест барои хориҷ!"
+
+#~ msgid "Couldn't remove tag!"
+#~ msgstr "Тэг хориҷ нашуд"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to truncate file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Номумкин буридани файли: %s"
+
+#~ msgid "ID3 Tag:"
+#~ msgstr "ID3 Тэг:"
+
+#~ msgid "Remove ID3"
+#~ msgstr "Хориҷи ID3"
+
+#~ msgid "MPEG Info:"
+#~ msgstr "Ахбороти MPEG:"
+
+#, c-format
+#~ msgid ""
+#~ "%d frames\n"
+#~ "Filesize: %lu B"
+#~ msgstr ""
+#~ "%d чорчӯбаҳо'\n"
+#~ "Андозаи файл: %lu B"
+
+#, fuzzy, c-format
+#~ msgid "Couldn't connect to host %s:%d"
+#~ msgstr "Ба хидматгори %s пайваст нашуд"
+
+#, c-format
+#~ msgid "Couldn't look up host %s"
+#~ msgstr "Хидматгори %s ёфта нашуд"
+
+#, c-format
+#~ msgid "LOOKING UP %s"
+#~ msgstr "%s ЁФТА ИСТОДААСТ"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s"
+#~ msgstr "Ба хидматгори %s пайваст нашуд"
+
+#~ msgid "CONNECTED: WAITING FOR REPLY"
+#~ msgstr "ПАЙВАСТШУДА: ИНТИЗОРИ ҶАВОБ"
+
+#, c-format
+#~ msgid ""
+#~ "Couldn't connect to host %s\n"
+#~ "Server reported: %s"
+#~ msgstr ""
+#~ "Ба хидматгори %s пайваст нашуд\n"
+#~ "Маърӯзаи хидматгор: %s"
+
+#~ msgid " (Remix)"
+#~ msgstr " (Ремикс)"
+
+#~ msgid " (Cover)"
+#~ msgstr " (Муқова)"
+
+#~ msgid "Blues"
+#~ msgstr "Блюз"
+
+#~ msgid "Classic Rock"
+#~ msgstr "Роки классикӣ"
+
+#~ msgid "Country"
+#~ msgstr "Кантри"
+
+#~ msgid "Dance"
+#~ msgstr "Дэнс"
+
+#~ msgid "Disco"
+#~ msgstr "Диско"
+
+#~ msgid "Funk"
+#~ msgstr "Фанк"
+
+#~ msgid "Grunge"
+#~ msgstr "Гранж"
+
+#~ msgid "Hip-Hop"
+#~ msgstr "Ҳип-Ҳоп"
+
+#~ msgid "Jazz"
+#~ msgstr "Ҷаз"
+
+#~ msgid "Metal"
+#~ msgstr "Метал"
+
+#~ msgid "New Age"
+#~ msgstr "Ню Эйҷ"
+
+#~ msgid "Oldies"
+#~ msgstr "Кӯҳнаҳо"
+
+#~ msgid "Other"
+#~ msgstr "Дигар"
+
+#~ msgid "Pop"
+#~ msgstr "Поп"
+
+#~ msgid "R&B"
+#~ msgstr "R&B"
+
+#~ msgid "Rap"
+#~ msgstr "Рэп"
+
+#~ msgid "Reggae"
+#~ msgstr "Реги"
+
+#~ msgid "Rock"
+#~ msgstr "Рок"
+
+#~ msgid "Techno"
+#~ msgstr "Техно"
+
+#~ msgid "Industrial"
+#~ msgstr "Индустриалӣ"
+
+#~ msgid "Alternative"
+#~ msgstr "Алтернативӣ"
+
+#~ msgid "Ska"
+#~ msgstr "Ska"
+
+#~ msgid "Death Metal"
+#~ msgstr "Метали Ашадӣ"
+
+#~ msgid "Pranks"
+#~ msgstr "Пэнкс"
+
+#~ msgid "Soundtrack"
+#~ msgstr "Филмсадо"
+
+#~ msgid "Euro-Techno"
+#~ msgstr "Евро-Техно"
+
+#~ msgid "Ambient"
+#~ msgstr "Атрофӣ"
+
+#~ msgid "Trip-Hop"
+#~ msgstr "Трип-Ҳоп"
+
+#~ msgid "Vocal"
+#~ msgstr "Овозӣ"
+
+#~ msgid "Jazz+Funk"
+#~ msgstr "Ҷаз+Фанк"
+
+#~ msgid "Fusion"
+#~ msgstr "Фюшэн"
+
+#~ msgid "Trance"
+#~ msgstr "Транс"
+
+#~ msgid "Classical"
+#~ msgstr "Классикӣ"
+
+#~ msgid "Instrumental"
+#~ msgstr "Асбобӣ"
+
+#~ msgid "Acid"
+#~ msgstr "Ҳомуз"
+
+#~ msgid "House"
+#~ msgstr "Хона"
+
+#~ msgid "Game"
+#~ msgstr "Бозӣ"
+
+#~ msgid "Sound Clip"
+#~ msgstr "Клипи Садоӣ"
+
+#~ msgid "Gospel"
+#~ msgstr "Инҷил"
+
+#~ msgid "Noise"
+#~ msgstr "Ғавғо"
+
+#~ msgid "AlternRock"
+#~ msgstr "Роки Алтернативӣ"
+
+#~ msgid "Bass"
+#~ msgstr "Бас"
+
+#~ msgid "Soul"
+#~ msgstr "Рӯҳ"
+
+#~ msgid "Punk"
+#~ msgstr "Панк"
+
+#~ msgid "Space"
+#~ msgstr "Кайҳон"
+
+#~ msgid "Meditative"
+#~ msgstr "Андешаманд"
+
+#~ msgid "Instrumental Pop"
+#~ msgstr "Попи Асбобӣ"
+
+#~ msgid "Instrumental Rock"
+#~ msgstr "Роки Асбобӣ"
+
+#~ msgid "Ethnic"
+#~ msgstr "Этникӣ"
+
+#~ msgid "Gothic"
+#~ msgstr "Готикӣ"
+
+#~ msgid "Darkwave"
+#~ msgstr "Мавҷи торик"
+
+#~ msgid "Techno-Industrial"
+#~ msgstr "Техно-Индустриалӣ"
+
+#~ msgid "Electronic"
+#~ msgstr "Электронӣ"
+
+#~ msgid "Pop-Folk"
+#~ msgstr "Поп-Халқӣ"
+
+#~ msgid "Eurodance"
+#~ msgstr "Евродэнс"
+
+#~ msgid "Dream"
+#~ msgstr "Хоб"
+
+#~ msgid "Southern Rock"
+#~ msgstr "Роки Ҷанубӣ"
+
+#~ msgid "Comedy"
+#~ msgstr "Масхара"
+
+#~ msgid "Cult"
+#~ msgstr "Парастиш(Маданӣ)"
+
+#~ msgid "Gangsta Rap"
+#~ msgstr "Рэпи Сиёҳ"
+
+#~ msgid "Top 40"
+#~ msgstr "Top 40"
+
+#~ msgid "Christian Rap"
+#~ msgstr "Рэпи Насронӣ"
+
+#~ msgid "Pop/Funk"
+#~ msgstr "Поп/Фанк"
+
+#~ msgid "Jungle"
+#~ msgstr "Ҷангал"
+
+#~ msgid "Native American"
+#~ msgstr "Миллӣ Америкоӣ"
+
+#~ msgid "Cabaret"
+#~ msgstr "Кабаре"
+
+#~ msgid "New Wave"
+#~ msgstr "Мавҷи Нав"
+
+#~ msgid "Psychedelic"
+#~ msgstr "Нофаҳмо"
+
+#~ msgid "Rave"
+#~ msgstr "Рэйв"
+
+#~ msgid "Showtunes"
+#~ msgstr "Шовтюнз"
+
+#~ msgid "Trailer"
+#~ msgstr "Трэйлэр"
+
+#~ msgid "Lo-Fi"
+#~ msgstr "Lo-Fi"
+
+#~ msgid "Tribal"
+#~ msgstr "Қабилагӣ"
+
+#~ msgid "Acid Punk"
+#~ msgstr "Панки Ҳомуз"
+
+#~ msgid "Acid Jazz"
+#~ msgstr "Ҷази Ҳомуз"
+
+#~ msgid "Polka"
+#~ msgstr "Полка"
+
+#~ msgid "Retro"
+#~ msgstr "Ретро"
+
+#~ msgid "Musical"
+#~ msgstr "Мусиқӣ"
+
+#~ msgid "Rock & Roll"
+#~ msgstr "Рок - н - Рол"
+
+#~ msgid "Hard Rock"
+#~ msgstr "Роки Сахт"
+
+#~ msgid "Folk"
+#~ msgstr "Халқӣ"
+
+#~ msgid "Folk/Rock"
+#~ msgstr "Халқӣ/Рок"
+
+#~ msgid "National Folk"
+#~ msgstr "Миллӣ Халқӣ"
+
+#~ msgid "Swing"
+#~ msgstr "Свинг"
+
+#~ msgid "Fast-Fusion"
+#~ msgstr "Тез-Фюшэн"
+
+#~ msgid "Bebob"
+#~ msgstr "Бибоб"
+
+#~ msgid "Latin"
+#~ msgstr "Лотинӣ"
+
+#~ msgid "Revival"
+#~ msgstr "Хушҳол"
+
+#~ msgid "Celtic"
+#~ msgstr "Келтӣ"
+
+#~ msgid "Bluegrass"
+#~ msgstr "Алафи кабуд"
+
+#~ msgid "Avantgarde"
+#~ msgstr "Пешоҳанг"
+
+#~ msgid "Gothic Rock"
+#~ msgstr "Роки Готикӣ"
+
+#~ msgid "Progressive Rock"
+#~ msgstr "Роки Прогрессивӣ"
+
+#~ msgid "Psychedelic Rock"
+#~ msgstr "Роки Нофаҳмо"
+
+#~ msgid "Symphonic Rock"
+#~ msgstr "Роки Симфонӣ"
+
+#~ msgid "Slow Rock"
+#~ msgstr "Роки Суст"
+
+#~ msgid "Big Band"
+#~ msgstr "Бэнди Калон"
+
+#~ msgid "Chorus"
+#~ msgstr "Хор"
+
+#~ msgid "Easy Listening"
+#~ msgstr "Сабук Гӯшкунӣ"
+
+#~ msgid "Acoustic"
+#~ msgstr "Акустика"
+
+#~ msgid "Humour"
+#~ msgstr "Зарофат"
+
+#~ msgid "Speech"
+#~ msgstr "Сухан"
+
+#~ msgid "Chanson"
+#~ msgstr "Шансон"
+
+#~ msgid "Opera"
+#~ msgstr "Опера"
+
+#~ msgid "Chamber Music"
+#~ msgstr "Мусиқаи Хона"
+
+#~ msgid "Sonata"
+#~ msgstr "Соната"
+
+#~ msgid "Symphony"
+#~ msgstr "Симфонӣ"
+
+#~ msgid "Booty Bass"
+#~ msgstr "Баси Ғанимат "
+
+#~ msgid "Primus"
+#~ msgstr "Примус"
+
+#~ msgid "Porn Groove"
+#~ msgstr "Порн Грув"
+
+#~ msgid "Satire"
+#~ msgstr "Сатира"
+
+#~ msgid "Slow Jam"
+#~ msgstr "Суст Ҷем"
+
+#~ msgid "Club"
+#~ msgstr "Клуб"
+
+#~ msgid "Tango"
+#~ msgstr "Танго"
+
+#~ msgid "Samba"
+#~ msgstr "Самба"
+
+#~ msgid "Folklore"
+#~ msgstr "Фолклор"
+
+#~ msgid "Ballad"
+#~ msgstr "Баллада"
+
+#~ msgid "Power Ballad"
+#~ msgstr "Балладаи Пурқувват"
+
+#~ msgid "Rhythmic Soul"
+#~ msgstr "Ритмикаи Рӯҳӣ"
+
+#~ msgid "Freestyle"
+#~ msgstr "Тарзи Озод"
+
+#~ msgid "Duet"
+#~ msgstr "Дуэт"
+
+#~ msgid "Punk Rock"
+#~ msgstr "Панк Рок"
+
+#~ msgid "Drum Solo"
+#~ msgstr "Нақора Соло"
+
+#~ msgid "A Cappella"
+#~ msgstr "Капелла"
+
+#~ msgid "Euro-House"
+#~ msgstr "Евро-Хауз"
+
+#~ msgid "Dance Hall"
+#~ msgstr "Толори Рақс"
+
+#~ msgid "Goa"
+#~ msgstr "Гоа"
+
+#~ msgid "Drum & Bass"
+#~ msgstr "Нақора ва Бас"
+
+#~ msgid "Club-House"
+#~ msgstr "Клуб-Хауз"
+
+#~ msgid "Hardcore"
+#~ msgstr "Хардкор"
+
+#~ msgid "Terror"
+#~ msgstr "Террор"
+
+#~ msgid "Indie"
+#~ msgstr "Ҳиндӣ"
+
+#~ msgid "BritPop"
+#~ msgstr "БритПоп"
+
+#, fuzzy
+#~ msgid "Afro Punk"
+#~ msgstr "Панки Ҳомуз"
+
+#~ msgid "Polsk Punk"
+#~ msgstr "Панки Полша"
+
+#~ msgid "Beat"
+#~ msgstr "Бит"
+
+#~ msgid "Christian Gangsta Rap"
+#~ msgstr "Рэпи Сиёҳи Насронӣ"
+
+#~ msgid "Heavy Metal"
+#~ msgstr "Метали Вазнин"
+
+#~ msgid "Black Metal"
+#~ msgstr "Метали Сиёҳ"
+
+#~ msgid "Crossover"
+#~ msgstr "Гузаранда"
+
+#~ msgid "Contemporary Christian"
+#~ msgstr "Насронӣ Муосир"
+
+#~ msgid "Christian Rock"
+#~ msgstr "Роки Насронӣ"
+
+#~ msgid "Merengue"
+#~ msgstr "Миренга"
+
+#~ msgid "Salsa"
+#~ msgstr "Салса"
+
+#~ msgid "Thrash Metal"
+#~ msgstr "Трэш Метал"
+
+#~ msgid "Anime"
+#~ msgstr "Тасвирӣ"
+
+#~ msgid "JPop"
+#~ msgstr "ҶэйПоп"
+
+#~ msgid "Synthpop"
+#~ msgstr "Синтпоп"
+
+#, fuzzy
+#~ msgid "Art Rock"
+#~ msgstr "Роки Сахт"
+
+#, fuzzy
+#~ msgid "Big Beat"
+#~ msgstr "Бэнди Калон"
+
+#, fuzzy
+#~ msgid "Downtempo"
+#~ msgstr "Зудии намунагирӣ:"
+
+#, fuzzy
+#~ msgid "Eclectic"
+#~ msgstr "Электронӣ"
+
+#, fuzzy
+#~ msgid "Electro"
+#~ msgstr "Электронӣ"
+
+#, fuzzy
+#~ msgid "Electroclash"
+#~ msgstr "Электронӣ"
+
+#, fuzzy
+#~ msgid "Illbient"
+#~ msgstr "Атрофӣ"
+
+#, fuzzy
+#~ msgid "Industro-Goth"
+#~ msgstr "Индустриалӣ"
+
+#, fuzzy
+#~ msgid "Jam Band"
+#~ msgstr "Бэнди Калон"
+
+#, fuzzy
+#~ msgid "Leftfield"
+#~ msgstr "Ben Gertzfield"
+
+#, fuzzy
+#~ msgid "Lounge"
+#~ msgstr "Гранж"
+
+#, fuzzy
+#~ msgid "Math Rock"
+#~ msgstr "Роки Готикӣ"
+
+#, fuzzy
+#~ msgid "Post-Punk"
+#~ msgstr "Панки Полша"
+
+#, fuzzy
+#~ msgid "Post-Rock"
+#~ msgstr "Рок"
+
+#, fuzzy
+#~ msgid "Psytrance"
+#~ msgstr "Транс"
+
+#, fuzzy
+#~ msgid "Space Rock"
+#~ msgstr "Кайҳон"
+
+#, fuzzy
+#~ msgid "Trop Rock"
+#~ msgstr "Роки Сахт"
+
+#, fuzzy
+#~ msgid "Neoclassical"
+#~ msgstr "Классикӣ"
+
+#, fuzzy
+#~ msgid "Audiobook"
+#~ msgstr "Аудио"
+
+#, fuzzy
+#~ msgid "Audio Theatre"
+#~ msgstr "Аудио дастгоҳ:"
+
+#, fuzzy
+#~ msgid "Indie Rock"
+#~ msgstr "Ҳиндӣ"
+
+#, fuzzy
+#~ msgid "G-Funk"
+#~ msgstr "Фанк"
+
+#, fuzzy
+#~ msgid "Garage Rock"
+#~ msgstr "Роки Сахт"
+
+#, fuzzy
+#~ msgid "Psybient"
+#~ msgstr "Атрофӣ"
+
+#~ msgid "About MPEG Layer 1/2/3 plugin"
+#~ msgstr "Дар бораи даровардани MPEG Нишонгири 1/2/3"
+
+#~ msgid ""
+#~ "mpg123 decoding engine by Michael Hipp <mh@mpg123.de>\n"
+#~ "Plugin by The XMMS team"
+#~ msgstr ""
+#~ "Муаллифи муҳаррики рамзкушои mpg123 - Michael Hipp <mh@mpg123.de>\n"
+#~ "Муаллифи даровардан - Гурӯҳи XMMS"
+
+#, c-format
+#~ msgid "MPEG Layer 1/2/3 Player %s"
+#~ msgstr "%s Навозандаи 1/2/3 MPEG Нишонгир"
+
+#~ msgid "Select the directory where you want to store the Ogg Vorbis streams:"
+#~ msgstr "Феҳрист интихоб кунед барои нигоҳ доштани ҷараёнҳои Ogg Vorbis:"
+
+#~ msgid "Ogg Vorbis Configuration"
+#~ msgstr "Танзимдарории Ogg Vorbis"
+
+#~ msgid "Ogg Vorbis Tags:"
+#~ msgstr "Тэгҳои Ogg Vorbis'"
+
+#~ msgid "ReplayGain Settings:"
+#~ msgstr "ReplayGain Гузоришҳо:"
+
+#~ msgid "Enable Clipping Prevention"
+#~ msgstr "Даргиронидани Пешгирии Бурриш"
+
+#~ msgid "Enable ReplayGain"
+#~ msgstr "Даргирондани ReplayGain"
+
+#~ msgid "ReplayGain Type:"
+#~ msgstr "Навъи ReplayGain:"
+
+#~ msgid "use Track Gain/Peak"
+#~ msgstr "истифодаи Шиддат/Қуллаи Суруд"
+
+#~ msgid "use Album Gain/Peak"
+#~ msgstr "истифодаи Шиддат/Қуллаи Албом"
+
+#~ msgid "Enable 6dB Boost + Hard Limiting"
+#~ msgstr "Даргиронидани 6dB Шиддат + Маҳдудкунии Қатъӣ"
+
+#~ msgid "ReplayGain"
+#~ msgstr "ReplayGain"
+
+#, fuzzy
+#~ msgid "Channels"
+#~ msgstr "Каналҳо:"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "An error occurred:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Хатогӣ рух дод:\n"
+#~ "%s"
+
+#~ msgid "Error!"
+#~ msgstr "Хато!"
+
+#~ msgid "Failed to modify tag"
+#~ msgstr "Тағир додани тэг нагузашт"
+
+#~ msgid "Ogg Vorbis Tag:"
+#~ msgstr "Тэги Ogg Vorbis:"
+
+#~ msgid "Date:"
+#~ msgstr "Сана:"
+
+#~ msgid "Description:"
+#~ msgstr "Тавсиф:"
+
+#~ msgid "Location:"
+#~ msgstr "Ҷойгиршавӣ:"
+
+#~ msgid "Version:"
+#~ msgstr "Нашр:"
+
+#~ msgid "ISRC number:"
+#~ msgstr "Рақами ISRC:"
+
+#~ msgid "Organization:"
+#~ msgstr "Ташкилот:"
+
+#~ msgid "Copyright:"
+#~ msgstr "Ҳуқуқи муаллифӣ:"
+
+#~ msgid "Track peak:"
+#~ msgstr "Қуллаи суруд:"
+
+#~ msgid "Album peak:"
+#~ msgstr "Куллаи албом:"
+
+#~ msgid "Remove Tag"
+#~ msgstr "Хориҷи Тег"
+
+#~ msgid "Ogg Vorbis Info:"
+#~ msgstr "Маълумоти Ogg Vorbis:"
+
+#, c-format
+#~ msgid "Nominal bitrate: %d kbps"
+#~ msgstr "Зуддии бити номӣ: %d кб/с"
+
+#, c-format
+#~ msgid "Ogg Vorbis Player %s"
+#~ msgstr "Навозандаи Ogg Vorbis %s"
+
+#~ msgid "About Ogg Vorbis Plugin"
+#~ msgstr "Дар бораи Даровардани Ogg Vorbis"
+
+#, fuzzy
+#~ msgid ""
+#~ "Ogg Vorbis Plugin by the Xiph.org Foundation\n"
+#~ "\n"
+#~ "Original code by\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Contributions from\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "Gian-Carlo Pascutto <gcp@sjeng.org>\n"
+#~ "\n"
+#~ "Visit the Xiph.org Foundation at http://www.xiph.org/\n"
+#~ msgstr ""
+#~ "Даровардани Ogg Vorbis бо Xiphophorus\n"
+#~ "\n"
+#~ "Рамзи Асосӣ бо\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Кӯмакҳо аз\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "\n"
+#~ "Xiphophorus дар http://www.xiph.org/ бинед\n"
+
+#~ msgid "CD Index:"
+#~ msgstr "Номгӯйи CD:"
+
+#~ msgid "Use CD Index"
+#~ msgstr "Номгӯйи CD истифода баред"
+
+#~ msgid "CD Index server:"
+#~ msgstr "Хидматгори Номгӯйи CD:"
+
+#~ msgid "Automatic detection"
+#~ msgstr "Муқаррарии автоматикӣ"
+
+#~ msgid "3DNow! optimized decoder"
+#~ msgstr "3DNow! рамзкушои муносибшуда"
+
+#~ msgid "MMX optimized decoder"
+#~ msgstr "MMX рамзкушои муносибшуда"
+
+#~ msgid "FPU decoder"
+#~ msgstr "FPU рамзкушо"
+
+#~ msgid "X Multimedia System"
+#~ msgstr "X Сиситеми Бисёрмуҳит"
+
+#, fuzzy
+#~ msgid "Latitude"
+#~ msgstr "Лотинӣ"
+
+#, fuzzy
+#~ msgid "Description"
+#~ msgstr "Тавсиф:"
+
+#, fuzzy
+#~ msgid "CDDB"
+#~ msgstr "CDDB:"
+
+#, fuzzy
+#~ msgid "No site information available"
+#~ msgstr "Стерео (агар бошад)"
+
+#, fuzzy
+#~ msgid "CDDB servers"
+#~ msgstr "CDDB хидматгор:"
+
+#~ msgid "Get server list"
+#~ msgstr "Рӯйхати хидматгор гиред"
+
+#~ msgid "/Load/Preset"
+#~ msgstr "/Пурборкунӣ/Додашуда"
+
+#~ msgid "/Load/Default"
+#~ msgstr "/Пурборкунӣ/Пешфарз"
+
+#~ msgid "/Load/-"
+#~ msgstr "/Пурборкунӣ/-"
+
+#~ msgid "/Load/Zero"
+#~ msgstr "/Пурборкунӣ/Нул"
+
+#~ msgid "/Save"
+#~ msgstr "/Нигоҳ доштан"
+
+#~ msgid "/Save/Preset"
+#~ msgstr "/Нигоҳ доштани/Додашуда"
+
+#~ msgid "/Save/Auto-load preset"
+#~ msgstr "/Нигоҳ доштани/Худпурборкуни додашуда"
+
+#~ msgid "/Save/Default"
+#~ msgstr "/Нигоҳ доштан/Пешфарз"
+
+#~ msgid "/Save/-"
+#~ msgstr "/Нигоҳ доштан/-"
+
+#~ msgid "/Save/To file"
+#~ msgstr "/Нигоҳ доштан/Ба файл"
+
+#~ msgid "/Delete"
+#~ msgstr "/Нобуд кардан"
+
+#~ msgid "/Delete/Preset"
+#~ msgstr "/Нобуд/Додашуда"
+
+#~ msgid "/Delete/Auto-load preset"
+#~ msgstr "/Нобуд/Худпурборкуни додашуда"
+
+#~ msgid "/Configure Equalizer"
+#~ msgstr "/Танзимдарории Баробарсоз"
+
+#~ msgid "/Preferences"
+#~ msgstr "/Афзалиятҳо"
+
+#~ msgid "/-"
+#~ msgstr "/-"
+
+#~ msgid "/Repeat"
+#~ msgstr "/Такрор"
+
+#~ msgid "/Shuffle"
+#~ msgstr "/Омехта"
+
+#~ msgid "/File Info"
+#~ msgstr "/Ахбороти Файл"
+
+#~ msgid "/Visualization Mode/Analyzer"
+#~ msgstr "/Усули Таҷассумкорӣ/Таҳлилгар"
+
+#~ msgid "/Visualization Mode/Scope"
+#~ msgstr "/Усули Таҷассумкорӣ/Имконият"
+
+#~ msgid "/Visualization Mode/Off"
+#~ msgstr "/Усули Таҷассумкорӣ/Куштан"
+
+#~ msgid "/Analyzer Mode/Normal"
+#~ msgstr "/Усули Таҳлилгар/Мӯътадил"
+
+#~ msgid "/Analyzer Mode/Fire"
+#~ msgstr "/Усули Таҳлилгар/Оташ"
+
+#~ msgid "/Analyzer Mode/-"
+#~ msgstr "/Усули Таҳлилгар/-"
+
+#~ msgid "/Analyzer Mode/Lines"
+#~ msgstr "/Усули Таҳлилгар/Сатрҳо"
+
+#~ msgid "/Analyzer Mode/Bars"
+#~ msgstr "/Усули Таҳлилгар/Хатҳо"
+
+#~ msgid "/Analyzer Mode/Peaks"
+#~ msgstr "/Усули Таҳлилгар/Қуллаҳо"
+
+#~ msgid "/Scope Mode/Line Scope"
+#~ msgstr "/Усули Имконият/Сатри Имконият"
+
+#~ msgid "/WindowShade VU Mode/Normal"
+#~ msgstr "/Усули WindowShade VU/Мӯътадил"
+
+#~ msgid "/WindowShade VU Mode/Smooth"
+#~ msgstr "/Усули WindowShade VU/Ҳамвор"
+
+#~ msgid "/Analyzer Falloff/Slowest"
+#~ msgstr "/Ғалтиши Таҳлилгар/Сусттарин"
+
+#~ msgid "/Analyzer Falloff/Slow"
+#~ msgstr "/Ғалтиши Таҳлилгар/Суст"
+
+#~ msgid "/Analyzer Falloff/Medium"
+#~ msgstr "/Ғалтиши Таҳлилгар/Миёна"
+
+#~ msgid "/Analyzer Falloff/Fast"
+#~ msgstr "/Ғалтиши Таҳлилгар/Тез"
+
+#~ msgid "/Analyzer Falloff/Fastest"
+#~ msgstr "/Ғалтиши Таҳлилгар/Тезтарин"
+
+#~ msgid "/Peaks Falloff/Slowest"
+#~ msgstr "/Ғалтиши Қуллаҳо/Сусттарин"
+
+#~ msgid "/Peaks Falloff/Slow"
+#~ msgstr "/Ғалтиши Қуллаҳо/Суст"
+
+#~ msgid "/Peaks Falloff/Medium"
+#~ msgstr "/Ғалтиши Қуллаҳо/Миёна"
+
+#~ msgid "/Peaks Falloff/Fast"
+#~ msgstr "/Ғалтиши Қуллаҳо/Тез"
+
+#~ msgid "/Peaks Falloff/Fastest"
+#~ msgstr "/Ғалтиши Қуллаҳо/Тезтарин"
+
+#~ msgid "/Visualization plugins"
+#~ msgstr "/Дароварданҳои Таҷассумкорӣ"
+
+#~ msgid "/About XMMS"
+#~ msgstr "/Дар бораи XMMS"
+
+#~ msgid "/Main Window"
+#~ msgstr "/Тирезаи Асосӣ"
+
+#~ msgid "/Options"
+#~ msgstr "/Интихобҳо"
+
+#~ msgid "/Playback/Previous"
+#~ msgstr "/Азнав Навозиш/Пешина"
+
+#~ msgid "/Playback/Play"
+#~ msgstr "/Азнав Навозиш/Навозиш"
+
+#~ msgid "/Playback/Pause"
+#~ msgstr "/Азнав Навозиш/Таваққуф"
+
+#~ msgid "/Playback/Stop"
+#~ msgstr "/Азнав Навозиш/Ист"
+
+#~ msgid "/Playback/Next"
+#~ msgstr "/Азнав Навозиш/Оянда"
+
+#~ msgid "/Playback/-"
+#~ msgstr "/Азнав Навозиш/-"
+
+#~ msgid "/Playback/Jump to Time"
+#~ msgstr "/Азнав Навозиш/Бар вақт Паридан"
+
+#~ msgid "/Playback/Jump to File"
+#~ msgstr "/Азнав Навозиш/Бар Файл Паридан"
+
+#, c-format
+#~ msgid ""
+#~ "Sorry, your GTK+ version (%d.%d.%d) doesn't work with XMMS.\n"
+#~ "Please use GTK+ %s or newer.\n"
+#~ msgstr ""
+#~ "Мебахшед, ривояти GTK+ (%d.%d.%d) бо XMMS кор намекунад.\n"
+#~ "Илтимос GTK+ %s истифода баред ё навтар.\n"
+
+#~ msgid "/Sort List/By Title"
+#~ msgstr "/Мураттаби Рӯйхат/Бо Сарлавҳа"
+
+#~ msgid "/Sort List/By Filename"
+#~ msgstr "/Мураттаби Рӯйхат/Бо Номифайл"
+
+#~ msgid "/Sort List/By Date"
+#~ msgstr "/Мураттаби Рӯйхат/Бо Сана"
+
+#~ msgid "/Sort Selection/By Title"
+#~ msgstr "/Мураттаби Интихобот/Бо Сарлавҳа"
+
+#~ msgid "/Sort Selection/By Filename"
+#~ msgstr "/Мураттаби Интихобот/Бо Номифайл"
+
+#~ msgid "/Sort Selection/By Path + Filename"
+#~ msgstr "/Мураттаби Интихобот/Бо Роҳ + Номифайл"
+
+#~ msgid "/Sort Selection/By Date"
+#~ msgstr "/Мураттаби Интихобот/Бо Сана"
+
+#~ msgid "/Add"
+#~ msgstr "/Илова"
+
+#~ msgid "/Add/File"
+#~ msgstr "/Илова/Файл"
+
+#~ msgid "/Add/Directory"
+#~ msgstr "/Илова/Феҳрист"
+
+#~ msgid "/Add/Url"
+#~ msgstr "/Илова/Url"
+
+#~ msgid "/Remove/Crop"
+#~ msgstr "/Хориҷ/Буридан"
+
+#~ msgid "/Remove/All"
+#~ msgstr "/Хориҷ/Ҳамаш"
+
+#~ msgid "/Remove/Misc"
+#~ msgstr "/Хориҷи/Мусиқа"
+
+#~ msgid "/Selection/Select None"
+#~ msgstr "/Интихобот/Интихоби Ҳеҷ"
+
+#~ msgid "/Selection/Invert Selection"
+#~ msgstr "/Интихобот/Ивази Интихобот"
+
+#~ msgid "/Selection/-"
+#~ msgstr "/Интихобот/-"
+
+#~ msgid "/Playlist"
+#~ msgstr "/Рӯйхати суруд"
+
+#~ msgid "/Playlist/Load List"
+#~ msgstr "/Рӯйхати Суруд/Пурборкунӣ Рӯйхат"
+
+#~ msgid "/Playlist/Save List"
+#~ msgstr "/Рӯйхати Суруд/Нигоҳ доштани Рӯйхат"
+
+#~ msgid "Use fontsets (Enable for multi-byte charset support)"
+#~ msgstr "Истифодаи ҳуруфҳо (Даргиронидани дастгирии ҳарфгузории бисёр-байт)"
+
+#~ msgid "Samplerate: %ld Hz"
+#~ msgstr "Зуддии намунагирӣ: %ld Hz"
+
+#, fuzzy
+#~ msgid "User defined:"
+#~ msgstr "Номи корванд:"
+
+#, fuzzy
+#~ msgid "Mixer device"
+#~ msgstr "Дастгоҳи омезанда:"
+
+#~ msgid "xmms applet"
+#~ msgstr "апплет xmms"
+
+#~ msgid "Copyright (C) Anders Carlsson 1999), Hiroshi Takekawa 2001"
+#~ msgstr "Ҳуқуқи муаллифӣ (C) Anders Carlsson 1999), Hiroshi Takekawa 2001"
+
+#~ msgid ""
+#~ "A simple xmms gnome panel applet by Anders Carlsson.\n"
+#~ "Some code is from wmxmms by Mikael Alm.\n"
+#~ "Tooltip support by Hiroshi Takekawa."
+#~ msgstr ""
+#~ "Панели оддии апплети xmms gnome бо Anders Carlsson.\n"
+#~ "Баъзе рамзҳо аз wmxmms бо Mikael Alm.Дастгирии Tooltip бо Hiroshi "
+#~ "Takekawa."
+
+#~ msgid "About..."
+#~ msgstr "Дар бораи..."
+
+#~ msgid "XMMS"
+#~ msgstr "XMMS"
+
+#~ msgid ""
+#~ "Sorry, threads isn't supported on your platform.\n"
+#~ "\n"
+#~ "If you're on a libc5 based linux system and installed GLIB & GTK+ before "
+#~ "you\n"
+#~ "installed LinuxThreads you need to recompile GLIB & GTK+\n"
+#~ msgstr ""
+#~ "Узр, дар платформаи шумо бандҳо дастгир нашудаанд\n"
+#~ "\n"
+#~ "Агар шумо дар системи линукси бо libc5 асос гирифта бошед ва GLIB & GTK+ "
+#~ "пеш аз\n"
+#~ "LinuxThreads коргузошта бошад шумо бояд GLIB & GTK+ ро ҳамгардон кунед\n"
+
+#~ msgid "Transparent playlist window"
+#~ msgstr "Шаффофи тирезаи рӯйхати суруд"
+
+#~ msgid ""
+#~ "The SHA-1 hash function failed to properly\n"
+#~ "generate a test key.  As such, Xmms will\n"
+#~ "not be able to contact a CD Index server.\n"
+#~ msgstr ""
+#~ "Хэш SHA-1 ӯҳдадорӣ ҳангоми мувофиқан иҷроиши\n"
+#~ "калиди санҷиш вайрон шуд. Барои ҷамин, Xmms\n"
+#~ "бо хидматгори Номгӯйи CD пайваст намешавад.\n"
+
+#~ msgid "Copyright (C) 1997-2002 The XMMS Team"
+#~ msgstr "Ҳуқуқи муаллифӣ (C) 1997-2002 Гурӯҳи XMMS"
+
+#~ msgid "/Sticky"
+#~ msgstr "/Часпидан"
+
+#~ msgid "Read song title andl length when the song is visible in the playlist"
+#~ msgstr "Хондани сарлавҳа ва дарозӣ ҳангоми намоёни суруд дар рӯйхати суруд"
+
+#~ msgid "Detect files by content (instead of file extention)"
+#~ msgstr "Муқаррари файлҳо бо таркиб (ба ҷои васеъкунӣ) "
+
+#, fuzzy
+#~ msgid "/pls"
+#~ msgstr "воҳидҳои тасвир"
+
+#~ msgid "Effect/General Plugins"
+#~ msgstr "Натиҷа/Дароварданҳои Умумӣ"
+
+#~ msgid "Volume setting:"
+#~ msgstr "Гузориши баландӣ:"
+
+#~ msgid "Huffman decode error.\n"
+#~ msgstr "Хатогии рамзкушои Хафман.\n"
+
+#~ msgid "Id Software .cin player %s"
+#~ msgstr "Id Software .cin навозандаи %s"
+
+#~ msgid "Error opening audio for idcin.\n"
+#~ msgstr "Хатогии кушодани аудио барои idcin.\n"
+
+#~ msgid "IDCin Play"
+#~ msgstr "IDCin Навозиш"
+
+#, fuzzy
+#~ msgid "Audiophile:"
+#~ msgstr "Аудио дастгоҳ:"
+
+#~ msgid "UNTRANSLATED"
+#~ msgstr "TRANSLAED"
+
+#~ msgid "Use plugins"
+#~ msgstr "Истифодаи дароварданҳо"
+
+#~ msgid "Save playlist position"
+#~ msgstr "Нигоҳ доштани мавқеъи рӯйхати суруд"
+
+#~ msgid "s"
+#~ msgstr "сон"
+
+#~ msgid " Close "
+#~ msgstr " Пӯшидан "
+
+#~ msgid "(Remix)"
+#~ msgstr "(Ремикс)"
+
+#~ msgid "(Cover)"
+#~ msgstr "(Муқова)"
+
+#~ msgid ""
+#~ "\n"
+#~ "Usage: xmms [options] [files] ...\n"
+#~ "\n"
+#~ "Options:\n"
+#~ "--------\n"
+#~ "\n"
+#~ "-h, --help              Display this text and exit.\n"
+#~ "-n, --session\t\tSelect XMMS session (Default: 0)\n"
+#~ "-r, --rew               Skip backwards in playlist\n"
+#~ "-p, --play\t\tStart playing current playlist\n"
+#~ "-u, --pause\t\tPause current song\n"
+#~ "-s, --stop\t\tStop current song\n"
+#~ "-f, --fwd               Skip forward in playlist\n"
+#~ "-e, --enqueue\t\tDon't clear the playlist\n"
+#~ "-m, --show-main-window\tShow the main window.\n"
+#~ "-v, --version           Print version number and exit.\n"
+#~ "\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Истифода: xmms [интихобҳо] [файлҳо] ...\n"
+#~ "\n"
+#~ "Интихобҳо:\n"
+#~ "--------\n"
+#~ "\n"
+#~ "-h, --help              Ин матнро намоиш диҳед ва хуруҷ шавед.\n"
+#~ "-n, --session\t\tСессияи XMMS интихоб кунед (Пешфарз: 0)\n"
+#~ "-r, --rew               Ба қафо ба рӯйхати суруд\n"
+#~ "-p, --play\t\tНавозиши суруди равонаро сар кунед\n"
+#~ "-u, --pause\t\tСуруди равонаро таваққуф кунед\n"
+#~ "-s, --stop\t\tСуруди равонаро исторонед\n"
+#~ "-f, --fwd               Ба пеш ба рӯйхати суруд\n"
+#~ "-e, --enqueue\t\tРӯйхати сурудро тоза накунед\n"
+#~ "-m, --show-main-window\tТирезаи асосиро нишон диҳед.\n"
+#~ "-v, --version           Рақами ривоятӣ чоп кунед ва хуруҷ шавед.\n"
+#~ "\n"
+
+#~ msgid "Message"
+#~ msgstr "Пайғом"
+
+#, fuzzy
+#~ msgid "Save extended playlist info"
+#~ msgstr "Ҳуруфи рӯйхати суруд интихоб кунед:"
+
+#~ msgid ""
+#~ "= Performer/Artist\n"
+#~ "= Album\n"
+#~ "= File name\n"
+#~ "= File path\n"
+#~ "= File extension"
+#~ msgstr ""
+#~ "= Иҷрогар/Артист\n"
+#~ "= Албом\n"
+#~ "= Номи файл\n"
+#~ "= Роҳи файл\n"
+#~ "= Васегии файл"
+
+#~ msgid ""
+#~ "= Track name\n"
+#~ "= Track number\n"
+#~ "= Year\n"
+#~ "= Genre\n"
+#~ "= Comment"
+#~ msgstr ""
+#~ "= Номи суруд\n"
+#~ "= Рақами суруд\n"
+#~ "= Сол\n"
+#~ "= Жанр\n"
+#~ "= Тавзеҳ"
+
+#~ msgid ""
+#~ "= Track name\n"
+#~ "= Track number"
+#~ msgstr ""
+#~ "= Номи суруд\n"
+#~ "= Рақами суруд"
+
+#~ msgid ""
+#~ "= Track name\n"
+#~ "= Track number\n"
+#~ "= Date\n"
+#~ "\n"
+#~ msgstr ""
+#~ "= Номи суруд\n"
+#~ "= Рақами суруд\n"
+#~ "= Сана\n"
+#~ "\n"
+
+#~ msgid "Buffer size (msec):"
+#~ msgstr "Андозаи миёнгир (милисон):"
+
+#~ msgid "Please use GTK+ 1.2.2 or newer (NOTE not 1.3.x)\n"
+#~ msgstr "Илтимос GTK+ 1.2.2 истифода баред ё навтар (ЛЕКИН НА 1.3.x)\n"
+
+#~ msgid ""
+#~ "= Performer/Artist\n"
+#~ "= Album\n"
+#~ "= Genre\n"
+#~ "= File name\n"
+#~ "= File path\n"
+#~ "= File extension"
+#~ msgstr ""
+#~ "= Иҷрогар/Артист\n"
+#~ "= Албом\n"
+#~ "= Жанр\n"
+#~ "= Номи файл\n"
+#~ "= Роҳи файл\n"
+#~ "= Васегии файл"
+
+#~ msgid ""
+#~ "= Track name\n"
+#~ "= Track number\n"
+#~ "= Date\n"
+#~ "= Year\n"
+#~ "= Comment\n"
+#~ msgstr ""
+#~ "= Номи суруд\n"
+#~ "= Рақами суруд\n"
+#~ "= Сана\n"
+#~ "= Сол\n"
+#~ "= Тавзеҳ\n"
+
+#~ msgid "Olle Haellnaes (compiling fixes)"
+#~ msgstr "Olle Haellnaes (ҷамъкунии масъалаҳо)"
+
+#~ msgid "Olle Haellnaes"
+#~ msgstr "Olle Haellnaes"

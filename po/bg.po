@@ -1,0 +1,5233 @@
+# translation of xmms_bg.po to Bulgarian
+# translation of 13992.0.po to Bulgarian
+# translation of xmms-bg.po to Bulgarian
+# xmms BULGARIAN .pot file.
+# Copyright (C) 2000, 2003, 2004 Free Software Foundation, Inc.
+#
+# Bulgarian on Linux uses cp1251 encoding
+# Yovko Lambrev <yovko@yovko.net>, 2002.
+# Boyan Ivanov <boyan17@bulgaria.com>, 2003, 2004.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xmms_bg\n"
+"Report-Msgid-Bugs-To: http://bugs.xmms.org\n"
+"POT-Creation-Date: 2026-12-11 13:06+0100\n"
+"PO-Revision-Date: 2004-01-21 19:42+0200\n"
+"Last-Translator: Boyan Ivanov <boyan17@bulgaria.com>\n"
+"Language-Team: Bulgarian <dict@linux.zonebg.com>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.0.2\n"
+
+#: Effect/echo_plugin/echo.c:47
+#, c-format
+msgid "Echo Plugin %s"
+msgstr "Echo Plugin %s"
+
+#: Effect/echo_plugin/gui.c:8
+msgid ""
+"Echo Plugin\n"
+"By Johan Levin 1999.\n"
+"\n"
+"Surround echo by Carl van Schaik 1999"
+msgstr ""
+"Ехо plugin\n"
+"от Johan Levin 1999.\n"
+"\n"
+"Съраунд ехо от Carl van Schaik 1999"
+
+#: Effect/echo_plugin/gui.c:24
+msgid "About Echo Plugin"
+msgstr "За ехо plugin"
+
+#: Effect/echo_plugin/gui.c:25 Effect/echo_plugin/gui.c:144
+#: Effect/stereo_plugin/stereo.c:69 Effect/stereo_plugin/stereo.c:145
+#: Effect/surround/surround.c:484 Effect/surround/surround.c:672
+#: Effect/voice/about.c:36 General/ir/about.c:54 General/ir/configure.c:303
+#: General/ir/configure.c:481 General/joystick/about.c:37
+#: General/joystick/configure.c:293 General/song_change/song_change.c:309
+#: Input/cdaudio/configure.c:727 Input/ffmpeg/configure.c:279
+#: Input/ffmpeg/configure.c:647 Input/mod/plugin.c:124 Input/mod/plugin.c:713
+#: Input/tonegen/tonegen.c:55 Output/OSS/about.c:47 Output/OSS/configure.c:353
+#: Output/disk_writer/disk_writer.c:912 Output/esd/about.c:46
+#: Output/esd/configure.c:214 Output/pipewire/pipewire.c:103
+#: Output/pipewire/pipewire.c:259 Output/pulse/pulse.c:107
+#: Output/pulse/pulse.c:323 Output/solaris/about.c:26
+#: Output/solaris/configure.c:291 Output/sun/about.c:38
+#: Output/sun/configure.c:605 Output/alsa/about.c:48
+#: Output/alsa/configure.c:463 Visualization/blur_scope/config.c:110
+#: Visualization/opengl_spectrum/configure.c:87 libxmms/util.c:95
+#: xmms/equalizer.c:1650 xmms/equalizer.c:1670 xmms/equalizer.c:1737
+#: xmms/equalizer.c:1759 xmms/equalizer.c:2061 xmms/input.c:219
+#: xmms/main.c:3662 xmms/playlistwin.c:953 xmms/playlistwin.c:1078
+#: xmms/playlistwin.c:1734 xmms/playlistwin.c:1798 xmms/prefswin.c:513
+#: xmms/prefswin.c:1482 xmms/util.c:639 xmms/util.c:1026
+msgid "Ok"
+msgstr "О'Кей"
+
+#: Effect/echo_plugin/gui.c:84
+msgid "Configure Echo"
+msgstr "Настройки ехо"
+
+#: Effect/echo_plugin/gui.c:97
+msgid "Delay: (ms)"
+msgstr "Закъснение: (ms)"
+
+#: Effect/echo_plugin/gui.c:102
+msgid "Feedback: (%)"
+msgstr "Обратна връзка: (%)"
+
+#: Effect/echo_plugin/gui.c:107
+msgid "Volume: (%)"
+msgstr "Сила: (%)"
+
+#: Effect/echo_plugin/gui.c:130
+msgid "Surround echo"
+msgstr "Съраунд ехо"
+
+#: Effect/echo_plugin/gui.c:152 Effect/stereo_plugin/stereo.c:154
+#: Effect/surround/surround.c:678 General/ir/configure.c:310
+#: General/ir/configure.c:488 General/joystick/configure.c:300
+#: General/song_change/song_change.c:315 Input/cdaudio/configure.c:736
+#: Input/ffmpeg/configure.c:652 Input/mod/plugin.c:720
+#: Output/OSS/configure.c:359 Output/disk_writer/disk_writer.c:919
+#: Output/esd/configure.c:221 Output/pipewire/pipewire.c:264
+#: Output/pulse/pulse.c:328 Output/solaris/configure.c:303
+#: Output/sun/configure.c:613 Output/alsa/configure.c:469
+#: Visualization/blur_scope/config.c:117
+#: Visualization/opengl_spectrum/configure.c:93 xmms/equalizer.c:1651
+#: xmms/equalizer.c:1671 xmms/equalizer.c:1738 xmms/equalizer.c:1760
+#: xmms/equalizer.c:2065 xmms/main.c:1468 xmms/playlistwin.c:1017
+#: xmms/playlistwin.c:1211 xmms/playlistwin.c:1799 xmms/prefswin.c:1486
+#: xmms/util.c:659 xmms/util.c:1025
+msgid "Cancel"
+msgstr "Отказ"
+
+#: Effect/echo_plugin/gui.c:159 Effect/stereo_plugin/stereo.c:161
+#: Effect/surround/surround.c:683 General/joystick/configure.c:306
+#: Output/solaris/configure.c:298 xmms/equalizer.c:2071 xmms/prefswin.c:1490
+msgid "Apply"
+msgstr "Приеми"
+
+#: Effect/stereo_plugin/stereo.c:30
+msgid ""
+"Extra Stereo Plugin\n"
+"\n"
+"By Johan Levin 1999."
+msgstr ""
+"Extra стерео plugin\n"
+"\n"
+"от Johan Levin 1999."
+
+#: Effect/stereo_plugin/stereo.c:42
+#, c-format
+msgid "Extra Stereo Plugin %s"
+msgstr "Extra Stereo Plugin %s"
+
+#: Effect/stereo_plugin/stereo.c:68
+msgid "About Extra Stereo Plugin"
+msgstr "За extra стерео plugin"
+
+#: Effect/stereo_plugin/stereo.c:122
+msgid "Configure Extra Stereo"
+msgstr "Extra стерео настройки"
+
+#: Effect/stereo_plugin/stereo.c:124
+msgid "Effect intensity:"
+msgstr "Интензивност:"
+
+#: Effect/surround/surround.c:161
+#, fuzzy, c-format
+msgid "Surround Plugin %s"
+msgstr "eSound Output Plugin %s"
+
+#: Effect/surround/surround.c:473
+#, fuzzy
+msgid "About Surround Plugin"
+msgstr "За ESounD Plugin"
+
+#: Effect/surround/surround.c:474
+msgid ""
+"Surround plugin\n"
+"By Eric Koldeweij 2026\n"
+"\n"
+"Spreads stereo over 3.0, 4.0, 5.0, 5.1, 6.1 or 7.1\n"
+"speakers: the front speakers play the stereo\n"
+"channels, the centre both, the left surround\n"
+"speakers the left and the right surround speakers\n"
+"the right channel; the LFE channel gets both,\n"
+"optionally low-pass filtered.\n"
+"Works on stereo audio only, mono and surround input are\n"
+"passed unchanged."
+msgstr ""
+
+#: Effect/surround/surround.c:593
+#, fuzzy
+msgid "Surround Configuration"
+msgstr "MikMod конфигурация"
+
+#: Effect/surround/surround.c:603
+msgid "Speakers:"
+msgstr ""
+
+#: Effect/surround/surround.c:604
+msgid "Layout:"
+msgstr ""
+
+#: Effect/surround/surround.c:614
+msgid "The surround setup to emulate."
+msgstr ""
+
+#: Effect/surround/surround.c:618
+msgid "Centre level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:621
+msgid "Level of the centre channel,No effect on the 4.0 layout."
+msgstr ""
+
+#: Effect/surround/surround.c:625
+#, fuzzy
+msgid "Surround level (%):"
+msgstr "Съраунд ехо"
+
+#: Effect/surround/surround.c:628
+msgid "Level of the surround channels"
+msgstr ""
+
+#: Effect/surround/surround.c:631
+#, fuzzy
+msgid "Surround delay (ms):"
+msgstr "Съраунд ехо"
+
+#: Effect/surround/surround.c:635
+msgid ""
+"Delays the surround channels to make the sound seem to come from the front. "
+"50ms maximum.\n"
+"0 = off, 10-20 ms is typical."
+msgstr ""
+
+#: Effect/surround/surround.c:642
+msgid "LFE (subwoofer):"
+msgstr ""
+
+#: Effect/surround/surround.c:643
+msgid "LFE level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:646
+msgid "Level of the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:649
+#, fuzzy
+msgid "Low-pass filter"
+msgstr "Зареди файл(ове)"
+
+#: Effect/surround/surround.c:652
+msgid "Only send low frequencies to the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:655
+msgid "Cutoff frequency (Hz):"
+msgstr ""
+
+#: Effect/surround/surround.c:659
+msgid "Cutoff frequency of the low-pass filter in Hz "
+msgstr ""
+
+#: Effect/voice/about.c:32
+msgid "About Voice Removal Plugin"
+msgstr "За отстраняващия глас plugin"
+
+#: Effect/voice/about.c:33
+msgid ""
+"XMMS Voice Removal Plugin\n"
+"\n"
+"A simple voice removal plugin by Anders Carlsson <andersca@gnu.org>"
+msgstr ""
+"XMMS Plugin за отстраняване на глас\n"
+"\n"
+"Обикновен plugin за отстраняване на глас от Anders Carlsson <andersca@gnu."
+"org>"
+
+#: Effect/voice/voice.c:31
+#, c-format
+msgid "Voice removal plugin %s"
+msgstr "Voice removal plugin %s"
+
+#: General/ir/about.c:30 xmms/prefswin.c:1049 xmms/prefswin.c:1083
+#: xmms/prefswin.c:1151 xmms/prefswin.c:1206 xmms/prefswin.c:1266
+msgid "About"
+msgstr "За"
+
+#: General/ir/about.c:38
+msgid "XMMS IRman Plugin:"
+msgstr "XMMS IRman Plugin:"
+
+#: General/ir/about.c:44
+msgid ""
+"Created by Charles Sielski <stray@teklabs.net>\n"
+"Control XMMS with your TV / VCR / Stereo remote \n"
+"IRman page - http://www.evation.com/irman/"
+msgstr ""
+"Създаден от Charles Sielski <stray@teklabs.net>\n"
+"Управлява XMMS с дистанционното на Вашия телевизор или видео \n"
+"IRman страница - http://www.evation.com/irman/"
+
+#: General/ir/configure.c:27 xmms/main.c:3057 xmms/util.c:955
+msgid "Play"
+msgstr "Свири"
+
+#: General/ir/configure.c:27 General/joystick/configure.c:25 xmms/main.c:3059
+msgid "Stop"
+msgstr "Стоп"
+
+#: General/ir/configure.c:27 xmms/main.c:3058
+msgid "Pause"
+msgstr "Пауза"
+
+#: General/ir/configure.c:28
+msgid "Prev"
+msgstr " Предх"
+
+#: General/ir/configure.c:28 xmms/main.c:3060
+msgid "Next"
+msgstr "Следв"
+
+#: General/ir/configure.c:28
+msgid "Vol +"
+msgstr "Сила +"
+
+#: General/ir/configure.c:29
+msgid "Seek -5s"
+msgstr "Търси -5s"
+
+#: General/ir/configure.c:29
+msgid "Seek +5s"
+msgstr "Търси +5s"
+
+#: General/ir/configure.c:29
+msgid "Vol -"
+msgstr "Сила -"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:27 xmms/main.c:2968
+msgid "Shuffle"
+msgstr "Случайно"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:28 xmms/main.c:2967
+msgid "Repeat"
+msgstr "Повтори"
+
+#: General/ir/configure.c:30 xmms/playlistwin.c:316 xmms/prefswin.c:1411
+msgid "Playlist"
+msgstr "Плейлист"
+
+#: General/ir/configure.c:31
+msgid "+100"
+msgstr "+100"
+
+#: General/ir/configure.c:35
+msgid "0"
+msgstr "0"
+
+#: General/ir/configure.c:35
+msgid "1"
+msgstr "1"
+
+#: General/ir/configure.c:35
+msgid "2"
+msgstr "2"
+
+#: General/ir/configure.c:35
+msgid "3"
+msgstr "3"
+
+#: General/ir/configure.c:35
+msgid "4"
+msgstr "4"
+
+#: General/ir/configure.c:36
+msgid "5"
+msgstr "5"
+
+#: General/ir/configure.c:36
+msgid "6"
+msgstr "6"
+
+#: General/ir/configure.c:36
+msgid "7"
+msgstr "7"
+
+#: General/ir/configure.c:36
+msgid "8"
+msgstr "8"
+
+#: General/ir/configure.c:36
+msgid "9"
+msgstr "9"
+
+#: General/ir/configure.c:210
+#, c-format
+msgid "`%s' Button Setup"
+msgstr "`%s' Бутон Настройка"
+
+#: General/ir/configure.c:220
+msgid "Enter code or use remote"
+msgstr "Въведете код или ползвайте дистанционно"
+
+#: General/ir/configure.c:358
+msgid "XMMS IRman Configuration"
+msgstr "XMMS IRman конфигурация"
+
+#: General/ir/configure.c:372 Input/cdaudio/configure.c:457
+#: Input/cdaudio/configure.c:465 Output/pipewire/pipewire.c:229
+#: Output/pulse/pulse.c:297
+msgid "Device:"
+msgstr "Устройство:"
+
+#: General/ir/configure.c:381
+msgid "Device: "
+msgstr "Устройство: "
+
+#: General/ir/configure.c:391
+msgid "IR code length: "
+msgstr "IR дължина:"
+
+#: General/ir/configure.c:404
+msgid "Controls:"
+msgstr "Контроли:"
+
+#: General/ir/configure.c:444
+msgid "Playlists:"
+msgstr "Списък:"
+
+#: General/ir/configure.c:473 Input/ffmpeg/configure.c:521
+msgid "General"
+msgstr "Общо"
+
+#: General/ir/ir.c:50
+#, c-format
+msgid "IRman Control %s"
+msgstr "IRman Control %s"
+
+#: General/ir/ir.c:208
+#, c-format
+msgid "unable to open port `%s' (%s)\n"
+msgstr "невъзможно отваряне на порт `%s' (%s)\n"
+
+#: General/joystick/about.c:30
+msgid "About Joystick Driver"
+msgstr " За джойстик драйвера"
+
+#: General/joystick/about.c:31
+msgid ""
+"Joystick Control Plugin\n"
+"\n"
+"Created by Tim Ferguson <timf@dgs.monash.edu.au>.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"5+ button support by Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"Control XMMS with one or two joysticks.\n"
+msgstr ""
+"Plugin за джойстик\n"
+"\n"
+" Създаден от Tim Ferguson <timf@dgs.monash.edu.au>.\n"
+" http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+" Поддръжка на 5+ бутона от Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+" Управлява XMMS с един или два джойстика.\n"
+
+#: General/joystick/configure.c:25
+msgid "Play/Pause"
+msgstr "Свири/Пауза"
+
+#: General/joystick/configure.c:25
+msgid "Next Track"
+msgstr "Следващо"
+
+#: General/joystick/configure.c:25
+msgid "Prev Track"
+msgstr "Предходно"
+
+#: General/joystick/configure.c:26
+msgid "Fwd 5 tracks"
+msgstr "Напред 5"
+
+#: General/joystick/configure.c:26
+msgid "Back 5 tracks"
+msgstr "Назад 5"
+
+#: General/joystick/configure.c:26
+msgid "Volume Up"
+msgstr "Сила +"
+
+#: General/joystick/configure.c:27
+msgid "Volume Down"
+msgstr "Сила -"
+
+#: General/joystick/configure.c:27
+msgid "Forward 5s"
+msgstr "Напред 5s"
+
+#: General/joystick/configure.c:27
+msgid "Rewind 5s"
+msgstr "Назад 5s"
+
+#: General/joystick/configure.c:28
+msgid "Alternate"
+msgstr "Размени"
+
+#: General/joystick/configure.c:28
+msgid "Nothing"
+msgstr "Нищо"
+
+#: General/joystick/configure.c:103
+msgid "XMMS Joystick Configuration"
+msgstr "XMMS джойстик конфигурация"
+
+#: General/joystick/configure.c:127
+msgid "Devices:"
+msgstr "Устройства:"
+
+#: General/joystick/configure.c:137
+msgid "Joystick 1:"
+msgstr "Джойстик 1:"
+
+#: General/joystick/configure.c:149
+msgid "Joystick 2:"
+msgstr "Джойстик 2:"
+
+#: General/joystick/configure.c:161
+msgid "Sensitivity (10-32767):"
+msgstr "Чувствителност (10-32767):"
+
+#: General/joystick/configure.c:192
+msgid "Directionals:"
+msgstr "Направления:"
+
+#: General/joystick/configure.c:224
+msgid "Directionals (alternate):"
+msgstr "Направления (алтерн.):"
+
+#: General/joystick/configure.c:256
+msgid "Buttons:"
+msgstr "Бутони:"
+
+#: General/joystick/configure.c:267
+#, c-format
+msgid "Button %d:"
+msgstr "Бутон %d:"
+
+#: General/joystick/joy.c:59
+#, c-format
+msgid "Joystick Control %s"
+msgstr "Джойстик контрол %s"
+
+#: General/joystick/joy.c:169
+msgid "Joystick Control"
+msgstr "Джойстик контрол"
+
+#: General/joystick/joy.c:247 General/joystick/joy.c:323
+msgid ""
+"\n"
+"Joystick Control: error reading"
+msgstr ""
+"\n"
+"Джойстик контрол: грешка при четене"
+
+#: General/song_change/song_change.c:46
+#, c-format
+msgid "Song Change %s"
+msgstr "Промяна на песента %s"
+
+#: General/song_change/song_change.c:132 xmms/prefswin.c:504
+msgid "Warning"
+msgstr "Внимание"
+
+#: General/song_change/song_change.c:143
+msgid ""
+"Filename and song title tags should be inside double quotes (\").  Not doing "
+"so might be a security risk.  Continue anyway?"
+msgstr ""
+"Имената на файловете и таговете със заглавия трябва да бъдат в двойни "
+"кавички (\").  Ако те не са,това може да доведе до риск за сигурността.  "
+"Желате ли да продължите?"
+
+#: General/song_change/song_change.c:156 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "Yes"
+msgstr "Да"
+
+#: General/song_change/song_change.c:166 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "No"
+msgstr "Не"
+
+#: General/song_change/song_change.c:234
+msgid "Song Change Configuration"
+msgstr "Конфигурация за смяна на песните"
+
+#: General/song_change/song_change.c:241
+msgid "Song change"
+msgstr "Промяна на песента"
+
+#: General/song_change/song_change.c:247
+msgid "Playlist end"
+msgstr "Край на плейлиста"
+
+#: General/song_change/song_change.c:254
+#, c-format
+msgid ""
+"Shell-command to run when xmms changes song.  It can optionally include the "
+"string %%s which will be replaced by the new song title."
+msgstr ""
+"Shell-команда за изпълнение, когато xmms сменя песен. Може да съдържа "
+"незадължителен стринг %%s който ще бъде заместен от ново заглавие на песен."
+
+#: General/song_change/song_change.c:267 General/song_change/song_change.c:291
+msgid "Command:"
+msgstr "Команда:"
+
+#: General/song_change/song_change.c:281
+msgid "Shell-command to run when xmms reaches the end of the playlist."
+msgstr ""
+"Shell-команда, която се изпълнява, когато xmms стигне в края на плейлиста."
+
+#: Input/cdaudio/cdaudio.c:163
+#, c-format
+msgid "CD Audio Player %s"
+msgstr "CD Audio Player %s"
+
+#: Input/cdaudio/cdaudio.c:851 Input/cdaudio/cdaudio.c:861
+#, c-format
+msgid "CD Audio Track %02u"
+msgstr "CD звуков запис %02u"
+
+#: Input/cdaudio/cddb.c:883 xmms/about.c:356 xmms/equalizer.c:1817
+#: xmms/equalizer.c:1833 xmms/input.c:447 xmms/main.c:1895 xmms/skinwin.c:125
+#: xmms/util.c:949
+msgid "Close"
+msgstr "Затвори"
+
+#: Input/cdaudio/cdinfo.c:158 Input/cdaudio/cdinfo.c:159
+#: Input/cdaudio/cdinfo.c:160
+msgid "(unknown)"
+msgstr "(неизвестно)"
+
+#: Input/cdaudio/configure.c:235 Input/cdaudio/configure.c:251
+#: Input/cdaudio/configure.c:624
+#, c-format
+msgid "Drive %d"
+msgstr "Drive %d"
+
+#: Input/cdaudio/configure.c:305
+#, c-format
+msgid ""
+"Failed to open device %s\n"
+"Error: %s\n"
+"\n"
+msgstr ""
+"Не мога да изтрия отворя у-во %s\n"
+"Грешка: %s\n"
+"\n"
+
+#: Input/cdaudio/configure.c:316
+msgid ""
+"Failed to read \"Table of Contents\"\n"
+"Maybe no disc in the drive?\n"
+"\n"
+msgstr ""
+"Грешка при четене на \"съдържанието\"\n"
+"Може би няма диск в устройството?\n"
+"\n"
+
+#: Input/cdaudio/configure.c:322
+#, c-format
+msgid ""
+"Device %s OK.\n"
+"Disc has %d tracks"
+msgstr ""
+"Устройство %s добре.\n"
+"Дискът има %d пътечки"
+
+#: Input/cdaudio/configure.c:340
+#, c-format
+msgid " (%d data tracks)"
+msgstr " (%d информационни пътечки)"
+
+#: Input/cdaudio/configure.c:344
+#, c-format
+msgid ""
+"\n"
+"Total length: %d:%.2d\n"
+msgstr ""
+"\n"
+"Обща дължина: %d:%.2d\n"
+
+#: Input/cdaudio/configure.c:352
+msgid "Digital audio extraction not tested as the disc has no audio tracks\n"
+msgstr "Не е изпробвано цифрово аудио,защото дискът няма аудио пътечки\n"
+
+#: Input/cdaudio/configure.c:377
+msgid ""
+"Digital audio extraction test: OK\n"
+"\n"
+msgstr ""
+"Изпробване на цифрово аудио:Добре\n"
+"\n"
+
+#: Input/cdaudio/configure.c:383
+#, c-format
+msgid ""
+"Digital audio extraction test failed: %s\n"
+"\n"
+msgstr ""
+"Тестът за цифрово аудио се провали : %s\n"
+"\n"
+
+#: Input/cdaudio/configure.c:399
+#, c-format
+msgid ""
+"Failed to check directory %s\n"
+"Error: %s"
+msgstr ""
+"Не мога да проверя директория %s\n"
+"Грешка:%s."
+
+#: Input/cdaudio/configure.c:408
+#, c-format
+msgid "Error: %s exists, but is not a directory"
+msgstr "Грешка: %s съществува,но не е директория"
+
+#: Input/cdaudio/configure.c:413
+#, c-format
+msgid "Directory %s OK."
+msgstr "Директория %s е добре"
+
+#: Input/cdaudio/configure.c:474
+msgid "Directory:"
+msgstr "Директория:"
+
+#: Input/cdaudio/configure.c:483
+msgid "Play mode:"
+msgstr "Режим на просвирване:"
+
+#: Input/cdaudio/configure.c:489
+msgid "Analog"
+msgstr "Аналогов"
+
+#: Input/cdaudio/configure.c:493
+msgid "Digital audio extraction"
+msgstr "Цифрово аудио"
+
+#: Input/cdaudio/configure.c:503
+msgid "Volume control:"
+msgstr "Контрол на звука:"
+
+#: Input/cdaudio/configure.c:509
+msgid "No mixer"
+msgstr "Без миксер"
+
+#: Input/cdaudio/configure.c:512
+msgid "CD-ROM drive"
+msgstr "CD-ROM устройство"
+
+#: Input/cdaudio/configure.c:515
+msgid "OSS mixer"
+msgstr "OSS миксер"
+
+#: Input/cdaudio/configure.c:548
+msgid "Check drive..."
+msgstr "Проверка на устройство..."
+
+#: Input/cdaudio/configure.c:554
+msgid "Remove drive"
+msgstr "Изтриване на драйв"
+
+#: Input/cdaudio/configure.c:600
+msgid "CD Audio Player Configuration"
+msgstr "CD аудио плейър конфигурация"
+
+#: Input/cdaudio/configure.c:635
+msgid "Add drive"
+msgstr "Добавяне на драйв"
+
+#: Input/cdaudio/configure.c:646
+msgid "Device"
+msgstr "Устройство"
+
+#: Input/cdaudio/configure.c:655
+msgid "CDDB:"
+msgstr "CDDB:"
+
+#: Input/cdaudio/configure.c:666
+msgid "Use CDDB"
+msgstr "Ползвай CDDB"
+
+#: Input/cdaudio/configure.c:670
+msgid "Show network window"
+msgstr "Покажи мрежови прозорец"
+
+#: Input/cdaudio/configure.c:680
+msgid "CDDB server:"
+msgstr "CDDB сървър:"
+
+#: Input/cdaudio/configure.c:691
+msgid "Track names:"
+msgstr "Имена на записи:"
+
+#: Input/cdaudio/configure.c:697 Input/ffmpeg/configure.c:526
+msgid "Override generic titles"
+msgstr "Припокрий общите заглавия"
+
+#: Input/cdaudio/configure.c:710
+msgid "Name format:"
+msgstr "Формат на име:"
+
+#: Input/cdaudio/configure.c:720
+msgid "CD Info"
+msgstr "CD информация"
+
+#: Input/ffmpeg/configure.c:269
+#, c-format
+msgid ""
+"XMMS FFmpeg driver\n"
+"\n"
+"Plays the audio formats of FFmpeg (libavformat %s, libavcodec %s)\n"
+"that the other input plugins don't handle: AAC, ALAC, AC-3, Opus,\n"
+"Musepack, Monkey's Audio, WMA, RealAudio, VQF, WavPack and more.\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"Author: Eric Koldeweij (eric@no-sense.net)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:279
+#, fuzzy
+msgid "About FFmpeg Input Plugin"
+msgstr "Входни plugins"
+
+#: Input/ffmpeg/configure.c:418 Output/OSS/configure.c:309
+#: Output/esd/configure.c:169 Output/pipewire/pipewire.c:239
+#: Output/pulse/pulse.c:306 Output/solaris/configure.c:256
+#: Output/sun/configure.c:285
+msgid "Buffering:"
+msgstr "Буфериране:"
+
+#: Input/ffmpeg/configure.c:422
+msgid "Buffer size (kb):"
+msgstr "Размер на буфера (kb):"
+
+#: Input/ffmpeg/configure.c:425 Output/OSS/configure.c:330
+#: Output/esd/configure.c:196 Output/solaris/configure.c:277
+#: Output/sun/configure.c:316
+msgid "Pre-buffer (percent):"
+msgstr "Предв. буфер. (%):"
+
+#: Input/ffmpeg/configure.c:428
+msgid "Proxy:"
+msgstr "Прокси:"
+
+#: Input/ffmpeg/configure.c:429
+msgid "Use proxy"
+msgstr "Ползвай прокси"
+
+#: Input/ffmpeg/configure.c:439 Output/esd/configure.c:111
+#: Output/esd/configure.c:142
+msgid "Host:"
+msgstr "Хост:"
+
+#: Input/ffmpeg/configure.c:443 Output/esd/configure.c:151
+msgid "Port:"
+msgstr "Порт:"
+
+#: Input/ffmpeg/configure.c:445
+msgid "Use authentication"
+msgstr "Ползвай аутентикация"
+
+#: Input/ffmpeg/configure.c:455
+msgid "Username:"
+msgstr "Потребител:"
+
+#: Input/ffmpeg/configure.c:459
+msgid "Password:"
+msgstr "Парола:"
+
+#: Input/ffmpeg/configure.c:468
+msgid "Save stream to disk:"
+msgstr "Запиши потока на диск:"
+
+#: Input/ffmpeg/configure.c:469
+msgid "Save stream to disk"
+msgstr "Запиши потока на диск"
+
+#: Input/ffmpeg/configure.c:472
+msgid ""
+"The stream is saved as received, named after the station or the URL, with "
+"the extension of its format"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:479
+#, fuzzy
+msgid "Select directory"
+msgstr "Изберете директория за добавяне:"
+
+#: Input/ffmpeg/configure.c:483 Output/disk_writer/disk_writer.c:864
+msgid "Path:"
+msgstr "Път:"
+
+#: Input/ffmpeg/configure.c:488
+#, fuzzy
+msgid "Stream titles:"
+msgstr "Запиши потока на диск:"
+
+#: Input/ffmpeg/configure.c:489
+#, fuzzy
+msgid "Show SHOUTcast/Icecast stream titles"
+msgstr "Разреши SHOUT/Icecast именуване на поток"
+
+#: Input/ffmpeg/configure.c:508
+#, fuzzy
+msgid "FFmpeg Configuration"
+msgstr "MikMod конфигурация"
+
+#: Input/ffmpeg/configure.c:522
+msgid "Streaming"
+msgstr "Стрийминг"
+
+#: Input/ffmpeg/configure.c:525 Input/ffmpeg/ffmpeg.c:1833
+msgid "Title:"
+msgstr "Заглавие:"
+
+#: Input/ffmpeg/configure.c:536 xmms/prefswin.c:1463
+msgid "Title format:"
+msgstr "Формат на заглавие:"
+
+#: Input/ffmpeg/configure.c:546
+#, fuzzy
+msgid "ReplayGain:"
+msgstr "ReplayGain"
+
+#: Input/ffmpeg/configure.c:547
+msgid "Use ReplayGain information from the tags"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:550
+msgid ""
+"REPLAYGAIN_* tags, Opus R128 gain tags and the gain fields in Musepack "
+"headers"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:562
+msgid "Gain:"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:565
+#, fuzzy
+msgid "Track"
+msgstr "Следващо"
+
+#: Input/ffmpeg/configure.c:567 libxmms/titlestring.c:318
+msgid "Album"
+msgstr "Албум"
+
+#: Input/ffmpeg/configure.c:571
+msgid "Falls back to the album gain if a file has no track gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:573
+msgid "Falls back to the track gain if a file has no album gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:579
+msgid "Preamp (dB):"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:585
+msgid ""
+"Added to the ReplayGain value; files without ReplayGain tags are not changed"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:590
+msgid "Prevent clipping (uses the peak tags)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:596 Output/pipewire/pipewire.c:221
+#: Output/pulse/pulse.c:269
+#, fuzzy
+msgid "Output:"
+msgstr "Изходни портове:"
+
+#: Input/ffmpeg/configure.c:597
+msgid "Dither after ReplayGain and equalizer"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:600
+msgid ""
+"Lossless files are played at their own bit depth, lossy files at 24 bit.  "
+"When ReplayGain or the equalizer change the samples, they are dithered "
+"instead of rounded."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:607
+#, fuzzy
+msgid "Detect file type by:"
+msgstr "Разпознаване на типа:"
+
+#: Input/ffmpeg/configure.c:608
+msgid "Content"
+msgstr "Съдържание"
+
+#: Input/ffmpeg/configure.c:610
+msgid "Extension"
+msgstr "Разширение"
+
+#: Input/ffmpeg/configure.c:612
+msgid "Extension and content"
+msgstr "Разширение и съдържание"
+
+#: Input/ffmpeg/configure.c:614
+msgid ""
+"Open every file added to the playlist and let FFmpeg look for an audio "
+"stream.  Finds files with any name, but adding large directories is slow.  "
+"WAV and module files are then played by FFmpeg too."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:620
+msgid ""
+"Files with a known extension are accepted by name, all other files are "
+"opened and checked."
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:166
+#, fuzzy, c-format
+msgid "FFmpeg %s input plugin"
+msgstr "ALSA %s изходен модул"
+
+#: Input/ffmpeg/ffmpeg.c:1701 Input/mod/plugin.c:576
+msgid "Stereo"
+msgstr "Стерео"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Joint stereo"
+msgstr "Реално стерео"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Dual channel"
+msgstr "Два канала"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Single channel"
+msgstr "Един канал"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "None"
+msgstr "Няма"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "50/15 ms"
+msgstr "50/15 ms"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "Reserved"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1705
+#, fuzzy
+msgid "CCITT J.17"
+msgstr "CCIT J.17"
+
+#: Input/ffmpeg/ffmpeg.c:1747
+#, fuzzy, c-format
+msgid ""
+"MPEG-%s Layer %d, %s\n"
+"Error protection: %s\n"
+"Copyright: %s\n"
+"Original: %s\n"
+"Emphasis: %s"
+msgstr ""
+"%s\n"
+"Предпазване от грешки: %s\n"
+"Copyright: %s\n"
+"Оригинал: %s\n"
+"Emphasis: %s"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Album gain"
+msgstr "Album gain:"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Track gain"
+msgstr "Track gain:"
+
+#: Input/ffmpeg/ffmpeg.c:1773
+#, c-format
+msgid ", peak %.4f"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1784
+#, fuzzy
+msgid "ReplayGain:\n"
+msgstr "ReplayGain"
+
+#: Input/ffmpeg/ffmpeg.c:1813 xmms/input.c:412
+msgid "Filename:"
+msgstr "Име на файл:"
+
+#: Input/ffmpeg/ffmpeg.c:1826
+#, fuzzy
+msgid "Tags:"
+msgstr "ID3 тагове:"
+
+#: Input/ffmpeg/ffmpeg.c:1834
+msgid "Artist:"
+msgstr "Изпълнител:"
+
+#: Input/ffmpeg/ffmpeg.c:1835
+msgid "Album:"
+msgstr "Албум:"
+
+#: Input/ffmpeg/ffmpeg.c:1836
+msgid "Comment:"
+msgstr "Коментар:"
+
+#: Input/ffmpeg/ffmpeg.c:1837
+msgid "Year:"
+msgstr "Година:"
+
+#: Input/ffmpeg/ffmpeg.c:1838
+msgid "Track number:"
+msgstr "Номер:"
+
+#: Input/ffmpeg/ffmpeg.c:1839
+msgid "Genre:"
+msgstr "Жанр:"
+
+#: Input/ffmpeg/ffmpeg.c:1846
+msgid "OK"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1852
+#, fuzzy
+msgid "Stream Info:"
+msgstr "Стрийминг"
+
+#: Input/ffmpeg/ffmpeg.c:1881 xmms/input.c:401
+#, c-format
+msgid "File Info - %s"
+msgstr "Файлова информация - %s"
+
+#: Input/ffmpeg/ffmpeg.c:1913
+#, c-format
+msgid "Format: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1915
+#, c-format
+msgid "Codec: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1917
+#, c-format
+msgid "Channels: %d"
+msgstr "Канали: %d"
+
+#: Input/ffmpeg/ffmpeg.c:1919
+#, c-format
+msgid "Bits per sample: %d"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1920
+msgid "Bits per sample: lossy"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1921
+#, c-format
+msgid "Samplerate: %d Hz"
+msgstr "Семплиране: %d Hz"
+
+#: Input/ffmpeg/ffmpeg.c:1924
+#, fuzzy, c-format
+msgid "Length: %d:%02d"
+msgstr "Дължина: %d:%.2d"
+
+#: Input/ffmpeg/ffmpeg.c:1927
+#, fuzzy
+msgid "File size: %"
+msgstr "Размер на файла: %d B"
+
+#: Input/ffmpeg/ffmpeg.c:1931
+#, fuzzy, c-format
+msgid "Encoder: %s"
+msgstr "Декодер:"
+
+#: Input/ffmpeg/ffmpeg.c:1950
+#, fuzzy
+msgid "Bitrate: variable, average %"
+msgstr ""
+"Битрейт: Променлива,\n"
+"сред. битрейт: %d kb/s"
+
+#: Input/ffmpeg/ffmpeg.c:1957 Input/ffmpeg/ffmpeg.c:1965
+#, fuzzy
+msgid "Bitrate: %"
+msgstr "Бит.честота: %d kb/s"
+
+#: Input/ffmpeg/stream.c:506
+#, c-format
+msgid "PRE-BUFFERING: %dKB/%dKB"
+msgstr "ПРЕДВ.БУФЕРИРАНЕ: %dKB/%dKB"
+
+#: Input/ffmpeg/stream.c:643
+#, fuzzy
+msgid "CONNECTING"
+msgstr "СВЪРЗВАНЕ КЪМ %s:%d"
+
+#: Input/mod/plugin.c:87
+msgid "About mikmod plugin"
+msgstr "За mikmod plugin"
+
+#: Input/mod/plugin.c:114
+msgid ""
+"Mikmod Plugin\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"Ported to xmms by J. Nick Koston"
+msgstr ""
+"Mikmod Plugin\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"Пренаписан за xmms от J. Nick Koston"
+
+#: Input/mod/plugin.c:191
+#, c-format
+msgid "MikMod Player %s"
+msgstr "MikMod Player %s"
+
+#: Input/mod/plugin.c:442
+msgid "Couldn't load mod"
+msgstr "Не мога да заредя mod"
+
+#: Input/mod/plugin.c:507
+msgid "MikMod Configuration"
+msgstr "MikMod конфигурация"
+
+#: Input/mod/plugin.c:532
+msgid "Resolution:"
+msgstr "Резолюция:"
+
+#: Input/mod/plugin.c:543
+msgid "16 bit"
+msgstr "16 бита"
+
+#: Input/mod/plugin.c:554
+msgid "8 bit"
+msgstr "8 бита"
+
+#: Input/mod/plugin.c:565
+msgid "Channels:"
+msgstr "Канали:"
+
+#: Input/mod/plugin.c:587
+msgid "Mono"
+msgstr "Моно"
+
+#: Input/mod/plugin.c:598
+msgid "Downsample:"
+msgstr "Семплиране:"
+
+#: Input/mod/plugin.c:609
+msgid "1:1 (44 kHz)"
+msgstr "1:1 (44 kHz)"
+
+#: Input/mod/plugin.c:620
+msgid "1:2 (22 kHz)"
+msgstr "1:2 (22 kHz)"
+
+#: Input/mod/plugin.c:631
+msgid "1:4 (11 kHz)"
+msgstr "1:4 (11 kHz)"
+
+#: Input/mod/plugin.c:646
+msgid "Look for hidden patterns in modules "
+msgstr "Търси за скрити шаблони в модулите"
+
+#: Input/mod/plugin.c:656
+msgid "Use surround mixing"
+msgstr "Ползвай surround миксиране"
+
+#: Input/mod/plugin.c:666
+msgid "Force volume fade at the end of the module"
+msgstr "Увеличи заглъхването на звука в края на модула"
+
+#: Input/mod/plugin.c:676
+msgid "Use interpolation"
+msgstr "Ползвай интерполация"
+
+#: Input/mod/plugin.c:686
+msgid "Default panning separation"
+msgstr "Разделяне по подразбиране"
+
+#: Input/mod/plugin.c:698
+msgid "Quality"
+msgstr "Kaчество"
+
+#: Input/mod/plugin.c:703 xmms/equalizer.c:2013 xmms/equalizer.c:2049
+#: xmms/main.c:3053 xmms/prefswin.c:1285 xmms/prefswin.c:1397
+#: xmms/prefswin.c:1404
+msgid "Options"
+msgstr "Опции"
+
+#: Input/tonegen/tonegen.c:49
+msgid "About Tone Generator"
+msgstr "За тон генератора"
+
+#: Input/tonegen/tonegen.c:51
+#, fuzzy
+msgid ""
+"Sine tone generator by Haavard Kvaalen <havardk@xmms.org>\n"
+"Modified by Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"To use it, add a URL: tone://frequency1;frequency2;frequency3;...\n"
+"e.g. tone://2000;2005 to play a 2000Hz tone and a 2005Hz tone"
+msgstr ""
+"Синус тон генератор от Hааvard Kvааlen <havardk@xmms.org>\n"
+"Модифициран от Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"За да го използвате добавете URL: tone://честота1;честота2;честота3;...\n"
+"например tone://2000;2005 за да просвирите тон с 2000Hz и с 2005Hz"
+
+#: Input/tonegen/tonegen.c:189
+msgid "Tone Generator: "
+msgstr "Тон генератор: "
+
+#: Input/tonegen/tonegen.c:300
+#, c-format
+msgid "Tone Generator %s"
+msgstr "Тон генератор: %s"
+
+#: Input/wav/wav.c:57
+#, c-format
+msgid "Wave Player %s"
+msgstr "Wave Player %s"
+
+#: Output/OSS/OSS.c:44
+#, c-format
+msgid "OSS Driver %s"
+msgstr "OSS Driver %s"
+
+#: Output/OSS/about.c:32
+msgid "About OSS Driver"
+msgstr "За OSS драйверa"
+
+#: Output/OSS/about.c:33
+msgid ""
+"XMMS OSS Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"XMMS OSS Driver\n"
+"\n"
+" Тази програма е свободен софтуер; можете да я разпространявате и/или "
+"модифицирате\n"
+"по правилата и условията на GNU Всеобщия обществен лиценз, публикуван от\n"
+"Free Software Foundation като версия 2 на Лиценза или\n"
+"(по Ваш избор) друга по-късна версия.\n"
+"\n"
+"Тази програма се разпространява с надеждата, че ще бъде полезна,\n"
+"но БЕЗ ВСЯКАКВА ГАРАНЦИЯ включително и без гаранциите по подразбиране,\n"
+"наложени от продаваемостта или приложимостта за определена цел.  За повече\n"
+"подробности вижте GNU Всеобщия публичен лиценз.\n"
+"\n"
+"Вие трябва да сте получили копие на GNU Всеобщия публичен лиценз\n"
+"заедно с тази програма; ако не сте пишете на Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+
+#: Output/OSS/configure.c:156
+#, c-format
+msgid "Default (%s)"
+msgstr "Подразбира се (%s)"
+
+#: Output/OSS/configure.c:178 Output/pipewire/pipewire.c:135
+#: Output/pulse/pulse.c:141 Output/pulse/pulse.c:281 xmms/equalizer.c:136
+#: xmms/equalizer.c:148
+msgid "Default"
+msgstr "По подразбиране"
+
+#: Output/OSS/configure.c:203
+msgid "OSS Driver configuration"
+msgstr "OSS Driver конфигурация"
+
+#: Output/OSS/configure.c:217 Output/sun/configure.c:210
+#: Output/alsa/configure.c:338
+msgid "Audio device:"
+msgstr "Аудио устройство:"
+
+#: Output/OSS/configure.c:236 Output/OSS/configure.c:281
+msgid "Use alternate device:"
+msgstr "Ползвай друго устройство:"
+
+#: Output/OSS/configure.c:262 Output/sun/configure.c:247
+#: Output/alsa/configure.c:401
+msgid "Mixer device:"
+msgstr "Миксер:"
+
+#: Output/OSS/configure.c:307 Output/solaris/configure.c:254
+#: Output/sun/configure.c:274
+msgid "Devices"
+msgstr "Устройства"
+
+#: Output/OSS/configure.c:321 Output/esd/configure.c:182
+#: Output/solaris/configure.c:268 Output/sun/configure.c:298
+msgid "Buffer size (ms):"
+msgstr "Размер на буфера (ms):"
+
+#: Output/OSS/configure.c:337 Output/esd/configure.c:207
+#: Output/solaris/configure.c:284 Output/sun/configure.c:330
+msgid "Buffering"
+msgstr "Буфериране"
+
+#: Output/OSS/configure.c:338
+msgid "Mixer Settings:"
+msgstr "Миксер настройки:"
+
+#: Output/OSS/configure.c:343
+msgid "Volume controls Master not PCM"
+msgstr "Контроли на силата (не PCM)"
+
+#: Output/OSS/configure.c:346 Output/sun/configure.c:422
+msgid "Mixer"
+msgstr "Миксер"
+
+#: Output/disk_writer/disk_writer.c:215
+#, c-format
+msgid "Disk Writer Plugin %s"
+msgstr "Disk Writer Plugin %s"
+
+#: Output/disk_writer/disk_writer.c:270
+#, c-format
+msgid ""
+"The file \"%s\" already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:274
+#, fuzzy
+msgid "Disk Writer"
+msgstr "Disk Writer Plugin %s"
+
+#: Output/disk_writer/disk_writer.c:393
+msgid ""
+"You cannot use the Disk Writer plugin\n"
+"when you're running in realtime mode."
+msgstr ""
+"Не можете да ползвате Disk Writer plugin-а,\n"
+"когато сте в режим на реално време."
+
+#: Output/disk_writer/disk_writer.c:791
+msgid "Select the directory where you want to store the output files:"
+msgstr "Изберете директория за запис на изходните файлове:"
+
+#: Output/disk_writer/disk_writer.c:853
+msgid "Disk Writer Configuration"
+msgstr "Disk Writer конфигурация"
+
+#: Output/disk_writer/disk_writer.c:879 xmms/prefswin.c:1421
+#: xmms/prefswin.c:1440
+msgid "Browse"
+msgstr "Посочи"
+
+#: Output/disk_writer/disk_writer.c:886
+msgid "Apply the active effect plugin"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:889
+msgid ""
+"Write the audio as processed by the effect plugin selected in the "
+"preferences.  Takes effect from the next song."
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:895
+msgid "Write 16-bit WAV files only"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:898
+msgid ""
+"Convert 24-bit audio to 16 bit instead of writing 24-bit WAV files.  Takes "
+"effect from the next song."
+msgstr ""
+
+#: Output/esd/about.c:31
+msgid "About ESounD Plugin"
+msgstr "За ESounD Plugin"
+
+#: Output/esd/about.c:32
+msgid ""
+"XMMS ESounD Plugin\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"XMMS ESounD Plugin\n"
+"\n"
+" Тази програма е свободен софтуер; можете да я разпространявате и/или "
+"модифицирате\n"
+"по правилата и условията на GNU Всеобщия обществен лиценз, публикуван от\n"
+"Free Software Foundation като версия 2 на Лиценза или\n"
+"(по Ваш избор) друга по-късна версия.\n"
+"\n"
+"Тази програма се разпространява с надеждата, че ще бъде полезна,\n"
+"но БЕЗ ВСЯКАКВА ГАРАНЦИЯ включително и без гаранциите по подразбиране,\n"
+"наложени от продаваемостта или приложимостта за определена цел.  За повече\n"
+"подробности вижте GNU Всеобщия публичен лиценз.\n"
+"\n"
+"Вие трябва да сте получили копие на GNU Всеобщия публичен лиценз\n"
+"заедно с тази програма; ако не сте пишете на Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+
+#: Output/esd/configure.c:101
+msgid "ESD Plugin configuration"
+msgstr "ESD Plugin конфигурация"
+
+#: Output/esd/configure.c:123
+msgid "Use remote host"
+msgstr "Ползвай отдалечен хост"
+
+#: Output/esd/configure.c:130
+msgid "Volume controls OSS mixer"
+msgstr "Контрол на звука на OSS миксер"
+
+#: Output/esd/configure.c:167
+msgid "Server"
+msgstr "Сървър"
+
+#: Output/esd/esd.c:44
+#, c-format
+msgid "eSound Output Plugin %s"
+msgstr "eSound Output Plugin %s"
+
+#: Output/pipewire/pipewire.c:49
+#, fuzzy, c-format
+msgid "PipeWire %s output plugin"
+msgstr "ALSA %s изходен модул"
+
+#: Output/pipewire/pipewire.c:100
+#, fuzzy
+msgid "About PipeWire Output Plugin"
+msgstr "Изходен plugin"
+
+#: Output/pipewire/pipewire.c:101
+msgid ""
+"XMMS PipeWire output plugin\n"
+"\n"
+"Plays audio directly through PipeWire."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:212
+#, fuzzy
+msgid "PipeWire Configuration"
+msgstr "Disk Writer конфигурация"
+
+#: Output/pipewire/pipewire.c:234
+msgid "The PipeWire sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:245 Output/pulse/pulse.c:312
+#, fuzzy
+msgid "Buffer length (ms):"
+msgstr "Размер на буфера (ms):"
+
+#: Output/pipewire/pipewire.c:250
+msgid ""
+"Audio buffered by XMMS ahead of PipeWire.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:49
+#, fuzzy, c-format
+msgid "PulseAudio %s output plugin"
+msgstr "ALSA %s изходен модул"
+
+#: Output/pulse/pulse.c:104
+#, fuzzy
+msgid "About PulseAudio Output Plugin"
+msgstr "eSound Output Plugin %s"
+
+#: Output/pulse/pulse.c:105
+msgid ""
+"PulseAudio output plugin\n"
+"\n"
+"Plays audio through a PulseAudio sound server."
+msgstr ""
+
+#: Output/pulse/pulse.c:260
+#, fuzzy
+msgid "PulseAudio Configuration"
+msgstr "MikMod конфигурация"
+
+#: Output/pulse/pulse.c:277
+#, fuzzy
+msgid "Server:"
+msgstr "Сървър"
+
+#: Output/pulse/pulse.c:289
+msgid ""
+"Leave empty to use the default server.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:302
+msgid "The PulseAudio sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/solaris/Sun.c:31
+#, c-format
+msgid "Solaris audio plugin %s"
+msgstr "Solaris аудио plugin %s"
+
+#: Output/solaris/about.c:22
+msgid "About Solaris Audio Driver"
+msgstr "За Solaris аудио драйвера"
+
+#: Output/solaris/about.c:23
+msgid ""
+"XMMS Solaris Audio Driver\n"
+"\n"
+"Written by John Riddoch (jr@scms.rgu.ac.uk)\n"
+"with help from many contributors."
+msgstr ""
+"XMMS Solaris аудио драйвера\n"
+"\n"
+"Написан от John Riddoch (jr@scms.rgu.ac.uk)\n"
+"с помощта на много сътрудници."
+
+#: Output/solaris/configure.c:116
+#, c-format
+msgid "Default - %s"
+msgstr "Подразбира се - %s"
+
+#: Output/solaris/configure.c:139
+#, c-format
+msgid "Soundcard #%d - %s"
+msgstr "Звукова карта #%d - %s"
+
+#: Output/solaris/configure.c:172
+msgid "Configure Solaris driver"
+msgstr "Конфигурация на Solaris драйвер"
+
+#: Output/solaris/configure.c:213
+msgid "Always use AUDIODEV environment variable"
+msgstr "Винаги ползвайте AUDIODEV променливата на обкръжението"
+
+#: Output/solaris/configure.c:219
+msgid "Output ports:"
+msgstr "Изходни портове:"
+
+#: Output/solaris/configure.c:229
+msgid "Line out"
+msgstr "Line out"
+
+#: Output/solaris/configure.c:230
+msgid "Headphones"
+msgstr "Слушалки"
+
+#: Output/solaris/configure.c:231
+msgid "Internal speaker"
+msgstr "Вграден говорител"
+
+#: Output/sun/about.c:34
+msgid "About the Sun Driver"
+msgstr "Относно Sun драйвера"
+
+#: Output/sun/about.c:35
+msgid ""
+"XMMS BSD Sun Driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"Maintainer: <vedge at csoft.org>.\n"
+msgstr ""
+"XMMS BSD Sun Driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"Maintainer: <vedge at csoft.org>.\n"
+
+#: Output/sun/configure.c:228
+msgid "Audio control device:"
+msgstr "Аудио контролно устройство:"
+
+#: Output/sun/configure.c:375
+msgid "Volume controls device:"
+msgstr "Устройство за контрол на звука:"
+
+#: Output/sun/configure.c:388
+msgid "XMMS uses mixer exclusively."
+msgstr "XMMS използва изцяло миксерът."
+
+#: Output/sun/configure.c:523
+msgid "Status"
+msgstr "Статус"
+
+#: Output/sun/configure.c:584
+msgid "Sun driver configuration"
+msgstr "Настройка на Sun драйвер"
+
+#: Output/sun/sun.c:51
+#, c-format
+msgid "BSD Sun Driver %s"
+msgstr "BSD Sun Driver %s"
+
+#: Output/alsa/about.c:32
+msgid "About ALSA Driver"
+msgstr "Относно ALSA драйвера"
+
+#: Output/alsa/about.c:33
+msgid ""
+"XMMS ALSA Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA.\n"
+"Author: Matthieu Sozeau (mattam@altern.org)"
+msgstr ""
+"XMMS ALSA драйвер\n"
+"\n"
+" Тази програма е свободен софтуер; можете да я разпространявате и/или "
+"модифицирате\n"
+"по правилата и условията на GNU Всеобщия обществен лиценз, публикуван от\n"
+"Free Software Foundation като версия 2 на Лиценза или\n"
+"(по Ваш избор) друга по-късна версия.\n"
+"\n"
+"Тази програма се разпространява с надеждата, че ще бъде полезна,\n"
+"но БЕЗ ВСЯКАКВА ГАРАНЦИЯ включително и без гаранциите по подразбиране,\n"
+"наложени от продаваемостта или приложимостта за определена цел.  За повече\n"
+"подробности вижте GNU Всеобщия публичен лиценз.\n"
+"\n"
+"Вие трябва да сте получили копие на GNU Всеобщия публичен лиценз\n"
+"заедно с тази програма; ако не сте пишете на Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA.\n"
+"Автор: Matthieu Sozeau (mattam@altern.org)"
+
+#: Output/alsa/alsa.c:44
+#, c-format
+msgid "ALSA %s output plugin"
+msgstr "ALSA %s изходен модул"
+
+#: Output/alsa/configure.c:163
+#, c-format
+msgid "Card %d (not present)"
+msgstr ""
+
+#: Output/alsa/configure.c:203
+msgid "Unknown soundcard"
+msgstr "Неизвестна звукова карта"
+
+#: Output/alsa/configure.c:259
+#, c-format
+msgid "Default PCM device (%s)"
+msgstr "Подразбиращо се PCM устройство (%s)"
+
+#: Output/alsa/configure.c:325
+msgid "ALSA Driver configuration"
+msgstr "Настройка на АЛСА драйвера"
+
+#: Output/alsa/configure.c:362
+msgid "Mixer:"
+msgstr "Миксер:"
+
+#: Output/alsa/configure.c:370
+msgid "Use software volume control"
+msgstr "Използване на софтуерен контрол на звука:"
+
+#: Output/alsa/configure.c:384
+msgid "Mixer card:"
+msgstr "Миксерна карта:"
+
+#: Output/alsa/configure.c:407
+msgid "Device settings"
+msgstr "Настройка на устройство"
+
+#: Output/alsa/configure.c:409
+msgid "Advanced settings:"
+msgstr "Допълнителни настройки:"
+
+#: Output/alsa/configure.c:422
+msgid "Buffer time (ms):"
+msgstr "Размер на буфера (ms):"
+
+#: Output/alsa/configure.c:436
+msgid "Period time (ms):"
+msgstr "Размер на периода (ms):"
+
+#: Output/alsa/configure.c:450
+msgid "Mmap mode"
+msgstr "Режим Mmap"
+
+#: Output/alsa/configure.c:456
+msgid "Advanced settings"
+msgstr "Допълнителни настройки"
+
+#: Visualization/blur_scope/blur_scope.c:64
+#, c-format
+msgid "Blur Scope %s"
+msgstr "Петна %s"
+
+#: Visualization/blur_scope/blur_scope.c:184
+msgid "Blur scope"
+msgstr "Петна"
+
+#: Visualization/blur_scope/config.c:78
+msgid "Color Entry"
+msgstr "Цветен вход"
+
+#: Visualization/blur_scope/config.c:86
+#: Visualization/opengl_spectrum/configure.c:61
+msgid "Options:"
+msgstr "Опции:"
+
+#: Visualization/opengl_spectrum/configure.c:53
+msgid "OpenGL Spectrum configuration"
+msgstr "OpenGL спектрална конфигурация"
+
+#: Visualization/opengl_spectrum/configure.c:67
+#, fuzzy
+msgid "Full screen"
+msgstr "3dfx режим цял екран"
+
+#: Visualization/opengl_spectrum/configure.c:70
+msgid ""
+"Show the spectrum analyzer full screen.  While it is shown, F switches "
+"between full screen and a window and Escape leaves full screen."
+msgstr ""
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:128
+#: Visualization/opengl_spectrum/opengl_spectrum.c:129
+msgid "OpenGL Spectrum analyzer"
+msgstr "OpenGL спектрален анализатор"
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:161
+#, c-format
+msgid "OpenGL Spectrum analyzer %s"
+msgstr "OpenGL спектрален анализатор %s"
+
+#: Visualization/sanalyzer/spectrum.c:66
+#, c-format
+msgid "Simple spectrum analyzer %s"
+msgstr "Прост спектрален анализатор %s"
+
+#: Visualization/sanalyzer/spectrum.c:115
+msgid "Spectrum analyzer"
+msgstr "Спектрален анализатор"
+
+#: libxmms/dirbrowser.c:61
+#, fuzzy
+msgid "_Cancel"
+msgstr "Отказ"
+
+#: libxmms/dirbrowser.c:62
+msgid "_OK"
+msgstr ""
+
+#: libxmms/titlestring.c:317
+msgid "Performer/Artist"
+msgstr "Изпълнител"
+
+#: libxmms/titlestring.c:319
+msgid "Genre"
+msgstr "Жанр"
+
+#: libxmms/titlestring.c:320
+msgid "File name"
+msgstr "Име на файл"
+
+#: libxmms/titlestring.c:321
+msgid "File path"
+msgstr "Файлов път"
+
+#: libxmms/titlestring.c:322
+msgid "File extension"
+msgstr "Окончание на файл"
+
+#: libxmms/titlestring.c:323
+msgid "Track name"
+msgstr "Име на запис"
+
+#: libxmms/titlestring.c:324
+msgid "Track number"
+msgstr "Номер на запис"
+
+#: libxmms/titlestring.c:325
+msgid "Date"
+msgstr "Дата"
+
+#: libxmms/titlestring.c:326
+msgid "Year"
+msgstr "Година"
+
+#: libxmms/titlestring.c:327
+msgid "Comment"
+msgstr "Коментар"
+
+#: libxmms/util.c:95
+msgid "Error"
+msgstr "Грешка"
+
+#: wmxmms/getopt.c:676 xmms/getopt.c:676
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr "%s: опцията `%s' не е определена\n"
+
+#: wmxmms/getopt.c:707 xmms/getopt.c:707
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr "%s: опцията `--%s' е с неразрешен аргумент\n"
+
+#: wmxmms/getopt.c:714 xmms/getopt.c:714
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr "%s: опцията `%c%s' е с неразрешен аргумент\n"
+
+#: wmxmms/getopt.c:736 wmxmms/getopt.c:957 xmms/getopt.c:736 xmms/getopt.c:957
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr "%s: опцията `%s' изисква аргумент\n"
+
+#: wmxmms/getopt.c:774 xmms/getopt.c:774
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr "%s: непозната опция `--%s'\n"
+
+#: wmxmms/getopt.c:780 xmms/getopt.c:780
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr "%s: непозната опция `%c%s'\n"
+
+#: wmxmms/getopt.c:811 xmms/getopt.c:811
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr "%s: некоректна опция -- %c\n"
+
+#: wmxmms/getopt.c:816 xmms/getopt.c:816
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr "%s: невалидна опция -- %c\n"
+
+#: wmxmms/getopt.c:849 wmxmms/getopt.c:1019 xmms/getopt.c:849
+#: xmms/getopt.c:1019
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr "%s: опцията изисква аргумент -- %c\n"
+
+#: wmxmms/getopt.c:912 xmms/getopt.c:912
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr "%s: опцията `-W %s' не е определена\n"
+
+#: wmxmms/getopt.c:937 xmms/getopt.c:937
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr "%s: опцията `-W %s' е с неразрешен аргумент\n"
+
+#: wmxmms/wmxmms.c:812
+#, c-format
+msgid "ERROR: Couldn't find %s\n"
+msgstr "ГРЕШКА: Не намирам %s\n"
+
+#: wmxmms/wmxmms.c:904
+#, c-format
+msgid ""
+"Usage: %s [options]\n"
+"\n"
+"Options:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tDisplay this text and exit.\n"
+"-g, --geometry\t\tSet the geometry (for example +20+20)\n"
+"-s, --session\t\tSet the xmms session to use (Default: 0)\n"
+"-c, --command\t\tCommand to launch xmms (Default: xmms)\n"
+"-i, --icon\t\tSet the icon to use when xmms is not running\n"
+"-n, --single\t\tOnly a single click is needed to start xmms\n"
+"-t, --title\t\tDisplay song title when mouse is in window\n"
+"-v, --version\t\tDisplay version information and exit\n"
+"\n"
+msgstr ""
+"Употреба: %s [опции]\n"
+"\n"
+"Oпции:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tПоказва този текст.\n"
+"-g, --geometry\t\tУстановява геометрия (например +20+20)\n"
+"-s, --session\t\tУстановява xmms сесия (По подразбиране: 0)\n"
+"-c, --command\t\tКоманда за стартиране на xmms (По подразбиране: xmms)\n"
+"-i, --icon\t\tУстановява иконата, когато xmms не се използва\n"
+"-n, --single\t\tЕднократно кликване за старт на xmms\n"
+"-t, --title\t\tПоказва заглавието на песента, когато мишката е в прозореца\n"
+"-v, --version\t\tПоказва информация за версията\n"
+"\n"
+
+#: xmms/about.c:29
+msgid "Main Programming:"
+msgstr "Основен програмист:"
+
+#: xmms/about.c:30
+msgid "Peter Alm"
+msgstr "Peter Alm"
+
+#: xmms/about.c:32
+msgid "Additional Programming:"
+msgstr "Допълнителни програмисти:"
+
+#: xmms/about.c:34 xmms/about.c:179
+msgid "Haavard Kvaalen"
+msgstr "Haavard Kvaalen"
+
+#: xmms/about.c:35
+msgid "Derrik Pates"
+msgstr "Derrik Pates"
+
+#: xmms/about.c:37
+msgid "With Additional Help:"
+msgstr "и допълнителната помощ на:"
+
+#: xmms/about.c:38
+msgid "Tony Arcieri"
+msgstr "Тони Арчиери"
+
+#: xmms/about.c:39
+msgid "Sean Atkinson"
+msgstr "Sean Atkinson"
+
+#: xmms/about.c:40 xmms/about.c:134
+msgid "Jorn Baayen"
+msgstr "Jorn Baayen"
+
+#: xmms/about.c:41
+msgid "James M. Cape"
+msgstr "James M. Cape"
+
+#: xmms/about.c:42
+msgid "Anders Carlsson (effect plugins)"
+msgstr "Anders Carlsson (ефект plugins)"
+
+#: xmms/about.c:43
+msgid "Chun-Chung Chen (xfont patch)"
+msgstr "Chun-Chung Chen (xfont patch)"
+
+#: xmms/about.c:44
+msgid "Tim Ferguson (joystick plugin)"
+msgstr "Tim Ferguson (джойстик plugin)"
+
+#: xmms/about.c:45
+msgid "Ben Gertzfield"
+msgstr "Ben Gertzfield"
+
+#: xmms/about.c:46
+msgid "Vesa Halttunen"
+msgstr "Vesa Halttunen"
+
+#: xmms/about.c:47
+msgid "Logan Hanks"
+msgstr "Logan Hanks"
+
+#: xmms/about.c:48
+msgid "Eric L. Hernes (FreeBSD patches)"
+msgstr "Eric L. Hernes (корекции за FreeBSD)"
+
+#: xmms/about.c:49
+msgid "Ville Herva"
+msgstr "Ville Herva"
+
+#: xmms/about.c:50
+msgid "higway (MMX)"
+msgstr "higway (MMX)"
+
+#: xmms/about.c:51
+#, fuzzy
+msgid "Michael Hipp and others (original MPG123 engine)"
+msgstr "Michael Hipp и компания (за MPG123 машината)"
+
+#: xmms/about.c:53
+msgid "Olle Hallnas (compiling fixes)"
+msgstr "Olle Haellnaes (компилиране на корекции)"
+
+#: xmms/about.c:54
+msgid "David Jacoby"
+msgstr "David Jacoby"
+
+#: xmms/about.c:55
+msgid "Osamu Kayasono (3DNow!/MMX)"
+msgstr "Osamu Kayasono (3DNow!/MMX)"
+
+#: xmms/about.c:56
+msgid "Lyle B Kempler"
+msgstr "Lyle B Kempler"
+
+#: xmms/about.c:57
+msgid "J. Nick Koston (MikMod plugin)"
+msgstr "J. Nick Koston (MikMod plugin)"
+
+#: xmms/about.c:58
+msgid "Aaron Lehmann"
+msgstr "Aaron Lehmann"
+
+#: xmms/about.c:59
+msgid "Johan Levin (echo + stereo plugin)"
+msgstr "Johan Levin (ехо и стерео plugin)"
+
+#: xmms/about.c:60
+msgid "Eric Lindvall"
+msgstr "Eric Lindvall"
+
+#: xmms/about.c:61 xmms/about.c:152
+msgid "Colin Marquardt"
+msgstr "Colin Marquardt"
+
+#: xmms/about.c:62
+msgid "Willem Monsuwe"
+msgstr "Willem Monsuwe"
+
+#: xmms/about.c:63
+msgid "Gian-Carlo Pascutto"
+msgstr "Жан-Карло Паскуто "
+
+#: xmms/about.c:64
+msgid "John Riddoch (Solaris plugin)"
+msgstr "John Riddoch (Solaris plugin)"
+
+#: xmms/about.c:65
+msgid "Josip Rodin"
+msgstr "Йосип Родин"
+
+#: xmms/about.c:66
+msgid "Pablo Saratxaga (i18n)"
+msgstr "Pablo Saratxaga (интернационализация)"
+
+#: xmms/about.c:67
+msgid "Carl van Schaik (pro logic plugin)"
+msgstr "Carl van Schaik (pro logic plugin)"
+
+#: xmms/about.c:69
+msgid "Joerg Schuler"
+msgstr "Joerg Schuler"
+
+#: xmms/about.c:70
+msgid "Charles Sielski (irman plugin)"
+msgstr "Charles Sielski (plugin за дистанционно)"
+
+#: xmms/about.c:71 xmms/about.c:180
+msgid "Espen Skoglund"
+msgstr "Espen Skoglund"
+
+#: xmms/about.c:72
+msgid "Matthieu Sozeau (ALSA plugin)"
+msgstr "Матеу Созау (АЛСА модул)"
+
+#: xmms/about.c:73
+msgid "Kimura Takuhiro (3DNow!)"
+msgstr "Кимура Такухиро (3DNow!)"
+
+#: xmms/about.c:74
+msgid "Zinx Verituse"
+msgstr "Zinx Verituse"
+
+#: xmms/about.c:75
+msgid "Ryan Weaver (RPMs among other things)"
+msgstr "Ryan Weaver (RPM-та и други неща)"
+
+#: xmms/about.c:76
+msgid "Chris Wilson"
+msgstr "Chris Wilson"
+
+#: xmms/about.c:77
+msgid "Dave Yearke"
+msgstr "Dave Yearke"
+
+#: xmms/about.c:78
+msgid "Stephan K. Zitz"
+msgstr "Stephan K. Zitz"
+
+#: xmms/about.c:80
+msgid "Default skin:"
+msgstr "Кожа по подразбиране:"
+
+#: xmms/about.c:81
+msgid "Leonard \"Blayde\" Tan"
+msgstr "Леонард \"Blayde\" Тан"
+
+#: xmms/about.c:82
+msgid "Robin Sylvestre (Equalizer and Playlist)"
+msgstr "Робин Силвестре (Еквалайзер и списък)"
+
+#: xmms/about.c:83
+msgid "Thomas Nilsson (New titles and cleanups)"
+msgstr "Томас Нилсон (нови заглавия и почистване на кода)"
+
+#: xmms/about.c:85
+msgid "Homepage and Graphics:"
+msgstr "Уеб-страница и дизайн:"
+
+#: xmms/about.c:86 xmms/about.c:204
+msgid "Thomas Nilsson"
+msgstr "Thomas Nilsson"
+
+#: xmms/about.c:88
+msgid "Support and Docs:"
+msgstr "Поддръжка и документация:"
+
+#: xmms/about.c:90 xmms/about.c:203
+msgid "Olle Hallnas"
+msgstr "Olle Haelnaes"
+
+#: xmms/about.c:96
+msgid "Afrikaans:"
+msgstr "Африкански:"
+
+#: xmms/about.c:98
+msgid "Schalk W. Cronje"
+msgstr "Шалк В. Крьон"
+
+#: xmms/about.c:99
+msgid "Albanian:"
+msgstr "Алабански:"
+
+#: xmms/about.c:100
+msgid "Naim Daka"
+msgstr "Наим Дака"
+
+#: xmms/about.c:101
+msgid "Azerbaijani:"
+msgstr "Азърбайджански:"
+
+#: xmms/about.c:103
+msgid "Metin Amiroff"
+msgstr "Метин Амиров"
+
+#: xmms/about.c:105
+msgid "Vasif Ismailoglu"
+msgstr "Vasif Ismailoglu"
+
+#: xmms/about.c:106
+msgid "Basque:"
+msgstr "Баски:"
+
+#: xmms/about.c:108
+msgid "Inigo Salvador Azurmendi"
+msgstr "Иниго Салвадор Азурменди"
+
+#: xmms/about.c:109
+msgid "Belarusian:"
+msgstr "Беларуски:"
+
+#: xmms/about.c:110
+msgid "Smaliakou Zmicer"
+msgstr "Смалякоу Шмайцер"
+
+#: xmms/about.c:111
+msgid "Bosnian:"
+msgstr "Босненски:"
+
+#: xmms/about.c:113
+msgid "Amila Akagic"
+msgstr "Амила Акагич"
+
+#: xmms/about.c:114
+msgid "Grabovica Eldin"
+msgstr "Грабовица Елдин"
+
+#: xmms/about.c:114
+msgid "Vedran Ljubovic"
+msgstr "Ведран Любович"
+
+#: xmms/about.c:115
+msgid "Brazilian Portuguese:"
+msgstr "Бразилски Португалски:"
+
+#: xmms/about.c:116
+msgid "Juan Carlos Castro y Castro"
+msgstr "Juan Carlos Castro y Castro"
+
+#: xmms/about.c:117
+msgid "Bulgarian:"
+msgstr "Български:"
+
+#: xmms/about.c:118
+msgid "Boyan Ivanov"
+msgstr "Боян Иванов"
+
+#: xmms/about.c:118
+msgid "Yovko D. Lambrev"
+msgstr "Йовко Д. Ламбрев"
+
+#: xmms/about.c:119
+msgid "Catalan:"
+msgstr "Каталунски:"
+
+#: xmms/about.c:120
+msgid "Albert Astals Cid"
+msgstr "Алберт Асталс Сид"
+
+#: xmms/about.c:120
+msgid "Quico Llach"
+msgstr "Quico Llach"
+
+#: xmms/about.c:120 xmms/about.c:199
+msgid "Jordi Mallach"
+msgstr "Jordi Mallach"
+
+#: xmms/about.c:121
+msgid "Chinese:"
+msgstr "Китайски:"
+
+#: xmms/about.c:122
+msgid "Chun-Chung Chen"
+msgstr "Chun-Chung Chen"
+
+#: xmms/about.c:122
+msgid "Jouston Huang"
+msgstr "Quico Llach"
+
+#: xmms/about.c:122
+msgid "Andrew Lee"
+msgstr "Andrew Lee"
+
+#: xmms/about.c:123
+msgid "Chih-Wei Huang"
+msgstr "Chih-Wei Huang"
+
+#: xmms/about.c:123
+msgid "Shiyu Tang"
+msgstr "Шию Танг"
+
+#: xmms/about.c:123
+msgid "Danny Zeng"
+msgstr "Danny Zeng"
+
+#: xmms/about.c:124
+msgid "Croatian:"
+msgstr "Хърватски:"
+
+#: xmms/about.c:125
+msgid "Vlatko Kosturjak"
+msgstr "Vlatko Kosturjak"
+
+#: xmms/about.c:125
+msgid "Vladimir Vuksan"
+msgstr "Vladimir Vuksan"
+
+#: xmms/about.c:126
+msgid "Czech:"
+msgstr "Чешки:"
+
+#: xmms/about.c:128
+msgid "Vladimir Marek"
+msgstr "Владимир Марек"
+
+#: xmms/about.c:129
+msgid "Radek Vybiral"
+msgstr "Radek Vybiral"
+
+#: xmms/about.c:130
+msgid "Danish:"
+msgstr "Датски:"
+
+#: xmms/about.c:131
+msgid "Nikolaj Berg Amondsen"
+msgstr "Nikolaj Berg Amondsen"
+
+#: xmms/about.c:131
+msgid "Troels Liebe Bentsen"
+msgstr "Troels Liebe Bentsen"
+
+#: xmms/about.c:132
+msgid "Kenneth Christiansen"
+msgstr "Kenneth Christiansen"
+
+#: xmms/about.c:132
+msgid "Keld Simonsen"
+msgstr "Keld Simonsen"
+
+#: xmms/about.c:133
+msgid "Dutch:"
+msgstr "Датски:"
+
+#: xmms/about.c:134
+msgid "Bart Coppens"
+msgstr "Барт Копенс"
+
+#: xmms/about.c:134
+msgid "Wilmer van der Gaast"
+msgstr "Wilmer van der Gaast"
+
+#: xmms/about.c:135
+msgid "Tom Laermans"
+msgstr "Tom Laermans"
+
+#: xmms/about.c:136
+msgid "Esperanto:"
+msgstr "Есперанто:"
+
+#: xmms/about.c:137
+msgid "D. Dale Gulledge"
+msgstr "D. Dale Gulledge"
+
+#: xmms/about.c:138
+msgid "Estonian:"
+msgstr "Естонски:"
+
+#: xmms/about.c:139
+msgid "Marek Laane"
+msgstr "Марек Лаан"
+
+#: xmms/about.c:140
+msgid "Finnish:"
+msgstr "Финландски:"
+
+#: xmms/about.c:141
+msgid "Thomas Backlund"
+msgstr "Томас Баклунд"
+
+#: xmms/about.c:141
+msgid "Matias Griese"
+msgstr "Матиас Грийс"
+
+#: xmms/about.c:142
+msgid "French:"
+msgstr "Френски:"
+
+#: xmms/about.c:143
+msgid "Arnaud Boissinot"
+msgstr "Arnaud Boissinot"
+
+#: xmms/about.c:143
+msgid "Eric Fernandez-Bellot"
+msgstr "Eric Fernandez-Bellot"
+
+#: xmms/about.c:144
+msgid "Galician:"
+msgstr "Галски:"
+
+#: xmms/about.c:146
+msgid "Alberto Garcia"
+msgstr "Алберто Гарсия"
+
+#: xmms/about.c:148
+msgid "David Fernandez Vaamonde"
+msgstr "Давид Фернандез Ваамонде"
+
+#: xmms/about.c:149
+msgid "Georgian:"
+msgstr "Грузински:"
+
+#: xmms/about.c:150
+msgid "Aiet Kolkhi"
+msgstr "Айт Колхи"
+
+#: xmms/about.c:151
+msgid "German:"
+msgstr "Германски:"
+
+#: xmms/about.c:152
+msgid "Stefan Siegel"
+msgstr "Stefan Siegel"
+
+#: xmms/about.c:153
+msgid "Greek:"
+msgstr "Гръцки:"
+
+#: xmms/about.c:154
+msgid "Kyritsis Athanasios"
+msgstr "Kyritsis Athanasios"
+
+#: xmms/about.c:155
+msgid "Hungarian:"
+msgstr "Унгарски:"
+
+#: xmms/about.c:156
+msgid "Arpad Biro"
+msgstr "Arpad Biro"
+
+#: xmms/about.c:157
+msgid "Indonesian:"
+msgstr "Индонезийски:"
+
+#: xmms/about.c:158
+msgid "Budi Rachmanto"
+msgstr "Budi Rachmanto"
+
+#: xmms/about.c:159
+msgid "Irish:"
+msgstr "Ирландски:"
+
+#: xmms/about.c:160
+msgid "Alastair McKinstry"
+msgstr "Alastair McKinstry"
+
+#: xmms/about.c:161
+msgid "Italian:"
+msgstr "Италиански:"
+
+#: xmms/about.c:162
+msgid "Paolo Lorenzin"
+msgstr "Paolo Lorenzin"
+
+#: xmms/about.c:162
+msgid "Daniele Pighin"
+msgstr "Даниеле Пигин"
+
+#: xmms/about.c:163
+msgid "Japanese:"
+msgstr "Японски:"
+
+#: xmms/about.c:164
+msgid "Hiroshi Takekawa"
+msgstr "Hiroshi Takekawa"
+
+#: xmms/about.c:165
+msgid "Korean:"
+msgstr "Корейски:"
+
+#: xmms/about.c:166
+msgid "Jaegeum Choe"
+msgstr "Jaegeum Choe"
+
+#: xmms/about.c:166
+msgid "Sang-Jin Hwang"
+msgstr "Sang-Jin Hwang"
+
+#: xmms/about.c:166
+msgid "Byeong-Chan Kim"
+msgstr "Byeong-Chan Kim"
+
+#: xmms/about.c:167
+msgid "Man-Yong Lee"
+msgstr "Man-Yong Lee"
+
+#: xmms/about.c:168
+msgid "Lithuanian:"
+msgstr "Литвийски"
+
+#: xmms/about.c:169
+msgid "Gediminas Paulauskas"
+msgstr "Gediminas Paulauskas"
+
+#: xmms/about.c:170
+msgid "Latvian:"
+msgstr "Латвийски:"
+
+#: xmms/about.c:172
+msgid "Juris Kudins"
+msgstr "Juris Kudins"
+
+#: xmms/about.c:173
+msgid "Vitauts Stochka"
+msgstr "Vitauts Stochka"
+
+#: xmms/about.c:174
+msgid "Malay:"
+msgstr "Малайски:"
+
+#: xmms/about.c:175
+msgid "Muhammad Najmi Ahmad Zabidi"
+msgstr "Мухамад Нажми Ахмад Забиди"
+
+#: xmms/about.c:176
+msgid "Norwegian:"
+msgstr "Норвежки:"
+
+#: xmms/about.c:178
+msgid "Andreas Bergstrom"
+msgstr "Андреас Бергстром"
+
+#: xmms/about.c:179
+msgid "Terje Bjerkelia"
+msgstr "Terje Bjerkelia"
+
+#: xmms/about.c:179
+msgid "Roy-Magne Mo"
+msgstr "Roy-Magne Mo"
+
+#: xmms/about.c:181
+msgid "Polish:"
+msgstr "Полски:"
+
+#: xmms/about.c:182
+msgid "Grzegorz Kowal"
+msgstr "Grzegorz Kowal"
+
+#: xmms/about.c:183
+msgid "Portuguese:"
+msgstr "Португалски:"
+
+#: xmms/about.c:184
+msgid "Jorge Costa"
+msgstr "Jorge Costa"
+
+#: xmms/about.c:185
+msgid "Romanian:"
+msgstr "Румънски:"
+
+#: xmms/about.c:186
+msgid "Florin Grad"
+msgstr "Florin Grad"
+
+#: xmms/about.c:188
+msgid "Misu Moldovan"
+msgstr "Мишу Молдован"
+
+#: xmms/about.c:189
+msgid "Russian:"
+msgstr "Руски:"
+
+#: xmms/about.c:190
+msgid "Valek Filippov"
+msgstr "Валек Филипов"
+
+#: xmms/about.c:190
+msgid "Alexandr P. Kovalenko"
+msgstr "Александр П. Коваленко"
+
+#: xmms/about.c:191
+msgid "Maxim Koshelev"
+msgstr "Максим Кошелев"
+
+#: xmms/about.c:191
+msgid "Aleksey Smirnov"
+msgstr "Aleksey Smirnov"
+
+#: xmms/about.c:192
+msgid "Serbian:"
+msgstr "Сръбски:"
+
+#: xmms/about.c:193
+msgid "Tomislav Jankovic"
+msgstr "Tomislav Jankovic"
+
+#: xmms/about.c:194
+msgid "Slovak:"
+msgstr "Словашки:"
+
+#: xmms/about.c:195
+msgid "Pavol Cvengros"
+msgstr "Pavol Cvengros"
+
+#: xmms/about.c:196
+msgid "Slovenian:"
+msgstr "Словенски:"
+
+#: xmms/about.c:197
+msgid "Tadej Panjtar"
+msgstr "Тадей Панжтар"
+
+#: xmms/about.c:197
+msgid "Tomas Hornocek"
+msgstr "Tomas Hornocek"
+
+#: xmms/about.c:197
+msgid "Jan Matis"
+msgstr "Jan Matis"
+
+#: xmms/about.c:198
+msgid "Spanish:"
+msgstr "Испански:"
+
+#: xmms/about.c:199
+msgid "Fabian Mandelbaum"
+msgstr "Fabian Mandelbaum"
+
+#: xmms/about.c:201
+msgid "Juan Manuel Garcia Molina"
+msgstr "Хуан Мануел Гарсия Молина"
+
+#: xmms/about.c:202
+msgid "Swedish:"
+msgstr "Шведски:"
+
+#: xmms/about.c:203
+msgid "David Hedbor"
+msgstr "David Hedbor"
+
+#: xmms/about.c:204
+msgid "Christian Rose"
+msgstr "Christian Rose"
+
+#: xmms/about.c:204
+msgid "Fuad Sabanovic"
+msgstr "Fuad Sabanovic"
+
+#: xmms/about.c:205
+msgid "Tajik:"
+msgstr "Таджикски:"
+
+#: xmms/about.c:206
+msgid "Roger Kovacs"
+msgstr "Roger Kovacs"
+
+#: xmms/about.c:206
+msgid "Dilshod Marupov"
+msgstr "Dilshod Marupov"
+
+#: xmms/about.c:207
+msgid "Thai:"
+msgstr "Тайландски:"
+
+#: xmms/about.c:208
+msgid "Pramote Khuwijitjaru"
+msgstr "Прамоте Кувижитиару"
+
+#: xmms/about.c:208
+msgid "Supphachoke Suntiwichaya"
+msgstr "Supphachoke Suntiwichaya"
+
+#: xmms/about.c:209
+msgid "Turkish:"
+msgstr "Турски:"
+
+#: xmms/about.c:210
+msgid "Nazmi Savga"
+msgstr "Nazmi Savga"
+
+#: xmms/about.c:212
+msgid "Omer Fadil Usta"
+msgstr "Омер Фадил Уста"
+
+#: xmms/about.c:213
+msgid "Ukrainian:"
+msgstr "Украински:"
+
+#: xmms/about.c:214
+msgid "Dmytro Koval'ov"
+msgstr "Дмитро Ковальов"
+
+#: xmms/about.c:215
+msgid "Uzbek:"
+msgstr "Узбекистански:"
+
+#: xmms/about.c:216
+msgid "Mashrab Kuvatov"
+msgstr "Машраб Куватов"
+
+#: xmms/about.c:217
+msgid "Vietnamese:"
+msgstr "Виетнамски:"
+
+#: xmms/about.c:218
+msgid "Trinh Minh Thanh"
+msgstr "Trinh Minh Thanh"
+
+#: xmms/about.c:219
+msgid "Walloon:"
+msgstr "Валонски:"
+
+#: xmms/about.c:220
+msgid "Lucyin Mahin"
+msgstr "Lucyin Mahin"
+
+#: xmms/about.c:220
+msgid "Pablo Saratxaga"
+msgstr "Pablo Saratxaga"
+
+#: xmms/about.c:221
+msgid "Welsh:"
+msgstr "Уелски:"
+
+#: xmms/about.c:222
+msgid "Rhoslyn Prys"
+msgstr "Ролсън Прис"
+
+#: xmms/about.c:299 xmms/main.c:3042
+msgid "About XMMS"
+msgstr "За XMMS"
+
+#: xmms/about.c:328
+#, c-format
+msgid "XMMS %s - Cross platform multimedia player"
+msgstr "XMMS %s - многоплатформен мултимедиен плейър"
+
+#: xmms/about.c:335
+msgid "Copyright (C) 1997-2004 4Front Technologies and The XMMS Team"
+msgstr "Copyright (C) 1997-2004 4Front Technologies and The XMMS Team"
+
+#: xmms/about.c:345
+msgid "Credits"
+msgstr "Кредит"
+
+#: xmms/about.c:350
+msgid "Translators"
+msgstr "Преводачи"
+
+#: xmms/eq_slider.c:114
+msgid "PREAMP"
+msgstr "PREAMP"
+
+#: xmms/eq_slider.c:114
+msgid "60HZ"
+msgstr "60Hz"
+
+#: xmms/eq_slider.c:114
+msgid "170HZ"
+msgstr "170Hz"
+
+#: xmms/eq_slider.c:115
+msgid "310HZ"
+msgstr "310Hz"
+
+#: xmms/eq_slider.c:115
+msgid "600HZ"
+msgstr "600Hz"
+
+#: xmms/eq_slider.c:115
+msgid "1KHZ"
+msgstr "1kHz"
+
+#: xmms/eq_slider.c:116
+msgid "3KHZ"
+msgstr "3kHz"
+
+#: xmms/eq_slider.c:116
+msgid "6KHZ"
+msgstr "6kHz"
+
+#: xmms/eq_slider.c:116
+msgid "12KHZ"
+msgstr "12kHz"
+
+#: xmms/eq_slider.c:117
+msgid "14KHZ"
+msgstr "14kHz"
+
+#: xmms/eq_slider.c:117
+msgid "16KHZ"
+msgstr "16kHz"
+
+#: xmms/equalizer.c:132
+#, fuzzy
+msgid "Load"
+msgstr "/Зареди"
+
+#: xmms/equalizer.c:134 xmms/equalizer.c:146 xmms/equalizer.c:153
+#, fuzzy
+msgid "Preset"
+msgstr "Настройки"
+
+#: xmms/equalizer.c:135 xmms/equalizer.c:147 xmms/equalizer.c:154
+#, fuzzy
+msgid "Auto-load preset"
+msgstr "/Зареди/Автоматично зареждане"
+
+#: xmms/equalizer.c:138
+msgid "Zero"
+msgstr ""
+
+#: xmms/equalizer.c:140
+#, fuzzy
+msgid "From file"
+msgstr "/Зареди/От файл"
+
+#: xmms/equalizer.c:141
+#, fuzzy
+msgid "From WinAMP EQF file"
+msgstr "/Зареди/От WinAMP EQF файл"
+
+#: xmms/equalizer.c:142
+#, fuzzy
+msgid "Import"
+msgstr "/Импорт"
+
+#: xmms/equalizer.c:143
+#, fuzzy
+msgid "WinAMP Presets"
+msgstr "/Импорт/WinAMP настройки"
+
+#: xmms/equalizer.c:144 xmms/playlistwin.c:1212 xmms/util.c:1026
+msgid "Save"
+msgstr "Запис"
+
+#: xmms/equalizer.c:150
+#, fuzzy
+msgid "To file"
+msgstr "Зареди файл(ове)"
+
+#: xmms/equalizer.c:151
+#, fuzzy
+msgid "To WinAMP EQF file"
+msgstr "/Запиши/Във WinAMP EQF файл"
+
+#: xmms/equalizer.c:152 xmms/equalizer.c:1816 xmms/equalizer.c:1832
+msgid "Delete"
+msgstr "Изтрий"
+
+#: xmms/equalizer.c:155 xmms/equalizer.c:2001
+msgid "Configure Equalizer"
+msgstr "Конфигурация еквалайзер"
+
+#: xmms/equalizer.c:891
+msgid "XMMS Equalizer"
+msgstr "XMMS еквалайзер"
+
+#: xmms/equalizer.c:1577
+msgid "Presets"
+msgstr "Настройки"
+
+#: xmms/equalizer.c:1646
+msgid "Load preset"
+msgstr "Зареди настройки"
+
+#: xmms/equalizer.c:1666
+msgid "Load auto-preset"
+msgstr "Зареди авто-настройки"
+
+#: xmms/equalizer.c:1702 xmms/equalizer.c:1710
+msgid "Load equalizer preset"
+msgstr "Зареди еквалайзер настройки"
+
+#: xmms/equalizer.c:1721
+msgid "Import equalizer presets"
+msgstr "Импорт на еквалайзерни настройки"
+
+#: xmms/equalizer.c:1733
+msgid "Save preset"
+msgstr "Запиши настройки"
+
+#: xmms/equalizer.c:1755
+msgid "Save auto-preset"
+msgstr "Запиши авто-настройки"
+
+#: xmms/equalizer.c:1791 xmms/equalizer.c:1801
+msgid "Save equalizer preset"
+msgstr "Запиши еквалайзер настройки"
+
+#: xmms/equalizer.c:1812
+msgid "Delete preset"
+msgstr "Изтрий настройки"
+
+#: xmms/equalizer.c:1828
+msgid "Delete auto-preset"
+msgstr "Изтрий авто-настройки"
+
+#: xmms/equalizer.c:2022
+msgid "Directory preset file:"
+msgstr "Директория настройки:"
+
+#: xmms/equalizer.c:2030
+msgid "File preset extension:"
+msgstr "Окончание файл настройки:"
+
+#: xmms/equalizer.c:2037
+msgid ""
+"If \"Auto\" is enabled on the equalizer, xmms will try to load equalizer "
+"presets like this:\n"
+"1: Look for a preset file in the directory of the file we are about to "
+"play.\n"
+"2: Look for a directory preset file in the same directory.\n"
+"3: Look for a preset saved with the \"auto-load\" feature\n"
+"4: Finally, try to load the \"default\" preset"
+msgstr ""
+"Ако \"Auto\" е активирано за еквалайзера, xmms ще опита да зареди еквалайзер "
+"настройки както следва:\n"
+"1: Ще търси файл с настройки в директорията на файла за просвирване.\n"
+"2: Ще търси файл с настройки в същата директория.\n"
+"3: Ще търси настройки, записани с \"auto-load\" опция\n"
+"4: Накрая ще опита да зареди \"default\" настройки"
+
+#: xmms/input.c:217
+msgid "No output plugin"
+msgstr "Няма изходен plugin"
+
+#: xmms/input.c:218
+msgid "No output plugin has been selected"
+msgstr "Не е избран изходен модул"
+
+#: xmms/input.c:432
+msgid "No input plugin recognized this file"
+msgstr "Никой входен модул не можа да разпознае формата на този файл."
+
+#: xmms/input.c:435
+#, c-format
+msgid "Input plugin: %s"
+msgstr "Входен plugin: %s"
+
+#: xmms/main.c:1417
+msgid "Jump to time"
+msgstr "Скочи до време"
+
+#: xmms/main.c:1426
+msgid "Jump to:"
+msgstr "Скочи до:"
+
+#: xmms/main.c:1442
+msgid "minutes:seconds"
+msgstr "минути:секунди"
+
+#: xmms/main.c:1449
+msgid "Track length:"
+msgstr "Дължина:"
+
+#: xmms/main.c:1463 xmms/main.c:1883
+msgid "Jump"
+msgstr "Скок"
+
+#: xmms/main.c:1540 xmms/main.c:1830
+msgid "Queue"
+msgstr "Опашка"
+
+#: xmms/main.c:1545
+msgid "Unqueue"
+msgstr "Махане от опашката"
+
+#: xmms/main.c:1820
+msgid "Jump to file"
+msgstr "Скочи до файл"
+
+#: xmms/main.c:1842
+msgid "Files"
+msgstr "Файлове"
+
+#: xmms/main.c:1855
+msgid "Search: "
+msgstr "Търси: "
+
+#: xmms/main.c:1984 xmms/playlistwin.c:877
+msgid "Select directory to add:"
+msgstr "Изберете директория за добавяне:"
+
+#: xmms/main.c:2048
+msgid "Enter location to play:"
+msgstr "Въведи локация за просвирване"
+
+#: xmms/main.c:2173
+#, c-format
+msgid "SEEK TO: %d:%-2.2d/%d:%-2.2d (%d%%)"
+msgstr "ТЪРСИ: %d:%-2.2d/%d:%-2.2d (%d%%)"
+
+#: xmms/main.c:2199 xmms/main.c:2550
+#, c-format
+msgid "VOLUME: %d%%"
+msgstr "СИЛА: %d%%"
+
+#: xmms/main.c:2236 xmms/main.c:2556
+#, c-format
+msgid "BALANCE: %d%% LEFT"
+msgstr "БАЛАНС: %d%% ЛЯВО"
+
+#: xmms/main.c:2241 xmms/main.c:2560
+msgid "BALANCE: CENTER"
+msgstr "БАЛАНС: ЦЕНТЪР"
+
+#: xmms/main.c:2246 xmms/main.c:2564
+#, c-format
+msgid "BALANCE: %d%% RIGHT"
+msgstr "БАЛАНС: %d%% ДЯСНО"
+
+#: xmms/main.c:2383
+msgid "OPTIONS MENU"
+msgstr "ОПЦИИ МЕНЮ"
+
+#: xmms/main.c:2391
+msgid "DISABLE ALWAYS ON TOP (N/A)"
+msgstr "ОТМЕНИ ВИНАГИ ОТПРЕД (N/A)"
+
+#: xmms/main.c:2395
+msgid "ENABLE ALWAYS ON TOP (N/A)"
+msgstr "УСТАНОВИ ВИНАГИ ОТПРЕД (N/A)"
+
+#: xmms/main.c:2400
+msgid "DISABLE ALWAYS ON TOP"
+msgstr "ОТМЕНИ ВИНАГИ ОТПРЕД"
+
+#: xmms/main.c:2404
+msgid "ENABLE ALWAYS ON TOP"
+msgstr "УСТАНОВИ ВИНАГИ ОТПРЕД"
+
+#: xmms/main.c:2409
+msgid "FILE INFO BOX"
+msgstr "ФАЙЛОВА ИНФОРМАЦИЯ"
+
+#: xmms/main.c:2415
+msgid "DISABLE DOUBLESIZE"
+msgstr "ОТМЕНИ ДВОЕН РАЗМЕР"
+
+#: xmms/main.c:2419
+msgid "ENABLE DOUBLESIZE"
+msgstr "УСТАНОВИ ДВОЕН РАЗМЕР"
+
+#: xmms/main.c:2424
+msgid "VISUALIZATION MENU"
+msgstr "ВИЗУАЛИЗАЦИЯ"
+
+#: xmms/main.c:2963 xmms/prefswin.c:993
+msgid "Preferences"
+msgstr "Предпочитания"
+
+#: xmms/main.c:2964
+#, fuzzy
+msgid "Skin Browser"
+msgstr "/Кожа на браузера"
+
+#: xmms/main.c:2965
+#, fuzzy
+msgid "Reload skin"
+msgstr "/Презареди кожа"
+
+#: xmms/main.c:2969
+#, fuzzy
+msgid "No Playlist Advance"
+msgstr "/Без аdvance плейлиста"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Elapsed"
+msgstr "/Изминало време"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Remaining"
+msgstr "/Оставащо време"
+
+#: xmms/main.c:2976
+#, fuzzy
+msgid "Always On Top"
+msgstr "/Винаги отпред"
+
+#: xmms/main.c:2977
+#, fuzzy
+msgid "Show on all desktops"
+msgstr "/На всички работни места"
+
+#: xmms/main.c:2978
+#, fuzzy
+msgid "WindowShade Mode"
+msgstr "/WindowShade режим"
+
+#: xmms/main.c:2979
+#, fuzzy
+msgid "Playlist WindowShade Mode"
+msgstr "/Плейлиста в WindowShade режим"
+
+#: xmms/main.c:2980
+#, fuzzy
+msgid "Equalizer WindowShade Mode"
+msgstr "/Еквалайзер WindowShade режим"
+
+#: xmms/main.c:2981
+#, fuzzy
+msgid "DoubleSize"
+msgstr "/Двоен размер"
+
+#: xmms/main.c:2982
+#, fuzzy
+msgid "Easy Move"
+msgstr "/Лесно местене"
+
+#: xmms/main.c:2990
+msgid "File Info"
+msgstr "Информация за файла"
+
+#: xmms/main.c:2991
+#, fuzzy
+msgid "Jump To File"
+msgstr "/Скочи до файл"
+
+#: xmms/main.c:2992
+#, fuzzy
+msgid "Jump To Time"
+msgstr "/Скочи до време"
+
+#: xmms/main.c:2993
+#, fuzzy
+msgid "Autoscroll Song Name"
+msgstr "/Авто-скрол на името"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Analyzer"
+msgstr "/Анализатор"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Scope"
+msgstr "/Обсег"
+
+#: xmms/main.c:3000
+msgid "Off"
+msgstr ""
+
+#: xmms/main.c:3001 xmms/main.c:3004
+msgid "Normal"
+msgstr ""
+
+#: xmms/main.c:3001
+msgid "Fire"
+msgstr ""
+
+#: xmms/main.c:3001
+#, fuzzy
+msgid "Vertical Lines"
+msgstr "/Анализатор/Вертикали"
+
+#: xmms/main.c:3002
+#, fuzzy
+msgid "Lines"
+msgstr "Line out"
+
+#: xmms/main.c:3002
+msgid "Bars"
+msgstr ""
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Dot Scope"
+msgstr "/Обсег/Точки"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Line Scope"
+msgstr "Line out"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Solid Scope"
+msgstr "/Обсег/Плътен"
+
+#: xmms/main.c:3004
+msgid "Smooth"
+msgstr ""
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Full (~50 fps)"
+msgstr "/Честота на опресняване/Пълна (~50 fps)"
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Half (~25 fps)"
+msgstr "/Честота на опресняване/Половина (~25 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Quarter (~13 fps)"
+msgstr "/Честота на опресняване/Четвърт (~13 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Eighth (~6 fps)"
+msgstr "/Честота на опресняване/Осминка (~6 fps)"
+
+#: xmms/main.c:3010
+msgid "Slowest"
+msgstr ""
+
+#: xmms/main.c:3010
+#, fuzzy
+msgid "Slow"
+msgstr "Слоу джем"
+
+#: xmms/main.c:3010
+msgid "Medium"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fast"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fastest"
+msgstr ""
+
+#: xmms/main.c:3014
+#, fuzzy
+msgid "Visualization Mode"
+msgstr "/Визуализация"
+
+#: xmms/main.c:3016
+#, fuzzy
+msgid "Analyzer Mode"
+msgstr "/Анализатор"
+
+#: xmms/main.c:3022
+#, fuzzy
+msgid "Peaks"
+msgstr "Peak:"
+
+#: xmms/main.c:3023
+#, fuzzy
+msgid "Scope Mode"
+msgstr "/Обсег"
+
+#: xmms/main.c:3025
+#, fuzzy
+msgid "WindowShade VU Mode"
+msgstr "/WindowShade"
+
+#: xmms/main.c:3027
+#, fuzzy
+msgid "Refresh Rate"
+msgstr "/Честота на опресняване"
+
+#: xmms/main.c:3029
+#, fuzzy
+msgid "Analyzer Falloff"
+msgstr "/Анализатор динамика"
+
+#: xmms/main.c:3031
+#, fuzzy
+msgid "Peaks Falloff"
+msgstr "/Пикове динамика"
+
+#: xmms/main.c:3033 xmms/prefswin.c:1234
+msgid "Visualization plugins"
+msgstr "Визуални plugins"
+
+#: xmms/main.c:3044
+#, fuzzy
+msgid "Play File"
+msgstr "/Свири файл"
+
+#: xmms/main.c:3045
+#, fuzzy
+msgid "Play Directory"
+msgstr "/Директория:"
+
+#: xmms/main.c:3046
+#, fuzzy
+msgid "Play Location"
+msgstr "/Свири локация"
+
+#: xmms/main.c:3047 xmms/playlistwin.c:294
+#, fuzzy
+msgid "View File Info"
+msgstr "/Виж Информация"
+
+#: xmms/main.c:3049 xmms/prefswin.c:1426
+msgid "Main Window"
+msgstr "Главен прозорец"
+
+#: xmms/main.c:3050
+#, fuzzy
+msgid "Playlist Editor"
+msgstr "/Плейлист редактор"
+
+#: xmms/main.c:3051
+#, fuzzy
+msgid "Graphical EQ"
+msgstr "/Графичен EQ"
+
+#: xmms/main.c:3054
+#, fuzzy
+msgid "Playback"
+msgstr "/Просвирване"
+
+#: xmms/main.c:3056
+#, fuzzy
+msgid "Previous"
+msgstr " Предх"
+
+#: xmms/main.c:3062
+#, fuzzy
+msgid "Back 5 Seconds"
+msgstr "/Просвирване/Назад 5 секунди"
+
+#: xmms/main.c:3063
+#, fuzzy
+msgid "Fwd 5 Seconds"
+msgstr "/Просвирване/Напред 5 секунди"
+
+#: xmms/main.c:3064
+#, fuzzy
+msgid "Start of List"
+msgstr "/Просвирване/Начало на списъка"
+
+#: xmms/main.c:3065
+#, fuzzy
+msgid "10 Tracks Back"
+msgstr "/Просвирване/10 назад"
+
+#: xmms/main.c:3066
+#, fuzzy
+msgid "10 Tracks Fwd"
+msgstr "/Просвирване/10 напред"
+
+#: xmms/main.c:3068
+#, fuzzy
+msgid "Jump to Time"
+msgstr "Скочи до време"
+
+#: xmms/main.c:3069
+#, fuzzy
+msgid "Jump to File"
+msgstr "Скочи до файл"
+
+#: xmms/main.c:3070
+#, fuzzy
+msgid "Clear Queue"
+msgstr "/Просвирване/Изчистване на списъка"
+
+#: xmms/main.c:3071
+#, fuzzy
+msgid "Visualization"
+msgstr "/Визуализация"
+
+#: xmms/main.c:3073
+#, fuzzy
+msgid "Exit"
+msgstr "/Изход"
+
+#: xmms/main.c:3657
+msgid "Couldn't open audio"
+msgstr "Не мога да отворя audio"
+
+#: xmms/main.c:3658
+msgid ""
+"Please check that:\n"
+"\n"
+"Your soundcard is configured properly\n"
+"You have the correct output plugin selected\n"
+"No other program is blocking the soundcard"
+msgstr ""
+"Моля, проверете дали:\n"
+"\n"
+"сте избрали правилния изходен plugin;\n"
+"няма друга програма блокирала звуковата карта;\n"
+"вашата звукова карта е правилно конфигурирана."
+
+#: xmms/main.c:3892
+#, c-format
+msgid ""
+"Usage: xmms [options] [files] ...\n"
+"\n"
+"Options:\n"
+"--------\n"
+msgstr ""
+"Ползвайте: xmms [options] [files] ...\n"
+"\n"
+"Опции:\n"
+"--------\n"
+
+#: xmms/main.c:3897
+#, c-format
+msgid "Display this text and exit."
+msgstr "Покажи този текст и спри."
+
+#: xmms/main.c:3900
+#, c-format
+msgid "Select XMMS session (Default: 0)"
+msgstr "Избери XMMS сесия (Подразб.: 0)"
+
+#: xmms/main.c:3903
+#, c-format
+msgid "Skip backwards in playlist"
+msgstr "Прескочи назад в плейлиста"
+
+#: xmms/main.c:3906
+#, c-format
+msgid "Start playing current playlist"
+msgstr "Стартирай текущата плейлиста"
+
+#: xmms/main.c:3909
+#, c-format
+msgid "Pause current song"
+msgstr "Пауза на текущата песен"
+
+#: xmms/main.c:3912
+#, c-format
+msgid "Stop current song"
+msgstr "Спри текущата песен"
+
+#: xmms/main.c:3915
+#, c-format
+msgid "Pause if playing, play otherwise"
+msgstr "Пауза при свирене"
+
+#: xmms/main.c:3918
+#, c-format
+msgid "Skip forward in playlist"
+msgstr "Прескочи напред в плейлиста"
+
+#: xmms/main.c:3921
+#, c-format
+msgid "Don't clear the playlist"
+msgstr "Не изтривай плейлиста"
+
+#: xmms/main.c:3924
+#, c-format
+msgid "Show the main window."
+msgstr "Покажи главния прозорец"
+
+#: xmms/main.c:3927
+#, c-format
+msgid "Previous session ID"
+msgstr "ID на предишната сесия"
+
+#: xmms/main.c:3930
+#, c-format
+msgid "Print version number and exit."
+msgstr "Покажи номера на версията и спри."
+
+#: xmms/main.c:4203
+#, fuzzy
+msgid ""
+"\n"
+"Segmentation fault\n"
+"\n"
+"You've probably found a bug in XMMS, sorry for that\n"
+msgstr ""
+"\n"
+"Segmentation fault\n"
+"\n"
+"Вероятно намерихте програмна грешка в XMMS, моля посетете\n"
+"http://bugs.xmms.org и попълнете bug report.\n"
+"\n"
+
+#: xmms/playlist.c:604
+#, c-format
+msgid "ADDING FILES: %d"
+msgstr ""
+
+#: xmms/playlistwin.c:270
+#, fuzzy
+msgid "Sort List"
+msgstr "/Сортирай списък"
+
+#: xmms/playlistwin.c:271 xmms/playlistwin.c:276
+#, fuzzy
+msgid "By Title"
+msgstr "Заглавие"
+
+#: xmms/playlistwin.c:272 xmms/playlistwin.c:277
+#, fuzzy
+msgid "By Filename"
+msgstr "Име на файл:"
+
+#: xmms/playlistwin.c:273 xmms/playlistwin.c:278
+#, fuzzy
+msgid "By Path + Filename"
+msgstr "/Сортирай списък/По път + име"
+
+#: xmms/playlistwin.c:274 xmms/playlistwin.c:279
+#, fuzzy
+msgid "By Date"
+msgstr "Дата"
+
+#: xmms/playlistwin.c:275
+#, fuzzy
+msgid "Sort Selection"
+msgstr "/Сортирай селекция"
+
+#: xmms/playlistwin.c:281
+#, fuzzy
+msgid "Randomize List"
+msgstr "/Разбъркай списък"
+
+#: xmms/playlistwin.c:282
+#, fuzzy
+msgid "Reverse List"
+msgstr "/Списък обратно"
+
+#: xmms/playlistwin.c:287
+#, fuzzy
+msgid "Remove Dead Files"
+msgstr "/Изтрий мъртви файлове"
+
+#: xmms/playlistwin.c:288
+#, fuzzy
+msgid "Physically Delete Files"
+msgstr "/Физически изтрий файловете"
+
+#: xmms/playlistwin.c:295
+#, fuzzy
+msgid "Queue - Unqueue"
+msgstr "/Опашка - Извън опашката"
+
+#: xmms/playlistwin.c:297 xmms/util.c:954 xmms/util.c:959
+msgid "Add"
+msgstr "Добави"
+
+#: xmms/playlistwin.c:298
+#, fuzzy
+msgid "File"
+msgstr "Файлове"
+
+#: xmms/playlistwin.c:299
+#, fuzzy
+msgid "Directory"
+msgstr "Директория:"
+
+#: xmms/playlistwin.c:300
+msgid "Url"
+msgstr ""
+
+#: xmms/playlistwin.c:301
+msgid "Cancel Adding Files"
+msgstr ""
+
+#: xmms/playlistwin.c:302
+#, fuzzy
+msgid "Remove"
+msgstr "/Изтрий"
+
+#: xmms/playlistwin.c:303
+#, fuzzy
+msgid "Selected"
+msgstr "/Изтрий/Файл"
+
+#: xmms/playlistwin.c:304
+msgid "Crop"
+msgstr ""
+
+#: xmms/playlistwin.c:305
+#, fuzzy
+msgid "All"
+msgstr "Алт"
+
+#: xmms/playlistwin.c:306
+msgid "Misc"
+msgstr ""
+
+#: xmms/playlistwin.c:307
+#, fuzzy
+msgid "Selection"
+msgstr "/Избери"
+
+#: xmms/playlistwin.c:309
+#, fuzzy
+msgid "Select All"
+msgstr "/Избери/Всички"
+
+#: xmms/playlistwin.c:310
+#, fuzzy
+msgid "Select None"
+msgstr "/Избери"
+
+#: xmms/playlistwin.c:311
+#, fuzzy
+msgid "Invert Selection"
+msgstr "/Сортирай селекция"
+
+#: xmms/playlistwin.c:313
+#, fuzzy
+msgid "Read Extended Info"
+msgstr "/Избери/Допълнителна информация"
+
+#: xmms/playlistwin.c:315
+#, fuzzy
+msgid "Sort"
+msgstr "/Сортирай"
+
+#: xmms/playlistwin.c:317
+#, fuzzy
+msgid "Load List"
+msgstr "Зареди файл(ове)"
+
+#: xmms/playlistwin.c:318
+#, fuzzy
+msgid "Save List"
+msgstr "Запиши плейлиста"
+
+#: xmms/playlistwin.c:319
+#, fuzzy
+msgid "New List"
+msgstr "/Плейлист/Нов"
+
+#: xmms/playlistwin.c:850
+msgid "Enter URL to add:"
+msgstr "Въведете URL за добавяне:"
+
+#: xmms/playlistwin.c:938
+msgid "Unable to write playlist!"
+msgstr "Грешка при записване на плейлиста!"
+
+#: xmms/playlistwin.c:941
+#, c-format
+msgid "Error writing playlist \"%s\": %s"
+msgstr "Грешка при записване на списък \"%s\": %s"
+
+#: xmms/playlistwin.c:994
+msgid "File exists!"
+msgstr "Файлът съществува!"
+
+#: xmms/playlistwin.c:997
+#, c-format
+msgid "%s already exists."
+msgstr "%s вече съществува"
+
+#: xmms/playlistwin.c:1008
+msgid "Overwrite"
+msgstr "Презаписва"
+
+#: xmms/playlistwin.c:1075
+#, c-format
+msgid "Unknown file type for %s"
+msgstr "Неразпознат тип на %s"
+
+#: xmms/playlistwin.c:1077
+msgid "Unable to save playlist"
+msgstr "Грешка при записване на листа."
+
+#: xmms/playlistwin.c:1157
+msgid "Load playlist"
+msgstr "Зареди плейлиста"
+
+#: xmms/playlistwin.c:1209
+msgid "Save playlist"
+msgstr "Запиши плейлиста"
+
+#: xmms/playlistwin.c:1233
+msgid "Save options"
+msgstr "Запази настройките"
+
+#: xmms/playlistwin.c:1237
+msgid "Determine file type:"
+msgstr "Разпознаване на типа:"
+
+#: xmms/playlistwin.c:1241
+#, fuzzy
+msgid "By extension"
+msgstr "/По разширение"
+
+#: xmms/playlistwin.c:1708
+#, c-format
+msgid "Failed to delete \"%s\": %s."
+msgstr "Не мога да изтрия \"%s\": %s."
+
+#: xmms/playlistwin.c:1729
+#, c-format
+msgid "%d of %d files successfully deleted."
+msgstr "%d от %d файла са изтрити успешно."
+
+#: xmms/playlistwin.c:1734
+msgid "XMMS: Files deleted"
+msgstr "XMMS: Файловете са изтрити"
+
+#: xmms/playlistwin.c:1771
+msgid "XMMS: Delete files?"
+msgstr "XMMS: Изтриване?"
+
+#: xmms/playlistwin.c:1782
+#, c-format
+msgid "Really delete %d files?"
+msgstr "Наистина ли да изтрия %d файла?"
+
+#: xmms/playlistwin.c:1786
+#, c-format
+msgid "Really delete: \"%s\"?"
+msgstr "Наистина ли да изтрия \"%s\"?"
+
+#: xmms/playlistwin.c:2508
+msgid "XMMS Playlist"
+msgstr "XMMS плейлиста"
+
+#: xmms/prefswin.c:141
+msgid "Effects plugins"
+msgstr "Ефектни plugins"
+
+#: xmms/prefswin.c:505
+msgid ""
+"Realtime priority is a way for XMMS to get a higher\n"
+"priority  for CPU time.  This might give less \"skips\".\n"
+"\n"
+"This requires that XMMS is run with root privileges and\n"
+"may, although it's very unusual, lock up your computer.\n"
+"Running XMMS with root privileges might also have other\n"
+"security implications.\n"
+"\n"
+"Using this feature is not recommended.\n"
+"To activate this you need to restart XMMS."
+msgstr ""
+"Приоритета за реално време е начин XMMS да си осигури винаги\n"
+"достатъчно процесорно време за декодиране на аудио файлове без\n"
+" \"накъсвания\".\n"
+"\n"
+"Това изисква XMMS да е стартиран с root права и\n"
+"е възможно, въпреки, че не е много вероятно да обсеби компютъра.Може и да "
+"доведе до проблеми със сигурността\n"
+"\n"
+"Чувствайте се предупредени! За да активирате това трябва да\n"
+"рестартирате XMMS."
+
+#: xmms/prefswin.c:698
+msgid "Select playlist font:"
+msgstr "Изберете шрифт за плейлиста:"
+
+#: xmms/prefswin.c:707
+msgid "Select main window font:"
+msgstr "Изберете основен шрифт:"
+
+#: xmms/prefswin.c:1014
+msgid "Input Plugins"
+msgstr "Входни plugins"
+
+#: xmms/prefswin.c:1022
+msgid "Input plugins"
+msgstr "Входни  plugins"
+
+#: xmms/prefswin.c:1041 xmms/prefswin.c:1079 xmms/prefswin.c:1140
+#: xmms/prefswin.c:1195 xmms/prefswin.c:1255
+msgid "Configure"
+msgstr "Конфигурация"
+
+#: xmms/prefswin.c:1053 xmms/prefswin.c:1155 xmms/prefswin.c:1210
+#: xmms/prefswin.c:1270
+msgid "Enable plugin"
+msgstr "Активирай plugin"
+
+#: xmms/prefswin.c:1062
+msgid "Output Plugin"
+msgstr "Изходен plugin"
+
+#: xmms/prefswin.c:1088
+msgid "Audio I/O Plugins"
+msgstr "Аудио вх/изх plugins"
+
+#: xmms/prefswin.c:1094 xmms/prefswin.c:1163
+msgid "Effects Plugins"
+msgstr "Ефектни plugins"
+
+#: xmms/prefswin.c:1119
+msgid "Move up (called earlier)"
+msgstr ""
+
+#: xmms/prefswin.c:1125
+msgid "Move down (called later)"
+msgstr ""
+
+#: xmms/prefswin.c:1169 xmms/prefswin.c:1218
+msgid "General Plugins"
+msgstr "Общи plugins"
+
+#: xmms/prefswin.c:1175
+msgid "General plugins"
+msgstr "Общи plugins"
+
+#: xmms/prefswin.c:1226 xmms/prefswin.c:1278
+msgid "Visualization Plugins"
+msgstr "Визуални plugins"
+
+#: xmms/prefswin.c:1293
+msgid "Read info on"
+msgstr "Чети информация при"
+
+#: xmms/prefswin.c:1295
+msgid "play"
+msgstr "възпроизвежда"
+
+#: xmms/prefswin.c:1296
+msgid "Read song title and length only when starting to play"
+msgstr "Прочитане на заглавия и дължина на песни само след като са пуснати"
+
+#: xmms/prefswin.c:1298
+msgid "demand"
+msgstr "търсене"
+
+#: xmms/prefswin.c:1299
+msgid "Read song title and length when the song is visible in the playlist"
+msgstr ""
+"Прочитане на заглавието на песента и времетраенето,когато песента се вижда в "
+"списъка"
+
+#: xmms/prefswin.c:1301
+msgid "load"
+msgstr "зареждане"
+
+#: xmms/prefswin.c:1303
+msgid ""
+"Read song title and length as soon as the song is loaded to the playlist"
+msgstr ""
+"Прочитане на заглавието на песента и времетраенето,когато песента е вкарана "
+"в списъка"
+
+#: xmms/prefswin.c:1306
+msgid "Allow multiple instances"
+msgstr "Разреши няколко копия"
+
+#: xmms/prefswin.c:1310
+msgid "Convert %20 to space"
+msgstr "Преобразувай %20 в интервал"
+
+#: xmms/prefswin.c:1314
+msgid "Always show clutterbar"
+msgstr "Винаги показвай менюбара"
+
+#: xmms/prefswin.c:1316
+msgid ""
+"The \"clutterbar\" is the row of buttons at the left side of the main window"
+msgstr ""
+"\"Претрупаната лента\" е лентат с бутони в лявата стана на главния прозорец"
+
+#: xmms/prefswin.c:1318
+msgid "Convert underscore to space"
+msgstr "Замени _ с интервал"
+
+#: xmms/prefswin.c:1320
+msgid "Save window positions"
+msgstr "Запиши позицията на прозореца"
+
+#: xmms/prefswin.c:1324
+msgid "Dim titlebar when inactive"
+msgstr "Затъмни заглавието при неактивност"
+
+#: xmms/prefswin.c:1328
+msgid "Show numbers in playlist"
+msgstr "Показвай номера в плейлиста"
+
+#: xmms/prefswin.c:1332
+msgid "Sort \"Jump to file\" alphabetically"
+msgstr "Сортирай\"скочи до файл\" азбучно"
+
+#: xmms/prefswin.c:1336
+msgid "Equalizer doublesize linked"
+msgstr "Еквалайзер при двоен размер"
+
+#: xmms/prefswin.c:1340
+msgid "Use realtime priority when available"
+msgstr "Ползвай приоритет за реално време"
+
+#: xmms/prefswin.c:1344
+msgid "Run XMMS with higher priority (not recommended)"
+msgstr "Стартиране на XMMS с по-висок приоритет (не се препоръчва)"
+
+#: xmms/prefswin.c:1347
+msgid "Smooth title scroll"
+msgstr "Умен скрол на заглавието"
+
+#: xmms/prefswin.c:1354
+msgid "Pause between songs for"
+msgstr "Пауза между песните"
+
+#: xmms/prefswin.c:1359
+msgid "seconds"
+msgstr "секунди"
+
+#: xmms/prefswin.c:1365
+msgid "Snap windows at"
+msgstr "Фиксирай прозорците на"
+
+#: xmms/prefswin.c:1370
+msgid "pixels"
+msgstr "пиксела"
+
+#: xmms/prefswin.c:1375
+msgid "Show window manager decorations"
+msgstr "Не скривай украшенията на прозорците"
+
+#: xmms/prefswin.c:1379
+msgid "Use '\\' as a directory delimiter"
+msgstr "Ползвай '\\' като раделител на директории"
+
+#: xmms/prefswin.c:1381
+msgid ""
+"Recommended if you want to load playlists that was created in MS Windows"
+msgstr "Препоръчва се,ако желаете да зареждате списъци правени на Windows "
+
+#: xmms/prefswin.c:1385
+msgid "Mouse Wheel adjusts Volume by (%)"
+msgstr "Колелцето на мишката настройва силата (%)"
+
+#: xmms/prefswin.c:1394
+msgid "Use meta-data in playlists"
+msgstr "Използва мета данни в плейлистовете"
+
+#: xmms/prefswin.c:1433
+msgid "Use X font"
+msgstr "Ползвай X шрифт"
+
+#: xmms/prefswin.c:1448
+msgid "Fonts"
+msgstr "Шрифтове"
+
+#: xmms/prefswin.c:1454 xmms/prefswin.c:1471
+msgid "Title"
+msgstr "Заглавие"
+
+#: xmms/prefswin.c:1652 xmms/prefswin.c:1684
+msgid " (enabled)"
+msgstr "(включено)"
+
+#: xmms/prefswin.c:1716
+msgid " (disabled)"
+msgstr "(изключено)"
+
+#: xmms/skinwin.c:85
+msgid "Skin selector"
+msgstr "Избор на кожа"
+
+#: xmms/skinwin.c:96
+msgid "Skins"
+msgstr "Кожи"
+
+#: xmms/skinwin.c:116
+msgid "Select random skin on play"
+msgstr "Избирай случайна кожа при свирене"
+
+#: xmms/skinwin.c:276
+msgid "(none)"
+msgstr "(няма)"
+
+#: xmms/util.c:651
+msgid "Enqueue"
+msgstr "В опашката"
+
+#: xmms/util.c:938
+msgid "Play files"
+msgstr "Просвирва файлове"
+
+#: xmms/util.c:942
+msgid "Load files"
+msgstr "Зареди файл(ове)"
+
+#: xmms/util.c:947
+msgid "Add selected files"
+msgstr "Добави избраните файлове"
+
+#: xmms/util.c:948
+msgid "Add all files in directory"
+msgstr "Всички файлове от директорията"
+
+#, fuzzy
+#~ msgid "Downmix to stereo"
+#~ msgstr "Реално стерео"
+
+#, fuzzy
+#~ msgid "Vorbis Tag:"
+#~ msgstr "Ogg Vorbis маркер:"
+
+#, fuzzy
+#~ msgid "FLAC Info:"
+#~ msgstr "CD информация"
+
+#~ msgid "Select the directory where you want to store the MPEG streams:"
+#~ msgstr "Посочете директория за запис на MPEG потоците: "
+
+#~ msgid "MPG123 Configuration"
+#~ msgstr "MPG123 конфигурация"
+
+#~ msgid "Stereo (if available)"
+#~ msgstr "Stereo (ако е възможно)"
+
+#~ msgid "Down sample:"
+#~ msgstr "Семплиране:"
+
+#~ msgid "Decoder"
+#~ msgstr "Декодер"
+
+#~ msgid "SHOUT/Icecast:"
+#~ msgstr "SHOUT/Icecast:"
+
+#~ msgid "Enable Icecast Metadata UDP Channel"
+#~ msgstr "Разреши Icecast Metadata UDP канал"
+
+#~ msgid "Disable ID3V2 tags"
+#~ msgstr "Отмени ID3V2 тагове"
+
+#~ msgid "ID3 format:"
+#~ msgstr "ID3 формат:"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to read from file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Грешка при писане във файл: %s"
+
+#~ msgid "Couldn't write tag!"
+#~ msgstr "Не мога да запиша маркер!"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to write to file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Грешка при писане във файл: %s"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to open file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Не мога да отворя файл %s"
+
+#~ msgid "No tag to remove!"
+#~ msgstr "Няма маркер за изтриване!"
+
+#~ msgid "Couldn't remove tag!"
+#~ msgstr "Не мога да изтрия маркер!"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to truncate file: %s"
+#~ msgstr "%s Грешка при орязване на файл: %s"
+
+#~ msgid "ID3 Tag:"
+#~ msgstr "ID3 таг:"
+
+#~ msgid "Remove ID3"
+#~ msgstr "Изтрий ID3"
+
+#~ msgid "MPEG Info:"
+#~ msgstr "MPEG информация:"
+
+#, c-format
+#~ msgid ""
+#~ "%d frames\n"
+#~ "Filesize: %lu B"
+#~ msgstr ""
+#~ "%d кадри\n"
+#~ "Размер на файла: %lu B"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s:%d"
+#~ msgstr "Не мога да се свържа към хост %s:%d"
+
+#, c-format
+#~ msgid "Couldn't look up host %s"
+#~ msgstr "Не мога да намеря хост %s"
+
+#, c-format
+#~ msgid "LOOKING UP %s"
+#~ msgstr "ТЪРСЕНЕ НА %s"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s"
+#~ msgstr "Не мога да се свържа към хост %s"
+
+#~ msgid "CONNECTED: WAITING FOR REPLY"
+#~ msgstr "ВРЪЗКА ОСЪЩЕСТВЕНА: ОЧАКВАМЕ ОТГОВОР"
+
+#, c-format
+#~ msgid ""
+#~ "Couldn't connect to host %s\n"
+#~ "Server reported: %s"
+#~ msgstr ""
+#~ "Не мога да се свържа към хост %s\n"
+#~ "Сървърът рапортува: %s"
+
+#~ msgid " (Remix)"
+#~ msgstr " (ремикс)"
+
+#~ msgid " (Cover)"
+#~ msgstr " (кавър)"
+
+#~ msgid "Blues"
+#~ msgstr "Блус"
+
+#~ msgid "Classic Rock"
+#~ msgstr "Класически рок"
+
+#~ msgid "Country"
+#~ msgstr "Кънтри"
+
+#~ msgid "Dance"
+#~ msgstr "Денс"
+
+#~ msgid "Disco"
+#~ msgstr "Диско"
+
+#~ msgid "Funk"
+#~ msgstr "Фънк"
+
+#~ msgid "Grunge"
+#~ msgstr "Гръндж"
+
+#~ msgid "Hip-Hop"
+#~ msgstr "Хип-хоп"
+
+#~ msgid "Jazz"
+#~ msgstr "Джаз"
+
+#~ msgid "Metal"
+#~ msgstr "Метъл"
+
+#~ msgid "New Age"
+#~ msgstr "Ню ейдж"
+
+#~ msgid "Oldies"
+#~ msgstr "Ретро"
+
+#~ msgid "Other"
+#~ msgstr "Друго"
+
+#~ msgid "Pop"
+#~ msgstr "Поп"
+
+#~ msgid "R&B"
+#~ msgstr "R&B"
+
+#~ msgid "Rap"
+#~ msgstr "Рап"
+
+#~ msgid "Reggae"
+#~ msgstr "Реге"
+
+#~ msgid "Rock"
+#~ msgstr "Рок"
+
+#~ msgid "Techno"
+#~ msgstr "Техно"
+
+#~ msgid "Industrial"
+#~ msgstr "Индастриал"
+
+#~ msgid "Alternative"
+#~ msgstr "Алтърнатив"
+
+#~ msgid "Ska"
+#~ msgstr "Ска"
+
+#~ msgid "Death Metal"
+#~ msgstr "Дет метъл"
+
+#~ msgid "Pranks"
+#~ msgstr "Пранкс"
+
+#~ msgid "Soundtrack"
+#~ msgstr "Саундтрак"
+
+#~ msgid "Euro-Techno"
+#~ msgstr "Евро-техно"
+
+#~ msgid "Ambient"
+#~ msgstr "Ембиънт"
+
+#~ msgid "Trip-Hop"
+#~ msgstr "Трип-хоп"
+
+#~ msgid "Vocal"
+#~ msgstr "Вокал"
+
+#~ msgid "Jazz+Funk"
+#~ msgstr "Джаз+Фънк"
+
+#~ msgid "Fusion"
+#~ msgstr "Фюжън"
+
+#~ msgid "Trance"
+#~ msgstr "Транс"
+
+#~ msgid "Classical"
+#~ msgstr "Класическа"
+
+#~ msgid "Instrumental"
+#~ msgstr "Инструментал"
+
+#~ msgid "Acid"
+#~ msgstr "Ейсид"
+
+#~ msgid "House"
+#~ msgstr "Хаус"
+
+#~ msgid "Game"
+#~ msgstr "Гейм"
+
+#~ msgid "Sound Clip"
+#~ msgstr "Звук. клип"
+
+#~ msgid "Gospel"
+#~ msgstr "Госпъл"
+
+#~ msgid "Noise"
+#~ msgstr "Шум"
+
+#~ msgid "AlternRock"
+#~ msgstr "Алтернативен рок"
+
+#~ msgid "Bass"
+#~ msgstr "Бас"
+
+#~ msgid "Soul"
+#~ msgstr "Соул"
+
+#~ msgid "Punk"
+#~ msgstr "Пънк"
+
+#~ msgid "Space"
+#~ msgstr "Спейс"
+
+#~ msgid "Meditative"
+#~ msgstr "Медитация"
+
+#~ msgid "Instrumental Pop"
+#~ msgstr "Инструментален поп"
+
+#~ msgid "Instrumental Rock"
+#~ msgstr "Инструментален рок"
+
+#~ msgid "Ethnic"
+#~ msgstr "Етническа"
+
+#~ msgid "Gothic"
+#~ msgstr "Готическа"
+
+#~ msgid "Darkwave"
+#~ msgstr "Дарк уейв"
+
+#~ msgid "Techno-Industrial"
+#~ msgstr "Техно-индастриал"
+
+#~ msgid "Electronic"
+#~ msgstr "Електронна"
+
+#~ msgid "Pop-Folk"
+#~ msgstr "Поп-фолк"
+
+#~ msgid "Eurodance"
+#~ msgstr "Евроденс"
+
+#~ msgid "Dream"
+#~ msgstr "Дрийм"
+
+#~ msgid "Southern Rock"
+#~ msgstr "Южняшки рок"
+
+#~ msgid "Comedy"
+#~ msgstr "Комедия"
+
+#~ msgid "Cult"
+#~ msgstr "Култова"
+
+#~ msgid "Gangsta Rap"
+#~ msgstr "Гангстер рап"
+
+#~ msgid "Top 40"
+#~ msgstr "Топ 40"
+
+#~ msgid "Christian Rap"
+#~ msgstr "Християнски рап"
+
+#~ msgid "Pop/Funk"
+#~ msgstr "Поп/фънк"
+
+#~ msgid "Jungle"
+#~ msgstr "Джунгла"
+
+#~ msgid "Native American"
+#~ msgstr "Нейтив американ"
+
+#~ msgid "Cabaret"
+#~ msgstr "Кабаре"
+
+#~ msgid "New Wave"
+#~ msgstr "Ню уейв"
+
+#~ msgid "Psychedelic"
+#~ msgstr "Сайкъделик"
+
+#~ msgid "Rave"
+#~ msgstr "Рейв"
+
+#~ msgid "Showtunes"
+#~ msgstr "Шоутюнс"
+
+#~ msgid "Trailer"
+#~ msgstr "Трейлър"
+
+#~ msgid "Lo-Fi"
+#~ msgstr "Лоу-фай"
+
+#~ msgid "Tribal"
+#~ msgstr "Племенни"
+
+#~ msgid "Acid Punk"
+#~ msgstr "Ейсид пънк"
+
+#~ msgid "Acid Jazz"
+#~ msgstr "Ейсид джаз"
+
+#~ msgid "Polka"
+#~ msgstr "Полка"
+
+#~ msgid "Retro"
+#~ msgstr "Ретро"
+
+#~ msgid "Musical"
+#~ msgstr "Мюзикъл"
+
+#~ msgid "Rock & Roll"
+#~ msgstr "Рокендрол"
+
+#~ msgid "Hard Rock"
+#~ msgstr "Хард рок"
+
+#~ msgid "Folk"
+#~ msgstr "Фолк"
+
+#~ msgid "Folk/Rock"
+#~ msgstr "Фолк/рок"
+
+#~ msgid "National Folk"
+#~ msgstr "Национален фолк"
+
+#~ msgid "Swing"
+#~ msgstr "Суинг"
+
+#~ msgid "Fast-Fusion"
+#~ msgstr "Фаст-фюжън"
+
+#~ msgid "Bebob"
+#~ msgstr "Би-боп"
+
+#~ msgid "Latin"
+#~ msgstr "Латино"
+
+#~ msgid "Revival"
+#~ msgstr "Ривайвъл"
+
+#~ msgid "Celtic"
+#~ msgstr "Келтска"
+
+#~ msgid "Bluegrass"
+#~ msgstr "Блуграс"
+
+#~ msgid "Avantgarde"
+#~ msgstr "Авангард"
+
+#~ msgid "Gothic Rock"
+#~ msgstr "Готик рок"
+
+#~ msgid "Progressive Rock"
+#~ msgstr "Прогресив рок"
+
+#~ msgid "Psychedelic Rock"
+#~ msgstr "Сайкъделик рок"
+
+#~ msgid "Symphonic Rock"
+#~ msgstr "Симфоничен рок"
+
+#~ msgid "Slow Rock"
+#~ msgstr "Слоу рок"
+
+#~ msgid "Big Band"
+#~ msgstr "Биг бенд"
+
+#~ msgid "Chorus"
+#~ msgstr "Хор"
+
+#~ msgid "Easy Listening"
+#~ msgstr "Ийзи лисънинг"
+
+#~ msgid "Acoustic"
+#~ msgstr "Акустик"
+
+#~ msgid "Humour"
+#~ msgstr "Хумор"
+
+#~ msgid "Speech"
+#~ msgstr "Реч"
+
+#~ msgid "Chanson"
+#~ msgstr "Шансон"
+
+#~ msgid "Opera"
+#~ msgstr "Опера"
+
+#~ msgid "Chamber Music"
+#~ msgstr "Камерна музика"
+
+#~ msgid "Sonata"
+#~ msgstr "Соната"
+
+#~ msgid "Symphony"
+#~ msgstr "Симфония"
+
+#~ msgid "Booty Bass"
+#~ msgstr "Буути бас"
+
+#~ msgid "Primus"
+#~ msgstr "Праймъс"
+
+#~ msgid "Porn Groove"
+#~ msgstr "Порн груув"
+
+#~ msgid "Satire"
+#~ msgstr "Сатира"
+
+#~ msgid "Slow Jam"
+#~ msgstr "Слоу джем"
+
+#~ msgid "Club"
+#~ msgstr "Клъб"
+
+#~ msgid "Tango"
+#~ msgstr "Танго"
+
+#~ msgid "Samba"
+#~ msgstr "Самба"
+
+#~ msgid "Folklore"
+#~ msgstr "Фолклор"
+
+#~ msgid "Ballad"
+#~ msgstr "Балада"
+
+#~ msgid "Power Ballad"
+#~ msgstr "Пауър балада"
+
+#~ msgid "Rhythmic Soul"
+#~ msgstr "Ритмичен соул"
+
+#~ msgid "Freestyle"
+#~ msgstr "Фрийстайл"
+
+#~ msgid "Duet"
+#~ msgstr "Дует"
+
+#~ msgid "Punk Rock"
+#~ msgstr "Пънк рок"
+
+#~ msgid "Drum Solo"
+#~ msgstr "Барабанно соло"
+
+#~ msgid "A Cappella"
+#~ msgstr "А капелла"
+
+#~ msgid "Euro-House"
+#~ msgstr "Евро-хаус"
+
+#~ msgid "Dance Hall"
+#~ msgstr "Танцувална"
+
+#~ msgid "Goa"
+#~ msgstr "Гоа"
+
+#~ msgid "Drum & Bass"
+#~ msgstr "Ударни и баси"
+
+#~ msgid "Club-House"
+#~ msgstr "Клъб-хаусе"
+
+#~ msgid "Hardcore"
+#~ msgstr "Хардкоре"
+
+#~ msgid "Terror"
+#~ msgstr "Терър"
+
+#~ msgid "Indie"
+#~ msgstr "Инди"
+
+#~ msgid "BritPop"
+#~ msgstr "Брит-поп"
+
+#, fuzzy
+#~ msgid "Afro Punk"
+#~ msgstr "Ейсид пънк"
+
+#~ msgid "Polsk Punk"
+#~ msgstr "Полск пънк"
+
+#~ msgid "Beat"
+#~ msgstr "Бийт"
+
+#~ msgid "Christian Gangsta Rap"
+#~ msgstr "Християнски гангстер рап"
+
+#~ msgid "Heavy Metal"
+#~ msgstr "Хеви метъл"
+
+#~ msgid "Black Metal"
+#~ msgstr "Блак метъл"
+
+#~ msgid "Crossover"
+#~ msgstr "Кросоувър"
+
+#~ msgid "Contemporary Christian"
+#~ msgstr "Съвременна християнска"
+
+#~ msgid "Christian Rock"
+#~ msgstr "Християнски рок"
+
+#~ msgid "Merengue"
+#~ msgstr "Меренго"
+
+#~ msgid "Salsa"
+#~ msgstr "Салса"
+
+#~ msgid "Thrash Metal"
+#~ msgstr "Траш метъл"
+
+#~ msgid "Anime"
+#~ msgstr "Анимация"
+
+#~ msgid "JPop"
+#~ msgstr "Джейпоп"
+
+#~ msgid "Synthpop"
+#~ msgstr "Синтпоп"
+
+#, fuzzy
+#~ msgid "Art Rock"
+#~ msgstr "Хард рок"
+
+#, fuzzy
+#~ msgid "Big Beat"
+#~ msgstr "Биг бенд"
+
+#, fuzzy
+#~ msgid "Downtempo"
+#~ msgstr "Семплиране:"
+
+#, fuzzy
+#~ msgid "Eclectic"
+#~ msgstr "Електронна"
+
+#, fuzzy
+#~ msgid "Electro"
+#~ msgstr "Електронна"
+
+#, fuzzy
+#~ msgid "Electroclash"
+#~ msgstr "Електронна"
+
+#, fuzzy
+#~ msgid "Illbient"
+#~ msgstr "Ембиънт"
+
+#, fuzzy
+#~ msgid "Industro-Goth"
+#~ msgstr "Индастриал"
+
+#, fuzzy
+#~ msgid "Jam Band"
+#~ msgstr "Биг бенд"
+
+#, fuzzy
+#~ msgid "Leftfield"
+#~ msgstr "Ben Gertzfield"
+
+#, fuzzy
+#~ msgid "Lounge"
+#~ msgstr "Гръндж"
+
+#, fuzzy
+#~ msgid "Math Rock"
+#~ msgstr "Готик рок"
+
+#, fuzzy
+#~ msgid "Post-Punk"
+#~ msgstr "Полск пънк"
+
+#, fuzzy
+#~ msgid "Post-Rock"
+#~ msgstr "Рок"
+
+#, fuzzy
+#~ msgid "Psytrance"
+#~ msgstr "Транс"
+
+#, fuzzy
+#~ msgid "Space Rock"
+#~ msgstr "Спейс"
+
+#, fuzzy
+#~ msgid "Trop Rock"
+#~ msgstr "Хард рок"
+
+#, fuzzy
+#~ msgid "Neoclassical"
+#~ msgstr "Класическа"
+
+#, fuzzy
+#~ msgid "Audio Theatre"
+#~ msgstr "Аудио устройство:"
+
+#, fuzzy
+#~ msgid "Indie Rock"
+#~ msgstr "Инди"
+
+#, fuzzy
+#~ msgid "G-Funk"
+#~ msgstr "Фънк"
+
+#, fuzzy
+#~ msgid "Garage Rock"
+#~ msgstr "Хард рок"
+
+#, fuzzy
+#~ msgid "Psybient"
+#~ msgstr "Ембиънт"
+
+#~ msgid "About MPEG Layer 1/2/3 plugin"
+#~ msgstr "За MPEG Layer 1/2/3 plugin"
+
+#~ msgid ""
+#~ "mpg123 decoding engine by Michael Hipp <mh@mpg123.de>\n"
+#~ "Plugin by The XMMS team"
+#~ msgstr ""
+#~ "mpg123 декодиращ енджин от Michael Hipp <mh@mpg123.de>\n"
+#~ "Plugin на екипа на XMMS"
+
+#, c-format
+#~ msgid "MPEG Layer 1/2/3 Player %s"
+#~ msgstr "MPEG Layer 1/2/3 Player %s"
+
+#~ msgid "Select the directory where you want to store the Ogg Vorbis streams:"
+#~ msgstr "Посочете директория за запис на Ogg Vorbis потоците:"
+
+#~ msgid "Ogg Vorbis Configuration"
+#~ msgstr "Ogg Vorbis конфигурация"
+
+#~ msgid "Ogg Vorbis Tags:"
+#~ msgstr "Ogg Vorbis маркери:"
+
+#~ msgid "ReplayGain Settings:"
+#~ msgstr "ReplayGain настройки:"
+
+#~ msgid "Enable Clipping Prevention"
+#~ msgstr "Включи Clipping Prevention"
+
+#~ msgid "Enable ReplayGain"
+#~ msgstr "Активирай ReplayGain"
+
+#~ msgid "ReplayGain Type:"
+#~ msgstr "ReplayGain тип:"
+
+#~ msgid "use Track Gain/Peak"
+#~ msgstr "ползвай Track Gain/Peak"
+
+#~ msgid "use Album Gain/Peak"
+#~ msgstr "ползвай Album Gain/Peak"
+
+#~ msgid "Enable 6dB Boost + Hard Limiting"
+#~ msgstr "Включи 6dB Boost + Hard Limiting"
+
+#~ msgid "ReplayGain"
+#~ msgstr "ReplayGain"
+
+#, fuzzy
+#~ msgid "Channels"
+#~ msgstr "Канали:"
+
+#, c-format
+#~ msgid ""
+#~ "An error occurred:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Възникна грешка:\n"
+#~ "%s"
+
+#~ msgid "Error!"
+#~ msgstr "Грешка!"
+
+#~ msgid "Failed to modify tag"
+#~ msgstr "Неуспешна модификация на таг"
+
+#~ msgid "Ogg Vorbis Tag:"
+#~ msgstr "Ogg Vorbis маркер:"
+
+#~ msgid "Date:"
+#~ msgstr "Дата:"
+
+#~ msgid "Description:"
+#~ msgstr "Описание:"
+
+#~ msgid "Location:"
+#~ msgstr "Локация:"
+
+#~ msgid "Version:"
+#~ msgstr "Версия:"
+
+#~ msgid "ISRC number:"
+#~ msgstr "ISRC номер:"
+
+#~ msgid "Organization:"
+#~ msgstr "Организация:"
+
+#~ msgid "Copyright:"
+#~ msgstr "Авторски права:"
+
+#~ msgid "Track peak:"
+#~ msgstr "Track peak:"
+
+#~ msgid "Album peak:"
+#~ msgstr "Album peak:"
+
+#~ msgid "Remove Tag"
+#~ msgstr "Изтрий таг"
+
+#~ msgid "Ogg Vorbis Info:"
+#~ msgstr "Ogg Vorbis инфо:"
+
+#, c-format
+#~ msgid "Nominal bitrate: %d kbps"
+#~ msgstr "Бит.честота: %d kbps"
+
+#, c-format
+#~ msgid "Ogg Vorbis Player %s"
+#~ msgstr "Ogg Vorbis Player %s"
+
+#~ msgid "About Ogg Vorbis Plugin"
+#~ msgstr "За Ogg Vorbis Plugin"
+
+#~ msgid ""
+#~ "Ogg Vorbis Plugin by the Xiph.org Foundation\n"
+#~ "\n"
+#~ "Original code by\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Contributions from\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "Gian-Carlo Pascutto <gcp@sjeng.org>\n"
+#~ "\n"
+#~ "Visit the Xiph.org Foundation at http://www.xiph.org/\n"
+#~ msgstr ""
+#~ "Ogg Vorbis Plugin от Xiphophorus\n"
+#~ "\n"
+#~ "Оригиналният код е от\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Със съдействието на\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "\n"
+#~ "Посетете Xiphophorus на http://www.xiph.org/\n"
+
+#~ msgid "CD Index:"
+#~ msgstr "CD индекс:"
+
+#~ msgid "Use CD Index"
+#~ msgstr "Ползвай CD индекс"
+
+#~ msgid "CD Index server:"
+#~ msgstr "CD индексен сървър:"
+
+#~ msgid "Automatic detection"
+#~ msgstr "Автоматично засичане"
+
+#~ msgid "3DNow! optimized decoder"
+#~ msgstr "3DNow! оптимизиран декодер"
+
+#~ msgid "MMX optimized decoder"
+#~ msgstr "MMX оптимизиран декодер"
+
+#~ msgid "FPU decoder"
+#~ msgstr "FPU декодер"
+
+#~ msgid "X Multimedia System"
+#~ msgstr "X Мултимедия Систем"
+
+#~ msgid "Latitude"
+#~ msgstr "Геогр. Ширина:"
+
+#~ msgid "Longitude"
+#~ msgstr "Геогр. Дължина:"
+
+#~ msgid "Description"
+#~ msgstr "Описание"
+
+#~ msgid "CDDB"
+#~ msgstr "CDDB"
+
+#~ msgid "Unable to connect to CDDB-server"
+#~ msgstr "Свързването към CDDB сървър не е възможно"
+
+#~ msgid ""
+#~ "Can't get server list from the current CDDB-server\n"
+#~ "Unsupported CDDB protocol level"
+#~ msgstr ""
+#~ "Не е възможно получаването на списък от текущия CDDB сървър\n"
+#~ "Нивото на CDDB протокола не поддържа"
+
+#~ msgid "No site information available"
+#~ msgstr "Няма информация за страница"
+
+#~ msgid "CDDB servers"
+#~ msgstr "CDDB сървъри:"
+
+#~ msgid "Get server list"
+#~ msgstr "Вземи списък на сървъри"
+
+#~ msgid "/Load/Preset"
+#~ msgstr "/Зареди/Установи"
+
+#~ msgid "/Load/Default"
+#~ msgstr "/Зареди/Подразбиране"
+
+#~ msgid "/Load/-"
+#~ msgstr "/Зареди/-"
+
+#~ msgid "/Load/Zero"
+#~ msgstr "/Зареди/Нула"
+
+#~ msgid "/Save"
+#~ msgstr "/Запиши"
+
+#~ msgid "/Save/Preset"
+#~ msgstr "/Запиши/Установи"
+
+#~ msgid "/Save/Auto-load preset"
+#~ msgstr "/Запиши/Автоматично зареждане"
+
+#~ msgid "/Save/Default"
+#~ msgstr "/Запиши/Подразбиране"
+
+#~ msgid "/Save/-"
+#~ msgstr "/Запиши/-"
+
+#~ msgid "/Save/To file"
+#~ msgstr "/Запиши/Във файл"
+
+#~ msgid "/Delete"
+#~ msgstr "/Изтрий"
+
+#~ msgid "/Delete/Preset"
+#~ msgstr "/Изтрий/Установи"
+
+#~ msgid "/Delete/Auto-load preset"
+#~ msgstr "/Изтрий/Автоматично зареждане"
+
+#~ msgid "/Configure Equalizer"
+#~ msgstr "/Конфигурация еквалайзер"
+
+#~ msgid "/Preferences"
+#~ msgstr "/Предпочитания"
+
+#~ msgid "/-"
+#~ msgstr "/-"
+
+#~ msgid "/Repeat"
+#~ msgstr "/Повтори"
+
+#~ msgid "/Shuffle"
+#~ msgstr "/Случайно"
+
+#~ msgid "/File Info"
+#~ msgstr "/Файлова информация"
+
+#~ msgid "/Visualization Mode/Analyzer"
+#~ msgstr "/Визуализация/Анализатор"
+
+#~ msgid "/Visualization Mode/Scope"
+#~ msgstr "/Визуализация/Обсег"
+
+#~ msgid "/Visualization Mode/Off"
+#~ msgstr "/Визуализация/Изключен"
+
+#~ msgid "/Analyzer Mode/Normal"
+#~ msgstr "/Анализатор/Нормален"
+
+#~ msgid "/Analyzer Mode/Fire"
+#~ msgstr "/Анализатор/Огън"
+
+#~ msgid "/Analyzer Mode/-"
+#~ msgstr "/Анализатор/-"
+
+#~ msgid "/Analyzer Mode/Lines"
+#~ msgstr "/Анализатор/Линии"
+
+#~ msgid "/Analyzer Mode/Bars"
+#~ msgstr "/Анализатор/Стълбове"
+
+#~ msgid "/Analyzer Mode/Peaks"
+#~ msgstr "/Анализатор/Пикове"
+
+#~ msgid "/Scope Mode/Line Scope"
+#~ msgstr "/Обсег/Линии"
+
+#~ msgid "/WindowShade VU Mode/Normal"
+#~ msgstr "/WindowShade/Нормално"
+
+#~ msgid "/WindowShade VU Mode/Smooth"
+#~ msgstr "/WindowShade/Плавно"
+
+#~ msgid "/Analyzer Falloff/Slowest"
+#~ msgstr "/Анализатор динамика/Най-бавно"
+
+#~ msgid "/Analyzer Falloff/Slow"
+#~ msgstr "/Анализатор динамика/Бавно"
+
+#~ msgid "/Analyzer Falloff/Medium"
+#~ msgstr "/Анализатор динамика/Средно"
+
+#~ msgid "/Analyzer Falloff/Fast"
+#~ msgstr "/Анализатор динамика/Бързо"
+
+#~ msgid "/Analyzer Falloff/Fastest"
+#~ msgstr "/Анализатор динамика/Най-бързо"
+
+#~ msgid "/Peaks Falloff/Slowest"
+#~ msgstr "/Пикове динамика/Най-бавно"
+
+#~ msgid "/Peaks Falloff/Slow"
+#~ msgstr "/Пикове динамика/Бавно"
+
+#~ msgid "/Peaks Falloff/Medium"
+#~ msgstr "/Пикове динамика/Средно"
+
+#~ msgid "/Peaks Falloff/Fast"
+#~ msgstr "/Пикове динамика/Бързо"
+
+#~ msgid "/Peaks Falloff/Fastest"
+#~ msgstr "/Пикове динамика/Най-бързо"
+
+#~ msgid "/Visualization plugins"
+#~ msgstr "/Визуализация plugins"
+
+#~ msgid "/About XMMS"
+#~ msgstr "/За XMMS"
+
+#~ msgid "/Main Window"
+#~ msgstr "/Главен прозорец"
+
+#~ msgid "/Options"
+#~ msgstr "/Опции"
+
+#~ msgid "/Playback/Previous"
+#~ msgstr "/Просвирване/Предишен"
+
+#~ msgid "/Playback/Play"
+#~ msgstr "/Просвирване/Свири"
+
+#~ msgid "/Playback/Pause"
+#~ msgstr "/Просвирване/Пауза"
+
+#~ msgid "/Playback/Stop"
+#~ msgstr "/Просвирване/Стоп"
+
+#~ msgid "/Playback/Next"
+#~ msgstr "/Просвирване/Следващ"
+
+#~ msgid "/Playback/-"
+#~ msgstr "/Просвирване/-"
+
+#~ msgid "/Playback/Jump to Time"
+#~ msgstr "/Просвирване/Скочи до време"
+
+#~ msgid "/Playback/Jump to File"
+#~ msgstr "/Просвирване/Скочи до файл"
+
+#~ msgid "GLib does not support threads."
+#~ msgstr "Glib не поддържа нишки."
+
+#, c-format
+#~ msgid ""
+#~ "Sorry, your GTK+ version (%d.%d.%d) doesn't work with XMMS.\n"
+#~ "Please use GTK+ %s or newer.\n"
+#~ msgstr ""
+#~ "Съжалявам, вашата GTK+ версия (%d.%d.%d) не може да работи с XMMS.\n"
+#~ "Моля, ползвайте GTK+ %s или по-нова.\n"
+
+#~ msgid "/Sort List/By Title"
+#~ msgstr "/Сортирай списък/По заглавие"
+
+#~ msgid "/Sort List/By Filename"
+#~ msgstr "/Сортирай списък/По име"
+
+#~ msgid "/Sort List/By Date"
+#~ msgstr "/Сортирай списък/По дата"
+
+#~ msgid "/Sort Selection/By Title"
+#~ msgstr "/Сортирай селекция/По заглавие"
+
+#~ msgid "/Sort Selection/By Filename"
+#~ msgstr "/Сортирай селекция/По име"
+
+#~ msgid "/Sort Selection/By Path + Filename"
+#~ msgstr "/Сортирай селекция/По път + име"
+
+#~ msgid "/Sort Selection/By Date"
+#~ msgstr "/Сортирай селекция/По дата"
+
+#~ msgid "/Add"
+#~ msgstr "/Добави"
+
+#~ msgid "/Add/File"
+#~ msgstr "/Добави/Файл"
+
+#~ msgid "/Add/Directory"
+#~ msgstr "/Добави/Директория"
+
+#~ msgid "/Add/Url"
+#~ msgstr "/Добави/URL"
+
+#~ msgid "/Remove/Crop"
+#~ msgstr "/Изтрий/Отрежи"
+
+#~ msgid "/Remove/All"
+#~ msgstr "/Изтрий/Всичко"
+
+#~ msgid "/Remove/Misc"
+#~ msgstr "/Изтрий/Misc"
+
+#~ msgid "/Selection/Select None"
+#~ msgstr "/Избери/Нищо"
+
+#~ msgid "/Selection/Invert Selection"
+#~ msgstr "/Избери/Инверсно"
+
+#~ msgid "/Selection/-"
+#~ msgstr "/Избери/-"
+
+#~ msgid "/Playlist"
+#~ msgstr "/Плейлист"
+
+#~ msgid "/Playlist/Load List"
+#~ msgstr "/Плейлист/Зареди списък"
+
+#~ msgid "/Playlist/Save List"
+#~ msgstr "/Плейлист/Запиши списък"
+
+#~ msgid "Use fontsets (Enable for multi-byte charset support)"
+#~ msgstr "Ползвай fontsets (за multi-byte charset)"
+
+#~ msgid "Samplerate: %ld Hz"
+#~ msgstr "Честота на семплиране: %ld Hz"
+
+#, fuzzy
+#~ msgid "User defined:"
+#~ msgstr "Потребител:"
+
+#, fuzzy
+#~ msgid "Mixer device"
+#~ msgstr "Миксер:"
+
+#~ msgid "xmms applet"
+#~ msgstr "xmms аплет"
+
+#~ msgid "Copyright (C) Anders Carlsson 1999), Hiroshi Takekawa 2001"
+#~ msgstr "Copyright (C) Anders Carlsson 1999, Hiroshi Takekawa 2001"
+
+#~ msgid ""
+#~ "A simple xmms gnome panel applet by Anders Carlsson.\n"
+#~ "Some code is from wmxmms by Mikael Alm.\n"
+#~ "Tooltip support by Hiroshi Takekawa."
+#~ msgstr ""
+#~ "Обикновен xmms панел аплет за GNOME от Anders Carlsson.\n"
+#~ "Част от кода е от wmxmms от Mikael Alm.\n"
+#~ "Tooltip поддръжка от Hiroshi Takekawa."
+
+#~ msgid "About..."
+#~ msgstr "За..."
+
+#~ msgid "XMMS"
+#~ msgstr "XMMS"
+
+#~ msgid ""
+#~ "Sorry, threads isn't supported on your platform.\n"
+#~ "\n"
+#~ "If you're on a libc5 based linux system and installed GLIB & GTK+ before "
+#~ "you\n"
+#~ "installed LinuxThreads you need to recompile GLIB & GTK+\n"
+#~ msgstr ""
+#~ "Съжалявам, Вашата платформа не поддържа threads.\n"
+#~ "\n"
+#~ "Ако сте с libc5-базирана Linux система с предварително инсталирани GLIB и "
+#~ "GTK+ вие\n"
+#~ "трябва да прекомпилирате GLIB и GTK+ след инсталация на LinuxThreads\n"
+
+#~ msgid "Transparent playlist window"
+#~ msgstr "Прозрачен прозорец за плейлиста"
+
+#~ msgid ""
+#~ "The SHA-1 hash function failed to properly\n"
+#~ "generate a test key.  As such, Xmms will\n"
+#~ "not be able to contact a CD Index server.\n"
+#~ msgstr ""
+#~ "Хеш функцията SHA-1 не успя коректно да\n"
+#~ "генерира тестов ключ. Следователно Xmms няма\n"
+#~ "да може да се свърже с CD-индексен сървър.\n"
+
+#, fuzzy
+#~ msgid "Copyright (C) 1997-2002 The XMMS Team"
+#~ msgstr "Copyright (C) 1997-2002 4front Technologies"
+
+#~ msgid "/Sticky"
+#~ msgstr "/Залепи"
+
+#~ msgid "Detect files by content (instead of file extention)"
+#~ msgstr "Определяй файловете по съдържание (вместо по окончания)"
+
+#~ msgid "Effect/General Plugins"
+#~ msgstr "Ефектни/Общи plugins"
+
+#~ msgid "Volume setting:"
+#~ msgstr "Настройки сила:"
+
+#~ msgid "Huffman decode error.\n"
+#~ msgstr "Грешка при Huffman декодиране.\n"
+
+#~ msgid "Id Software .cin player %s"
+#~ msgstr "Id Software .cin player %s"
+
+#~ msgid "Error opening audio for idcin.\n"
+#~ msgstr "Грешка при отваряне за idcin.\n"
+
+#~ msgid "IDCin Play"
+#~ msgstr "IDCin плей"
+
+#~ msgid "use Audiophile Gain"
+#~ msgstr "ползвай Audiophile Gain"
+
+#~ msgid "Radio:"
+#~ msgstr "Радио:"
+
+#~ msgid "Audiophile:"
+#~ msgstr "Audiophile:"
+
+#~ msgid "UNTRANSLATED"
+#~ msgstr "НЕПРЕВЕДЕНО"
+
+#~ msgid "Use plugins"
+#~ msgstr "Ползвай plugins"
+
+#~ msgid "Reverse file order in fileselector"
+#~ msgstr "Обратен ред на файловете в селектора"
+
+#~ msgid "Save playlist position"
+#~ msgstr "Запиши позицията в плейлиста"
+
+#~ msgid "s"
+#~ msgstr "s"

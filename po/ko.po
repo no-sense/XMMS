@@ -1,0 +1,5103 @@
+# xmms ko.po file
+# Copyright (C) 1999 Free Software Foundation, Inc.
+# Sang-Jin Hwang <accel@accellinux.org>, 1999.
+# Update: Man-Yong Lee <yong@linuxkorea.co.kr>, 2000
+# Jaegeum Choe <baedaron@hananet.net>, 2001
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xmms 1.2.9\n"
+"Report-Msgid-Bugs-To: http://bugs.xmms.org\n"
+"POT-Creation-Date: 2026-12-11 13:06+0100\n"
+"PO-Revision-Date: 2004-01-17 15:54+0900\n"
+"Last-Translator: Nam SungHyun <namsh@kldp.org>\n"
+"Language-Team: GTP Korean <gnome-kr-translation@gnome.or.kr>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Effect/echo_plugin/echo.c:47
+#, c-format
+msgid "Echo Plugin %s"
+msgstr "에코 플러그인 %s"
+
+#: Effect/echo_plugin/gui.c:8
+msgid ""
+"Echo Plugin\n"
+"By Johan Levin 1999.\n"
+"\n"
+"Surround echo by Carl van Schaik 1999"
+msgstr ""
+"에코 플러그인\n"
+"1999년 Johan Levin 제작.\n"
+"\n"
+"서라운드 에코 1999년 Carl van Schaik 제작"
+
+#: Effect/echo_plugin/gui.c:24
+msgid "About Echo Plugin"
+msgstr "에코 플러그인 정보"
+
+#: Effect/echo_plugin/gui.c:25 Effect/echo_plugin/gui.c:144
+#: Effect/stereo_plugin/stereo.c:69 Effect/stereo_plugin/stereo.c:145
+#: Effect/surround/surround.c:484 Effect/surround/surround.c:672
+#: Effect/voice/about.c:36 General/ir/about.c:54 General/ir/configure.c:303
+#: General/ir/configure.c:481 General/joystick/about.c:37
+#: General/joystick/configure.c:293 General/song_change/song_change.c:309
+#: Input/cdaudio/configure.c:727 Input/ffmpeg/configure.c:279
+#: Input/ffmpeg/configure.c:647 Input/mod/plugin.c:124 Input/mod/plugin.c:713
+#: Input/tonegen/tonegen.c:55 Output/OSS/about.c:47 Output/OSS/configure.c:353
+#: Output/disk_writer/disk_writer.c:912 Output/esd/about.c:46
+#: Output/esd/configure.c:214 Output/pipewire/pipewire.c:103
+#: Output/pipewire/pipewire.c:259 Output/pulse/pulse.c:107
+#: Output/pulse/pulse.c:323 Output/solaris/about.c:26
+#: Output/solaris/configure.c:291 Output/sun/about.c:38
+#: Output/sun/configure.c:605 Output/alsa/about.c:48
+#: Output/alsa/configure.c:463 Visualization/blur_scope/config.c:110
+#: Visualization/opengl_spectrum/configure.c:87 libxmms/util.c:95
+#: xmms/equalizer.c:1650 xmms/equalizer.c:1670 xmms/equalizer.c:1737
+#: xmms/equalizer.c:1759 xmms/equalizer.c:2061 xmms/input.c:219
+#: xmms/main.c:3662 xmms/playlistwin.c:953 xmms/playlistwin.c:1078
+#: xmms/playlistwin.c:1734 xmms/playlistwin.c:1798 xmms/prefswin.c:513
+#: xmms/prefswin.c:1482 xmms/util.c:639 xmms/util.c:1026
+msgid "Ok"
+msgstr "확인"
+
+#: Effect/echo_plugin/gui.c:84
+msgid "Configure Echo"
+msgstr "에코 설정"
+
+#: Effect/echo_plugin/gui.c:97
+msgid "Delay: (ms)"
+msgstr "지연: (ms)"
+
+#: Effect/echo_plugin/gui.c:102
+msgid "Feedback: (%)"
+msgstr "재생: (%)"
+
+#: Effect/echo_plugin/gui.c:107
+msgid "Volume: (%)"
+msgstr "음량: (%)"
+
+#: Effect/echo_plugin/gui.c:130
+msgid "Surround echo"
+msgstr "서라운드 에코"
+
+#: Effect/echo_plugin/gui.c:152 Effect/stereo_plugin/stereo.c:154
+#: Effect/surround/surround.c:678 General/ir/configure.c:310
+#: General/ir/configure.c:488 General/joystick/configure.c:300
+#: General/song_change/song_change.c:315 Input/cdaudio/configure.c:736
+#: Input/ffmpeg/configure.c:652 Input/mod/plugin.c:720
+#: Output/OSS/configure.c:359 Output/disk_writer/disk_writer.c:919
+#: Output/esd/configure.c:221 Output/pipewire/pipewire.c:264
+#: Output/pulse/pulse.c:328 Output/solaris/configure.c:303
+#: Output/sun/configure.c:613 Output/alsa/configure.c:469
+#: Visualization/blur_scope/config.c:117
+#: Visualization/opengl_spectrum/configure.c:93 xmms/equalizer.c:1651
+#: xmms/equalizer.c:1671 xmms/equalizer.c:1738 xmms/equalizer.c:1760
+#: xmms/equalizer.c:2065 xmms/main.c:1468 xmms/playlistwin.c:1017
+#: xmms/playlistwin.c:1211 xmms/playlistwin.c:1799 xmms/prefswin.c:1486
+#: xmms/util.c:659 xmms/util.c:1025
+msgid "Cancel"
+msgstr "취소"
+
+#: Effect/echo_plugin/gui.c:159 Effect/stereo_plugin/stereo.c:161
+#: Effect/surround/surround.c:683 General/joystick/configure.c:306
+#: Output/solaris/configure.c:298 xmms/equalizer.c:2071 xmms/prefswin.c:1490
+msgid "Apply"
+msgstr "적용"
+
+#: Effect/stereo_plugin/stereo.c:30
+msgid ""
+"Extra Stereo Plugin\n"
+"\n"
+"By Johan Levin 1999."
+msgstr ""
+"추가 스테레오 플러그인\n"
+"\n"
+"1999년 Johan Levin 제작."
+
+#: Effect/stereo_plugin/stereo.c:42
+#, c-format
+msgid "Extra Stereo Plugin %s"
+msgstr "추가 스테레오 플러그인 %s"
+
+#: Effect/stereo_plugin/stereo.c:68
+msgid "About Extra Stereo Plugin"
+msgstr "추가 스테레오 플러그인 정보"
+
+#: Effect/stereo_plugin/stereo.c:122
+msgid "Configure Extra Stereo"
+msgstr "추가 스테레오 설정"
+
+#: Effect/stereo_plugin/stereo.c:124
+msgid "Effect intensity:"
+msgstr "효과 강도:"
+
+#: Effect/surround/surround.c:161
+#, fuzzy, c-format
+msgid "Surround Plugin %s"
+msgstr "eSound 출력 플러그인 %s"
+
+#: Effect/surround/surround.c:473
+#, fuzzy
+msgid "About Surround Plugin"
+msgstr "ESounD 플러그인 정보"
+
+#: Effect/surround/surround.c:474
+msgid ""
+"Surround plugin\n"
+"By Eric Koldeweij 2026\n"
+"\n"
+"Spreads stereo over 3.0, 4.0, 5.0, 5.1, 6.1 or 7.1\n"
+"speakers: the front speakers play the stereo\n"
+"channels, the centre both, the left surround\n"
+"speakers the left and the right surround speakers\n"
+"the right channel; the LFE channel gets both,\n"
+"optionally low-pass filtered.\n"
+"Works on stereo audio only, mono and surround input are\n"
+"passed unchanged."
+msgstr ""
+
+#: Effect/surround/surround.c:593
+#, fuzzy
+msgid "Surround Configuration"
+msgstr "MikMod 설정"
+
+#: Effect/surround/surround.c:603
+msgid "Speakers:"
+msgstr ""
+
+#: Effect/surround/surround.c:604
+msgid "Layout:"
+msgstr ""
+
+#: Effect/surround/surround.c:614
+msgid "The surround setup to emulate."
+msgstr ""
+
+#: Effect/surround/surround.c:618
+msgid "Centre level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:621
+msgid "Level of the centre channel,No effect on the 4.0 layout."
+msgstr ""
+
+#: Effect/surround/surround.c:625
+#, fuzzy
+msgid "Surround level (%):"
+msgstr "서라운드 에코"
+
+#: Effect/surround/surround.c:628
+msgid "Level of the surround channels"
+msgstr ""
+
+#: Effect/surround/surround.c:631
+#, fuzzy
+msgid "Surround delay (ms):"
+msgstr "서라운드 에코"
+
+#: Effect/surround/surround.c:635
+msgid ""
+"Delays the surround channels to make the sound seem to come from the front. "
+"50ms maximum.\n"
+"0 = off, 10-20 ms is typical."
+msgstr ""
+
+#: Effect/surround/surround.c:642
+msgid "LFE (subwoofer):"
+msgstr ""
+
+#: Effect/surround/surround.c:643
+msgid "LFE level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:646
+msgid "Level of the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:649
+#, fuzzy
+msgid "Low-pass filter"
+msgstr "파일 읽기"
+
+#: Effect/surround/surround.c:652
+msgid "Only send low frequencies to the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:655
+msgid "Cutoff frequency (Hz):"
+msgstr ""
+
+#: Effect/surround/surround.c:659
+msgid "Cutoff frequency of the low-pass filter in Hz "
+msgstr ""
+
+#: Effect/voice/about.c:32
+msgid "About Voice Removal Plugin"
+msgstr "음성 제거 플러그인 정보"
+
+#: Effect/voice/about.c:33
+msgid ""
+"XMMS Voice Removal Plugin\n"
+"\n"
+"A simple voice removal plugin by Anders Carlsson <andersca@gnu.org>"
+msgstr ""
+"XMMS 음성 제거 플러그인\n"
+"\n"
+"간단한 음성 제거 플러그인 Anders Carlsson <anders.carlsson@tordata.se> 제작 "
+
+#: Effect/voice/voice.c:31
+#, c-format
+msgid "Voice removal plugin %s"
+msgstr "음성 제거 플러그인 %s"
+
+#: General/ir/about.c:30 xmms/prefswin.c:1049 xmms/prefswin.c:1083
+#: xmms/prefswin.c:1151 xmms/prefswin.c:1206 xmms/prefswin.c:1266
+msgid "About"
+msgstr "정보"
+
+#: General/ir/about.c:38
+msgid "XMMS IRman Plugin:"
+msgstr "XMMS IRman 플러그인:"
+
+#: General/ir/about.c:44
+msgid ""
+"Created by Charles Sielski <stray@teklabs.net>\n"
+"Control XMMS with your TV / VCR / Stereo remote \n"
+"IRman page - http://www.evation.com/irman/"
+msgstr ""
+"Charles Sielski <stray@teklabs.net> 제작\n"
+"XMMS를 TV / 비디오 / 스테레오 리모콘으로 제어 \n"
+"IRman 홈페이지 - http://www.evation.com/irman/"
+
+#: General/ir/configure.c:27 xmms/main.c:3057 xmms/util.c:955
+msgid "Play"
+msgstr "연주"
+
+#: General/ir/configure.c:27 General/joystick/configure.c:25 xmms/main.c:3059
+msgid "Stop"
+msgstr "정지"
+
+#: General/ir/configure.c:27 xmms/main.c:3058
+msgid "Pause"
+msgstr "일시정지"
+
+#: General/ir/configure.c:28
+msgid "Prev"
+msgstr "이전"
+
+#: General/ir/configure.c:28 xmms/main.c:3060
+msgid "Next"
+msgstr "다음"
+
+#: General/ir/configure.c:28
+msgid "Vol +"
+msgstr "음량 +"
+
+#: General/ir/configure.c:29
+msgid "Seek -5s"
+msgstr "-5초 탐색"
+
+#: General/ir/configure.c:29
+msgid "Seek +5s"
+msgstr "+5초 탐색"
+
+#: General/ir/configure.c:29
+msgid "Vol -"
+msgstr "음량 -"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:27 xmms/main.c:2968
+msgid "Shuffle"
+msgstr "섞기"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:28 xmms/main.c:2967
+msgid "Repeat"
+msgstr "반복"
+
+#: General/ir/configure.c:30 xmms/playlistwin.c:316 xmms/prefswin.c:1411
+msgid "Playlist"
+msgstr "연주목록"
+
+#: General/ir/configure.c:31
+msgid "+100"
+msgstr "+100"
+
+#: General/ir/configure.c:35
+msgid "0"
+msgstr "0"
+
+#: General/ir/configure.c:35
+msgid "1"
+msgstr "1"
+
+#: General/ir/configure.c:35
+msgid "2"
+msgstr "2"
+
+#: General/ir/configure.c:35
+msgid "3"
+msgstr "3"
+
+#: General/ir/configure.c:35
+msgid "4"
+msgstr "4"
+
+#: General/ir/configure.c:36
+msgid "5"
+msgstr "5"
+
+#: General/ir/configure.c:36
+msgid "6"
+msgstr "6"
+
+#: General/ir/configure.c:36
+msgid "7"
+msgstr "7"
+
+#: General/ir/configure.c:36
+msgid "8"
+msgstr "8"
+
+#: General/ir/configure.c:36
+msgid "9"
+msgstr "9"
+
+#: General/ir/configure.c:210
+#, c-format
+msgid "`%s' Button Setup"
+msgstr "`%s' 단추 설정"
+
+#: General/ir/configure.c:220
+msgid "Enter code or use remote"
+msgstr "코드 입력 또는 리모콘 사용"
+
+#: General/ir/configure.c:358
+msgid "XMMS IRman Configuration"
+msgstr "XMMS IRman 설정"
+
+#: General/ir/configure.c:372 Input/cdaudio/configure.c:457
+#: Input/cdaudio/configure.c:465 Output/pipewire/pipewire.c:229
+#: Output/pulse/pulse.c:297
+msgid "Device:"
+msgstr "장치:"
+
+#: General/ir/configure.c:381
+msgid "Device: "
+msgstr "장치: "
+
+#: General/ir/configure.c:391
+msgid "IR code length: "
+msgstr "IR 코드 길이:"
+
+#: General/ir/configure.c:404
+msgid "Controls:"
+msgstr "제어:"
+
+#: General/ir/configure.c:444
+msgid "Playlists:"
+msgstr "연주목록:"
+
+#: General/ir/configure.c:473 Input/ffmpeg/configure.c:521
+msgid "General"
+msgstr "일반"
+
+#: General/ir/ir.c:50
+#, c-format
+msgid "IRman Control %s"
+msgstr "IRman 제어 %s"
+
+#: General/ir/ir.c:208
+#, c-format
+msgid "unable to open port `%s' (%s)\n"
+msgstr "`%s' (%s) 포트를 열 수 없음\n"
+
+#: General/joystick/about.c:30
+msgid "About Joystick Driver"
+msgstr "조이스틱 드라이버 정보"
+
+#: General/joystick/about.c:31
+msgid ""
+"Joystick Control Plugin\n"
+"\n"
+"Created by Tim Ferguson <timf@dgs.monash.edu.au>.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"5+ button support by Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"Control XMMS with one or two joysticks.\n"
+msgstr ""
+"조이스틱 제어 플러그인\n"
+"\n"
+"Tim Ferguson <timf@dgs.monash.edu.au> 제작.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"5+ 단추 지원, Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"한 개 또는 두 개의 조이스틱으로 XMMS를 제어.\n"
+
+#: General/joystick/configure.c:25
+msgid "Play/Pause"
+msgstr "연주/일시정지"
+
+#: General/joystick/configure.c:25
+msgid "Next Track"
+msgstr "다음 트랙"
+
+#: General/joystick/configure.c:25
+msgid "Prev Track"
+msgstr "이전 트랙"
+
+#: General/joystick/configure.c:26
+msgid "Fwd 5 tracks"
+msgstr "다음 5번째 트랙"
+
+#: General/joystick/configure.c:26
+msgid "Back 5 tracks"
+msgstr "이전 5번째 트랙"
+
+#: General/joystick/configure.c:26
+msgid "Volume Up"
+msgstr "음량 올림"
+
+#: General/joystick/configure.c:27
+msgid "Volume Down"
+msgstr "음량 내림"
+
+#: General/joystick/configure.c:27
+msgid "Forward 5s"
+msgstr "5초 이후"
+
+#: General/joystick/configure.c:27
+msgid "Rewind 5s"
+msgstr "5초 이전"
+
+#: General/joystick/configure.c:28
+msgid "Alternate"
+msgstr "선택"
+
+#: General/joystick/configure.c:28
+msgid "Nothing"
+msgstr "없음"
+
+#: General/joystick/configure.c:103
+msgid "XMMS Joystick Configuration"
+msgstr "XMMS 조이스틱 설정"
+
+#: General/joystick/configure.c:127
+msgid "Devices:"
+msgstr "장치:"
+
+#: General/joystick/configure.c:137
+msgid "Joystick 1:"
+msgstr "조이스틱 1:"
+
+#: General/joystick/configure.c:149
+msgid "Joystick 2:"
+msgstr "조이스틱 2:"
+
+#: General/joystick/configure.c:161
+msgid "Sensitivity (10-32767):"
+msgstr "감도 (10-32767):"
+
+#: General/joystick/configure.c:192
+msgid "Directionals:"
+msgstr "방향:"
+
+#: General/joystick/configure.c:224
+msgid "Directionals (alternate):"
+msgstr "방향 (선택):"
+
+#: General/joystick/configure.c:256
+msgid "Buttons:"
+msgstr "단추:"
+
+#: General/joystick/configure.c:267
+#, c-format
+msgid "Button %d:"
+msgstr "단추 %d:"
+
+#: General/joystick/joy.c:59
+#, c-format
+msgid "Joystick Control %s"
+msgstr "조이스틱 제어 %s"
+
+#: General/joystick/joy.c:169
+msgid "Joystick Control"
+msgstr "조이스틱 제어"
+
+#: General/joystick/joy.c:247 General/joystick/joy.c:323
+msgid ""
+"\n"
+"Joystick Control: error reading"
+msgstr ""
+"\n"
+"조이스틱 제어: 읽는 중 오류"
+
+#: General/song_change/song_change.c:46
+#, c-format
+msgid "Song Change %s"
+msgstr "곡 바꾸기 %s"
+
+#: General/song_change/song_change.c:132 xmms/prefswin.c:504
+msgid "Warning"
+msgstr "경고"
+
+#: General/song_change/song_change.c:143
+msgid ""
+"Filename and song title tags should be inside double quotes (\").  Not doing "
+"so might be a security risk.  Continue anyway?"
+msgstr ""
+"파일명과 노래 제목 태그는 쌍따옴표(\")로 묶어야 합니다. 그렇지 않으면 보안 문"
+"제가 발생할 수 있습니다. 계속할까요?"
+
+#: General/song_change/song_change.c:156 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "Yes"
+msgstr "예"
+
+#: General/song_change/song_change.c:166 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "No"
+msgstr "아니오"
+
+#: General/song_change/song_change.c:234
+msgid "Song Change Configuration"
+msgstr "곡 바꾸기 설정"
+
+#: General/song_change/song_change.c:241
+msgid "Song change"
+msgstr "곡 바꾸기"
+
+#: General/song_change/song_change.c:247
+msgid "Playlist end"
+msgstr "연주목록 끝"
+
+#: General/song_change/song_change.c:254
+#, c-format
+msgid ""
+"Shell-command to run when xmms changes song.  It can optionally include the "
+"string %%s which will be replaced by the new song title."
+msgstr ""
+"곡을 바꿀 시에 실행될 쉘 명령어를 입력하세요. 지정된 %%s 문자열은 새로운 곡"
+"의 제목으로 대체됩니다."
+
+#: General/song_change/song_change.c:267 General/song_change/song_change.c:291
+msgid "Command:"
+msgstr "명령어:"
+
+#: General/song_change/song_change.c:281
+msgid "Shell-command to run when xmms reaches the end of the playlist."
+msgstr "연주 목록의 곡을 모두 연주했을 때 실행될 쉘 명령어를 입력하세요."
+
+#: Input/cdaudio/cdaudio.c:163
+#, c-format
+msgid "CD Audio Player %s"
+msgstr "CD 오디오 연주기 %s"
+
+#: Input/cdaudio/cdaudio.c:851 Input/cdaudio/cdaudio.c:861
+#, c-format
+msgid "CD Audio Track %02u"
+msgstr "CD 오디오 트랙 %02u"
+
+#: Input/cdaudio/cddb.c:883 xmms/about.c:356 xmms/equalizer.c:1817
+#: xmms/equalizer.c:1833 xmms/input.c:447 xmms/main.c:1895 xmms/skinwin.c:125
+#: xmms/util.c:949
+msgid "Close"
+msgstr "닫기"
+
+#: Input/cdaudio/cdinfo.c:158 Input/cdaudio/cdinfo.c:159
+#: Input/cdaudio/cdinfo.c:160
+msgid "(unknown)"
+msgstr "(알 수 없음)"
+
+#: Input/cdaudio/configure.c:235 Input/cdaudio/configure.c:251
+#: Input/cdaudio/configure.c:624
+#, c-format
+msgid "Drive %d"
+msgstr "드라이브 %d"
+
+#: Input/cdaudio/configure.c:305
+#, c-format
+msgid ""
+"Failed to open device %s\n"
+"Error: %s\n"
+"\n"
+msgstr ""
+"%s 디바이스를 열 수 없습니다\n"
+"에러: %s\n"
+"\n"
+
+#: Input/cdaudio/configure.c:316
+msgid ""
+"Failed to read \"Table of Contents\"\n"
+"Maybe no disc in the drive?\n"
+"\n"
+msgstr ""
+"\"Table of Contents\"를 읽을 수 없습니다\n"
+"드라이브에 디스크가 없는 것 아닌가요?\n"
+
+#: Input/cdaudio/configure.c:322
+#, c-format
+msgid ""
+"Device %s OK.\n"
+"Disc has %d tracks"
+msgstr ""
+"%s 장치는 정상입니다.\n"
+"디스크에는 %d 트랙이 있습니다"
+
+#: Input/cdaudio/configure.c:340
+#, c-format
+msgid " (%d data tracks)"
+msgstr " (%d 데이터 트랙)"
+
+#: Input/cdaudio/configure.c:344
+#, c-format
+msgid ""
+"\n"
+"Total length: %d:%.2d\n"
+msgstr ""
+"\n"
+"총 길이: %d:%.2d\n"
+
+#: Input/cdaudio/configure.c:352
+msgid "Digital audio extraction not tested as the disc has no audio tracks\n"
+msgstr ""
+"디스크에 오디오 트랙이 없어서 디지탈 오디오 추출을 시험할 수 없습니다\n"
+
+#: Input/cdaudio/configure.c:377
+msgid ""
+"Digital audio extraction test: OK\n"
+"\n"
+msgstr ""
+"디지탈 오디오 추출 시험: 성공\n"
+"\n"
+
+#: Input/cdaudio/configure.c:383
+#, c-format
+msgid ""
+"Digital audio extraction test failed: %s\n"
+"\n"
+msgstr ""
+"디지탈 오디오 추출 시험 실패: %s\n"
+"\n"
+
+#: Input/cdaudio/configure.c:399
+#, c-format
+msgid ""
+"Failed to check directory %s\n"
+"Error: %s"
+msgstr ""
+"%s 디렉토리을 확인할 수 없습니다\n"
+"에러: %s"
+
+#: Input/cdaudio/configure.c:408
+#, c-format
+msgid "Error: %s exists, but is not a directory"
+msgstr "에러: %s이(가) 있지만 디렉토리가 아닙니다"
+
+#: Input/cdaudio/configure.c:413
+#, c-format
+msgid "Directory %s OK."
+msgstr "디렉토리 %s OK"
+
+#: Input/cdaudio/configure.c:474
+msgid "Directory:"
+msgstr "디렉토리:"
+
+#: Input/cdaudio/configure.c:483
+msgid "Play mode:"
+msgstr "연주 모드:"
+
+#: Input/cdaudio/configure.c:489
+msgid "Analog"
+msgstr "아날로그"
+
+#: Input/cdaudio/configure.c:493
+msgid "Digital audio extraction"
+msgstr "디지탈 오디오 추출"
+
+#: Input/cdaudio/configure.c:503
+msgid "Volume control:"
+msgstr "음량 조정:"
+
+#: Input/cdaudio/configure.c:509
+msgid "No mixer"
+msgstr "믹서가 없습니다"
+
+#: Input/cdaudio/configure.c:512
+msgid "CD-ROM drive"
+msgstr "CDROM 드라이브"
+
+#: Input/cdaudio/configure.c:515
+msgid "OSS mixer"
+msgstr "OSS 믹서"
+
+#: Input/cdaudio/configure.c:548
+msgid "Check drive..."
+msgstr "드라이브 확인..."
+
+#: Input/cdaudio/configure.c:554
+msgid "Remove drive"
+msgstr "드라이브 제거"
+
+#: Input/cdaudio/configure.c:600
+msgid "CD Audio Player Configuration"
+msgstr "CD 오디오 연주기 설정"
+
+#: Input/cdaudio/configure.c:635
+msgid "Add drive"
+msgstr "드라이브 더하기"
+
+#: Input/cdaudio/configure.c:646
+msgid "Device"
+msgstr "장치"
+
+#: Input/cdaudio/configure.c:655
+msgid "CDDB:"
+msgstr "CDDB:"
+
+#: Input/cdaudio/configure.c:666
+msgid "Use CDDB"
+msgstr "CDDB 사용"
+
+#: Input/cdaudio/configure.c:670
+msgid "Show network window"
+msgstr "네트워크 창 보기"
+
+#: Input/cdaudio/configure.c:680
+msgid "CDDB server:"
+msgstr "CDDB 서버:"
+
+#: Input/cdaudio/configure.c:691
+msgid "Track names:"
+msgstr "트랙명:"
+
+#: Input/cdaudio/configure.c:697 Input/ffmpeg/configure.c:526
+msgid "Override generic titles"
+msgstr "일반 제목 덮어쓰기"
+
+#: Input/cdaudio/configure.c:710
+msgid "Name format:"
+msgstr "제목 형식:"
+
+#: Input/cdaudio/configure.c:720
+msgid "CD Info"
+msgstr "CD 정보"
+
+#: Input/ffmpeg/configure.c:269
+#, c-format
+msgid ""
+"XMMS FFmpeg driver\n"
+"\n"
+"Plays the audio formats of FFmpeg (libavformat %s, libavcodec %s)\n"
+"that the other input plugins don't handle: AAC, ALAC, AC-3, Opus,\n"
+"Musepack, Monkey's Audio, WMA, RealAudio, VQF, WavPack and more.\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"Author: Eric Koldeweij (eric@no-sense.net)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:279
+#, fuzzy
+msgid "About FFmpeg Input Plugin"
+msgstr "입력 플러그인"
+
+#: Input/ffmpeg/configure.c:418 Output/OSS/configure.c:309
+#: Output/esd/configure.c:169 Output/pipewire/pipewire.c:239
+#: Output/pulse/pulse.c:306 Output/solaris/configure.c:256
+#: Output/sun/configure.c:285
+msgid "Buffering:"
+msgstr "버퍼링:"
+
+#: Input/ffmpeg/configure.c:422
+msgid "Buffer size (kb):"
+msgstr "버퍼 크기 (kb):"
+
+#: Input/ffmpeg/configure.c:425 Output/OSS/configure.c:330
+#: Output/esd/configure.c:196 Output/solaris/configure.c:277
+#: Output/sun/configure.c:316
+msgid "Pre-buffer (percent):"
+msgstr "사전 버퍼 (퍼센트):"
+
+#: Input/ffmpeg/configure.c:428
+msgid "Proxy:"
+msgstr "프록시:"
+
+#: Input/ffmpeg/configure.c:429
+msgid "Use proxy"
+msgstr "프록시 사용"
+
+#: Input/ffmpeg/configure.c:439 Output/esd/configure.c:111
+#: Output/esd/configure.c:142
+msgid "Host:"
+msgstr "호스트:"
+
+#: Input/ffmpeg/configure.c:443 Output/esd/configure.c:151
+msgid "Port:"
+msgstr "포트:"
+
+#: Input/ffmpeg/configure.c:445
+msgid "Use authentication"
+msgstr "인증 사용"
+
+#: Input/ffmpeg/configure.c:455
+msgid "Username:"
+msgstr "사용자명:"
+
+#: Input/ffmpeg/configure.c:459
+msgid "Password:"
+msgstr "패스워드:"
+
+#: Input/ffmpeg/configure.c:468
+msgid "Save stream to disk:"
+msgstr "디스크에 스트림 저장:"
+
+#: Input/ffmpeg/configure.c:469
+msgid "Save stream to disk"
+msgstr "디스크에 스트림 저장"
+
+#: Input/ffmpeg/configure.c:472
+msgid ""
+"The stream is saved as received, named after the station or the URL, with "
+"the extension of its format"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:479
+#, fuzzy
+msgid "Select directory"
+msgstr "더할 디렉토리 선택:"
+
+#: Input/ffmpeg/configure.c:483 Output/disk_writer/disk_writer.c:864
+msgid "Path:"
+msgstr "경로:"
+
+#: Input/ffmpeg/configure.c:488
+#, fuzzy
+msgid "Stream titles:"
+msgstr "디스크에 스트림 저장:"
+
+#: Input/ffmpeg/configure.c:489
+#, fuzzy
+msgid "Show SHOUTcast/Icecast stream titles"
+msgstr "샤우트/아이스캐스트 제목 스트리밍 사용"
+
+#: Input/ffmpeg/configure.c:508
+#, fuzzy
+msgid "FFmpeg Configuration"
+msgstr "MikMod 설정"
+
+#: Input/ffmpeg/configure.c:522
+msgid "Streaming"
+msgstr "스트리밍"
+
+#: Input/ffmpeg/configure.c:525 Input/ffmpeg/ffmpeg.c:1833
+msgid "Title:"
+msgstr "제목:"
+
+#: Input/ffmpeg/configure.c:536 xmms/prefswin.c:1463
+msgid "Title format:"
+msgstr "제목 형식:"
+
+#: Input/ffmpeg/configure.c:546
+#, fuzzy
+msgid "ReplayGain:"
+msgstr "리플레이게인"
+
+#: Input/ffmpeg/configure.c:547
+msgid "Use ReplayGain information from the tags"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:550
+msgid ""
+"REPLAYGAIN_* tags, Opus R128 gain tags and the gain fields in Musepack "
+"headers"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:562
+msgid "Gain:"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:565
+#, fuzzy
+msgid "Track"
+msgstr "다음 트랙"
+
+#: Input/ffmpeg/configure.c:567 libxmms/titlestring.c:318
+msgid "Album"
+msgstr "앨범"
+
+#: Input/ffmpeg/configure.c:571
+msgid "Falls back to the album gain if a file has no track gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:573
+msgid "Falls back to the track gain if a file has no album gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:579
+msgid "Preamp (dB):"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:585
+msgid ""
+"Added to the ReplayGain value; files without ReplayGain tags are not changed"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:590
+msgid "Prevent clipping (uses the peak tags)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:596 Output/pipewire/pipewire.c:221
+#: Output/pulse/pulse.c:269
+#, fuzzy
+msgid "Output:"
+msgstr "출력 포트:"
+
+#: Input/ffmpeg/configure.c:597
+msgid "Dither after ReplayGain and equalizer"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:600
+msgid ""
+"Lossless files are played at their own bit depth, lossy files at 24 bit.  "
+"When ReplayGain or the equalizer change the samples, they are dithered "
+"instead of rounded."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:607
+#, fuzzy
+msgid "Detect file type by:"
+msgstr "파일 타입 결정:"
+
+#: Input/ffmpeg/configure.c:608
+msgid "Content"
+msgstr "내용"
+
+#: Input/ffmpeg/configure.c:610
+msgid "Extension"
+msgstr "확장자"
+
+#: Input/ffmpeg/configure.c:612
+msgid "Extension and content"
+msgstr "확장자와 내용"
+
+#: Input/ffmpeg/configure.c:614
+msgid ""
+"Open every file added to the playlist and let FFmpeg look for an audio "
+"stream.  Finds files with any name, but adding large directories is slow.  "
+"WAV and module files are then played by FFmpeg too."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:620
+msgid ""
+"Files with a known extension are accepted by name, all other files are "
+"opened and checked."
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:166
+#, fuzzy, c-format
+msgid "FFmpeg %s input plugin"
+msgstr "ALSA %s 출력 플러그인"
+
+#: Input/ffmpeg/ffmpeg.c:1701 Input/mod/plugin.c:576
+msgid "Stereo"
+msgstr "스테레오"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Joint stereo"
+msgstr "조인트 스테레오"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Dual channel"
+msgstr "이중 채널"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Single channel"
+msgstr "단일 채널"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "None"
+msgstr "없음"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "50/15 ms"
+msgstr "50/15 ms"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "Reserved"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1705
+#, fuzzy
+msgid "CCITT J.17"
+msgstr "CCIT J.17"
+
+#: Input/ffmpeg/ffmpeg.c:1747
+#, fuzzy, c-format
+msgid ""
+"MPEG-%s Layer %d, %s\n"
+"Error protection: %s\n"
+"Copyright: %s\n"
+"Original: %s\n"
+"Emphasis: %s"
+msgstr ""
+"%s\n"
+"오류 보호: %s\n"
+"저작권: %s\n"
+"원곡: %s\n"
+"강조: %s"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Album gain"
+msgstr "앨범 gain:"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Track gain"
+msgstr "트랙 gain:"
+
+#: Input/ffmpeg/ffmpeg.c:1773
+#, c-format
+msgid ", peak %.4f"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1784
+#, fuzzy
+msgid "ReplayGain:\n"
+msgstr "리플레이게인"
+
+#: Input/ffmpeg/ffmpeg.c:1813 xmms/input.c:412
+msgid "Filename:"
+msgstr "파일명:"
+
+#: Input/ffmpeg/ffmpeg.c:1826
+#, fuzzy
+msgid "Tags:"
+msgstr "ID3 태그:"
+
+#: Input/ffmpeg/ffmpeg.c:1834
+msgid "Artist:"
+msgstr "예술가:"
+
+#: Input/ffmpeg/ffmpeg.c:1835
+msgid "Album:"
+msgstr "앨범:"
+
+#: Input/ffmpeg/ffmpeg.c:1836
+msgid "Comment:"
+msgstr "설명:"
+
+#: Input/ffmpeg/ffmpeg.c:1837
+msgid "Year:"
+msgstr "연도:"
+
+#: Input/ffmpeg/ffmpeg.c:1838
+msgid "Track number:"
+msgstr "트랙 번호:"
+
+#: Input/ffmpeg/ffmpeg.c:1839
+msgid "Genre:"
+msgstr "장르:"
+
+#: Input/ffmpeg/ffmpeg.c:1846
+msgid "OK"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1852
+#, fuzzy
+msgid "Stream Info:"
+msgstr "스트리밍"
+
+#: Input/ffmpeg/ffmpeg.c:1881 xmms/input.c:401
+#, c-format
+msgid "File Info - %s"
+msgstr "파일 정보 - %s"
+
+#: Input/ffmpeg/ffmpeg.c:1913
+#, c-format
+msgid "Format: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1915
+#, c-format
+msgid "Codec: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1917
+#, c-format
+msgid "Channels: %d"
+msgstr "채널: %d"
+
+#: Input/ffmpeg/ffmpeg.c:1919
+#, c-format
+msgid "Bits per sample: %d"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1920
+msgid "Bits per sample: lossy"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1921
+#, c-format
+msgid "Samplerate: %d Hz"
+msgstr "샘플링율: %d Hz"
+
+#: Input/ffmpeg/ffmpeg.c:1924
+#, fuzzy, c-format
+msgid "Length: %d:%02d"
+msgstr "길이: %d:%.2d"
+
+#: Input/ffmpeg/ffmpeg.c:1927
+#, fuzzy
+msgid "File size: %"
+msgstr "파일 크기: %d B"
+
+#: Input/ffmpeg/ffmpeg.c:1931
+#, fuzzy, c-format
+msgid "Encoder: %s"
+msgstr "디코더:"
+
+#: Input/ffmpeg/ffmpeg.c:1950
+#, fuzzy
+msgid "Bitrate: variable, average %"
+msgstr ""
+"비트율: 유동적,\n"
+"평균 비트율: %d kb/s"
+
+#: Input/ffmpeg/ffmpeg.c:1957 Input/ffmpeg/ffmpeg.c:1965
+#, fuzzy
+msgid "Bitrate: %"
+msgstr "비트율: %d kb/s"
+
+#: Input/ffmpeg/stream.c:506
+#, c-format
+msgid "PRE-BUFFERING: %dKB/%dKB"
+msgstr "사전-버퍼링: %dKB/%dKB"
+
+#: Input/ffmpeg/stream.c:643
+#, fuzzy
+msgid "CONNECTING"
+msgstr "%s에 연결중:%d"
+
+#: Input/mod/plugin.c:87
+msgid "About mikmod plugin"
+msgstr "MikMod 플러그인이란"
+
+#: Input/mod/plugin.c:114
+msgid ""
+"Mikmod Plugin\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"Ported to xmms by J. Nick Koston"
+msgstr ""
+"MikMod 플러그인\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"J. Nick Koston이 XMMS로 포팅함"
+
+#: Input/mod/plugin.c:191
+#, c-format
+msgid "MikMod Player %s"
+msgstr "MikMod 연주기 %s"
+
+#: Input/mod/plugin.c:442
+msgid "Couldn't load mod"
+msgstr "mod를 띄울 수 없음"
+
+#: Input/mod/plugin.c:507
+msgid "MikMod Configuration"
+msgstr "MikMod 설정"
+
+#: Input/mod/plugin.c:532
+msgid "Resolution:"
+msgstr "해상도:"
+
+#: Input/mod/plugin.c:543
+msgid "16 bit"
+msgstr "16 비트"
+
+#: Input/mod/plugin.c:554
+msgid "8 bit"
+msgstr "8 비트"
+
+#: Input/mod/plugin.c:565
+msgid "Channels:"
+msgstr "채널:"
+
+#: Input/mod/plugin.c:587
+msgid "Mono"
+msgstr "모노"
+
+#: Input/mod/plugin.c:598
+msgid "Downsample:"
+msgstr "다운샘플:"
+
+#: Input/mod/plugin.c:609
+msgid "1:1 (44 kHz)"
+msgstr "1:1 (44 kHz)"
+
+#: Input/mod/plugin.c:620
+msgid "1:2 (22 kHz)"
+msgstr "1:2 (22 kHz)"
+
+#: Input/mod/plugin.c:631
+msgid "1:4 (11 kHz)"
+msgstr "1:4 (11 kHz)"
+
+#: Input/mod/plugin.c:646
+msgid "Look for hidden patterns in modules "
+msgstr "모듈 안에 숨겨진 패턴 찾기"
+
+#: Input/mod/plugin.c:656
+msgid "Use surround mixing"
+msgstr "서라운드 믹싱 사용"
+
+#: Input/mod/plugin.c:666
+msgid "Force volume fade at the end of the module"
+msgstr "모듈 끝부분 음량 감소시키기"
+
+#: Input/mod/plugin.c:676
+msgid "Use interpolation"
+msgstr "보간법 사용"
+
+#: Input/mod/plugin.c:686
+msgid "Default panning separation"
+msgstr "패닝 구분 기본값"
+
+#: Input/mod/plugin.c:698
+msgid "Quality"
+msgstr "음질"
+
+#: Input/mod/plugin.c:703 xmms/equalizer.c:2013 xmms/equalizer.c:2049
+#: xmms/main.c:3053 xmms/prefswin.c:1285 xmms/prefswin.c:1397
+#: xmms/prefswin.c:1404
+msgid "Options"
+msgstr "옵션"
+
+#: Input/tonegen/tonegen.c:49
+msgid "About Tone Generator"
+msgstr "톤 생성기 정보"
+
+#: Input/tonegen/tonegen.c:51
+#, fuzzy
+msgid ""
+"Sine tone generator by Haavard Kvaalen <havardk@xmms.org>\n"
+"Modified by Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"To use it, add a URL: tone://frequency1;frequency2;frequency3;...\n"
+"e.g. tone://2000;2005 to play a 2000Hz tone and a 2005Hz tone"
+msgstr ""
+"시너스 톤 생성기 Haavard Kvaalen <havardk@xmms.org> 만듬\n"
+"수정, Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"사용하려면 URL을 더하세요: tone://주파수1;주파수2;주파수3;...\n"
+"예: 2000Hz와 2005Hz 톤을 연주하려면 tone://2000;2005"
+
+#: Input/tonegen/tonegen.c:189
+msgid "Tone Generator: "
+msgstr "톤 생성기:"
+
+#: Input/tonegen/tonegen.c:300
+#, c-format
+msgid "Tone Generator %s"
+msgstr "톤 생성기 %s"
+
+#: Input/wav/wav.c:57
+#, c-format
+msgid "Wave Player %s"
+msgstr "WAVE 연주기 %s"
+
+#: Output/OSS/OSS.c:44
+#, c-format
+msgid "OSS Driver %s"
+msgstr "OSS 드라이버 %s"
+
+#: Output/OSS/about.c:32
+msgid "About OSS Driver"
+msgstr "OSS 드라이버 정보"
+
+#: Output/OSS/about.c:33
+msgid ""
+"XMMS OSS Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"XMMS OSS 드라이버\n"
+"\n"
+"본 프로그래은 무료 소프트웨어입니다; 여러분께서는 FSF의 GNU General\n"
+"Public License에 의거하여 본 프로그램을 수정 또는 배포하실 수\n"
+"있습니다; GPL 라이센스 두번째 버전 또는 (사용자 선택에 의거) 이후의\n"
+"버전.\n"
+"\n"
+"본 프로그램이 유용하게 사용되어지길 바라며, 그러나 본 프로그램은\n"
+"상품성 또는 특정 목적에 사용 가능성은 물론 어떤한 보증도 하질\n"
+"않습니다. 보다 자세한 사항은 GNU General Public License를\n"
+"참고하시기 바랍니다.\n"
+"\n"
+"여러분께서는 GNU General Public License를 본 프로그램과 함께\n"
+"받으셨을것입니다; 만약 그렇지 않다면, the Free Software\n"
+"Foundation, Inc,, 59 Template Place - Suite 330, Boston, NA 02111-1307,\n"
+"USA로 연락하시기 바랍니다."
+
+#: Output/OSS/configure.c:156
+#, c-format
+msgid "Default (%s)"
+msgstr "기본값 (%s)"
+
+#: Output/OSS/configure.c:178 Output/pipewire/pipewire.c:135
+#: Output/pulse/pulse.c:141 Output/pulse/pulse.c:281 xmms/equalizer.c:136
+#: xmms/equalizer.c:148
+msgid "Default"
+msgstr "기본값"
+
+#: Output/OSS/configure.c:203
+msgid "OSS Driver configuration"
+msgstr "OSS 드라이버 설정"
+
+#: Output/OSS/configure.c:217 Output/sun/configure.c:210
+#: Output/alsa/configure.c:338
+msgid "Audio device:"
+msgstr "오디오 장치:"
+
+#: Output/OSS/configure.c:236 Output/OSS/configure.c:281
+msgid "Use alternate device:"
+msgstr "다른 장치 사용하기:"
+
+#: Output/OSS/configure.c:262 Output/sun/configure.c:247
+#: Output/alsa/configure.c:401
+msgid "Mixer device:"
+msgstr "믹서 장치:"
+
+#: Output/OSS/configure.c:307 Output/solaris/configure.c:254
+#: Output/sun/configure.c:274
+msgid "Devices"
+msgstr "장치"
+
+#: Output/OSS/configure.c:321 Output/esd/configure.c:182
+#: Output/solaris/configure.c:268 Output/sun/configure.c:298
+msgid "Buffer size (ms):"
+msgstr "버퍼 크기 (ms):"
+
+#: Output/OSS/configure.c:337 Output/esd/configure.c:207
+#: Output/solaris/configure.c:284 Output/sun/configure.c:330
+msgid "Buffering"
+msgstr "버퍼링"
+
+#: Output/OSS/configure.c:338
+msgid "Mixer Settings:"
+msgstr "믹서 설정:"
+
+#: Output/OSS/configure.c:343
+msgid "Volume controls Master not PCM"
+msgstr "음량 제어를 PCM으로 하지 않음"
+
+#: Output/OSS/configure.c:346 Output/sun/configure.c:422
+msgid "Mixer"
+msgstr "믹서"
+
+#: Output/disk_writer/disk_writer.c:215
+#, c-format
+msgid "Disk Writer Plugin %s"
+msgstr "디스크 쓰기 플러그인 %s"
+
+#: Output/disk_writer/disk_writer.c:270
+#, c-format
+msgid ""
+"The file \"%s\" already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:274
+#, fuzzy
+msgid "Disk Writer"
+msgstr "디스크 쓰기 플러그인 %s"
+
+#: Output/disk_writer/disk_writer.c:393
+msgid ""
+"You cannot use the Disk Writer plugin\n"
+"when you're running in realtime mode."
+msgstr ""
+"실시간 모드로 실행하고 있을 때에는\n"
+"Disk Writer 플러그인을 사용할 수 없음"
+
+#: Output/disk_writer/disk_writer.c:791
+msgid "Select the directory where you want to store the output files:"
+msgstr "출력 파일을 저장할 디렉토리를 지정하시기 바랍니다:"
+
+#: Output/disk_writer/disk_writer.c:853
+msgid "Disk Writer Configuration"
+msgstr "Disk Writer 설정"
+
+#: Output/disk_writer/disk_writer.c:879 xmms/prefswin.c:1421
+#: xmms/prefswin.c:1440
+msgid "Browse"
+msgstr "찾기"
+
+#: Output/disk_writer/disk_writer.c:886
+msgid "Apply the active effect plugin"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:889
+msgid ""
+"Write the audio as processed by the effect plugin selected in the "
+"preferences.  Takes effect from the next song."
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:895
+msgid "Write 16-bit WAV files only"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:898
+msgid ""
+"Convert 24-bit audio to 16 bit instead of writing 24-bit WAV files.  Takes "
+"effect from the next song."
+msgstr ""
+
+#: Output/esd/about.c:31
+msgid "About ESounD Plugin"
+msgstr "ESounD 플러그인 정보"
+
+#: Output/esd/about.c:32
+msgid ""
+"XMMS ESounD Plugin\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"XMMS ESounD 플러그인\n"
+"\n"
+"본 프로그램은 무료 소프트웨어입니다; 여러분께서는 FSF의 GNU General\n"
+"Public License에 의거하여 본 프로그램을 수정 또는 배포하실 수\n"
+"있습니다; GPL 라이센스 두번째 버전 또는 (사용자 선택에 의거) 이후의\n"
+"버전.\n"
+"\n"
+"본 프로그램이 유용하게 사용되어지길 바라며, 그러나 본 프로그램은\n"
+"상품성 또는 특정 목적에 사용 가능성은 물론 어떠한 보증도 하질\n"
+"않습니다. 보다 자세한 사항은 GNU General Public License를\n"
+"참고하시기 바랍니다.\n"
+"\n"
+"여러분께서는 GNU General Public License를 본 프로그램과 함께\n"
+"받으셨을것입니다; 만약 그렇지 않다면, the Free Software\n"
+"Foundation, Inc,, 59 Template Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA로 연락하시기 바랍니다."
+
+#: Output/esd/configure.c:101
+msgid "ESD Plugin configuration"
+msgstr "ESD 플러그인 설정"
+
+#: Output/esd/configure.c:123
+msgid "Use remote host"
+msgstr "원격 호스트 사용"
+
+#: Output/esd/configure.c:130
+msgid "Volume controls OSS mixer"
+msgstr "OSS 믹서로 음량 조정"
+
+#: Output/esd/configure.c:167
+msgid "Server"
+msgstr "서버"
+
+#: Output/esd/esd.c:44
+#, c-format
+msgid "eSound Output Plugin %s"
+msgstr "eSound 출력 플러그인 %s"
+
+#: Output/pipewire/pipewire.c:49
+#, fuzzy, c-format
+msgid "PipeWire %s output plugin"
+msgstr "ALSA %s 출력 플러그인"
+
+#: Output/pipewire/pipewire.c:100
+#, fuzzy
+msgid "About PipeWire Output Plugin"
+msgstr "출력 플러그인"
+
+#: Output/pipewire/pipewire.c:101
+msgid ""
+"XMMS PipeWire output plugin\n"
+"\n"
+"Plays audio directly through PipeWire."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:212
+#, fuzzy
+msgid "PipeWire Configuration"
+msgstr "Disk Writer 설정"
+
+#: Output/pipewire/pipewire.c:234
+msgid "The PipeWire sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:245 Output/pulse/pulse.c:312
+#, fuzzy
+msgid "Buffer length (ms):"
+msgstr "버퍼 크기 (ms):"
+
+#: Output/pipewire/pipewire.c:250
+msgid ""
+"Audio buffered by XMMS ahead of PipeWire.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:49
+#, fuzzy, c-format
+msgid "PulseAudio %s output plugin"
+msgstr "ALSA %s 출력 플러그인"
+
+#: Output/pulse/pulse.c:104
+#, fuzzy
+msgid "About PulseAudio Output Plugin"
+msgstr "eSound 출력 플러그인 %s"
+
+#: Output/pulse/pulse.c:105
+msgid ""
+"PulseAudio output plugin\n"
+"\n"
+"Plays audio through a PulseAudio sound server."
+msgstr ""
+
+#: Output/pulse/pulse.c:260
+#, fuzzy
+msgid "PulseAudio Configuration"
+msgstr "MikMod 설정"
+
+#: Output/pulse/pulse.c:277
+#, fuzzy
+msgid "Server:"
+msgstr "서버"
+
+#: Output/pulse/pulse.c:289
+msgid ""
+"Leave empty to use the default server.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:302
+msgid "The PulseAudio sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/solaris/Sun.c:31
+#, c-format
+msgid "Solaris audio plugin %s"
+msgstr "솔라리스 오디오 플러그인 %s"
+
+#: Output/solaris/about.c:22
+msgid "About Solaris Audio Driver"
+msgstr "솔라리스 오디오 드라이버 정보"
+
+#: Output/solaris/about.c:23
+msgid ""
+"XMMS Solaris Audio Driver\n"
+"\n"
+"Written by John Riddoch (jr@scms.rgu.ac.uk)\n"
+"with help from many contributors."
+msgstr ""
+"XMMS 솔라리스 오디오 드라이버\n"
+"\n"
+"제작: John Riddoch (jr@scms.rgu.ac.uk)\n"
+"      많은 분들의 도움이 있었습니다."
+
+#: Output/solaris/configure.c:116
+#, c-format
+msgid "Default - %s"
+msgstr "기본값 - %s"
+
+#: Output/solaris/configure.c:139
+#, c-format
+msgid "Soundcard #%d - %s"
+msgstr "사운드카드 #%d - %s"
+
+#: Output/solaris/configure.c:172
+msgid "Configure Solaris driver"
+msgstr "솔라리스 드라이버 설정"
+
+#: Output/solaris/configure.c:213
+msgid "Always use AUDIODEV environment variable"
+msgstr "AUDIODEV 환경변수 항상 사용"
+
+#: Output/solaris/configure.c:219
+msgid "Output ports:"
+msgstr "출력 포트:"
+
+#: Output/solaris/configure.c:229
+msgid "Line out"
+msgstr "라인 아웃"
+
+#: Output/solaris/configure.c:230
+msgid "Headphones"
+msgstr "헤드폰"
+
+#: Output/solaris/configure.c:231
+msgid "Internal speaker"
+msgstr "내부 스피커"
+
+#: Output/sun/about.c:34
+msgid "About the Sun Driver"
+msgstr "Sun 드라이버 정보"
+
+#: Output/sun/about.c:35
+msgid ""
+"XMMS BSD Sun Driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"Maintainer: <vedge at csoft.org>.\n"
+msgstr ""
+"XMMS BSD Sun Driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"관리자: <vedge at csoft.org>.\n"
+
+#: Output/sun/configure.c:228
+msgid "Audio control device:"
+msgstr "오디오 조정 장치:"
+
+#: Output/sun/configure.c:375
+msgid "Volume controls device:"
+msgstr "음량 조정 장치:"
+
+#: Output/sun/configure.c:388
+msgid "XMMS uses mixer exclusively."
+msgstr "XMMS가 혼자만 믹서를 사용."
+
+#: Output/sun/configure.c:523
+msgid "Status"
+msgstr "상태"
+
+#: Output/sun/configure.c:584
+msgid "Sun driver configuration"
+msgstr "Sun 드라이버 설정"
+
+#: Output/sun/sun.c:51
+#, c-format
+msgid "BSD Sun Driver %s"
+msgstr "BSD Sun 드라이버 %s"
+
+#: Output/alsa/about.c:32
+msgid "About ALSA Driver"
+msgstr "ALSA 드라이버 정보"
+
+#: Output/alsa/about.c:33
+msgid ""
+"XMMS ALSA Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA.\n"
+"Author: Matthieu Sozeau (mattam@altern.org)"
+msgstr ""
+"XMMS ALSA 드라이버\n"
+"\n"
+"본 프로그래은 무료 소프트웨어입니다; 여러분께서는 FSF의 GNU General\n"
+"Public License에 의거하여 본 프로그램을 수정 또는 배포하실 수\n"
+"있습니다; GPL 라이센스 두번째 버전 또는 (사용자 선택에 의거) 이후의\n"
+"버전.\n"
+"\n"
+"본 프로그램이 유용하게 사용되어지길 바라며, 그러나 본 프로그램은\n"
+"상품성 또는 특정 목적에 사용 가능성은 물론 어떤한 보증도 하질\n"
+"않습니다. 보다 자세한 사항은 GNU General Public License를\n"
+"참고하시기 바랍니다.\n"
+"\n"
+"여러분께서는 GNU General Public License를 본 프로그램과 함께\n"
+"받으셨을것입니다; 만약 그렇지 않다면, the Free Software\n"
+"Foundation, Inc,, 59 Template Place - Suite 330, Boston, NA 02111-1307,\n"
+"USA로 연락하시기 바랍니다.\n"
+"Author: Matthieu Sozeau (mattam@altern.org)"
+
+#: Output/alsa/alsa.c:44
+#, c-format
+msgid "ALSA %s output plugin"
+msgstr "ALSA %s 출력 플러그인"
+
+#: Output/alsa/configure.c:163
+#, c-format
+msgid "Card %d (not present)"
+msgstr ""
+
+#: Output/alsa/configure.c:203
+msgid "Unknown soundcard"
+msgstr "모르는 사운드카드"
+
+#: Output/alsa/configure.c:259
+#, c-format
+msgid "Default PCM device (%s)"
+msgstr "기본 PCM 장치 (%s)"
+
+#: Output/alsa/configure.c:325
+msgid "ALSA Driver configuration"
+msgstr "ALSA 드라이버 설정"
+
+#: Output/alsa/configure.c:362
+msgid "Mixer:"
+msgstr "믹서:"
+
+#: Output/alsa/configure.c:370
+msgid "Use software volume control"
+msgstr "소프트웨어 음량 조정 사용"
+
+#: Output/alsa/configure.c:384
+msgid "Mixer card:"
+msgstr "믹서 카드:"
+
+#: Output/alsa/configure.c:407
+msgid "Device settings"
+msgstr "장치 설정"
+
+#: Output/alsa/configure.c:409
+msgid "Advanced settings:"
+msgstr "고급 설정:"
+
+#: Output/alsa/configure.c:422
+msgid "Buffer time (ms):"
+msgstr "버퍼 시간 (ms):"
+
+#: Output/alsa/configure.c:436
+msgid "Period time (ms):"
+msgstr "주기 시간 (ms):"
+
+#: Output/alsa/configure.c:450
+msgid "Mmap mode"
+msgstr "Mmap 모드"
+
+#: Output/alsa/configure.c:456
+msgid "Advanced settings"
+msgstr "고급 설정"
+
+#: Visualization/blur_scope/blur_scope.c:64
+#, c-format
+msgid "Blur Scope %s"
+msgstr "블러 스코프 %s"
+
+#: Visualization/blur_scope/blur_scope.c:184
+msgid "Blur scope"
+msgstr "블러 스코프"
+
+#: Visualization/blur_scope/config.c:78
+msgid "Color Entry"
+msgstr "색상 항목"
+
+#: Visualization/blur_scope/config.c:86
+#: Visualization/opengl_spectrum/configure.c:61
+msgid "Options:"
+msgstr "옵션:"
+
+#: Visualization/opengl_spectrum/configure.c:53
+msgid "OpenGL Spectrum configuration"
+msgstr "OpenGL 스펙트럼 설정"
+
+#: Visualization/opengl_spectrum/configure.c:67
+#, fuzzy
+msgid "Full screen"
+msgstr "3DFX 전체화면 모드"
+
+#: Visualization/opengl_spectrum/configure.c:70
+msgid ""
+"Show the spectrum analyzer full screen.  While it is shown, F switches "
+"between full screen and a window and Escape leaves full screen."
+msgstr ""
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:128
+#: Visualization/opengl_spectrum/opengl_spectrum.c:129
+msgid "OpenGL Spectrum analyzer"
+msgstr "OpenGL 스펙트럼 분석기"
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:161
+#, c-format
+msgid "OpenGL Spectrum analyzer %s"
+msgstr "OpenGL 스펙트럼 분석기 %s"
+
+#: Visualization/sanalyzer/spectrum.c:66
+#, c-format
+msgid "Simple spectrum analyzer %s"
+msgstr "간단한 스펙트럼 분석기 %s"
+
+#: Visualization/sanalyzer/spectrum.c:115
+msgid "Spectrum analyzer"
+msgstr "스펙트럼 분석기"
+
+#: libxmms/dirbrowser.c:61
+#, fuzzy
+msgid "_Cancel"
+msgstr "취소"
+
+#: libxmms/dirbrowser.c:62
+msgid "_OK"
+msgstr ""
+
+#: libxmms/titlestring.c:317
+msgid "Performer/Artist"
+msgstr "연주가/예술가"
+
+#: libxmms/titlestring.c:319
+msgid "Genre"
+msgstr "장르"
+
+#: libxmms/titlestring.c:320
+msgid "File name"
+msgstr "파일명"
+
+#: libxmms/titlestring.c:321
+msgid "File path"
+msgstr "파일 경로"
+
+#: libxmms/titlestring.c:322
+msgid "File extension"
+msgstr "파일 확장자"
+
+#: libxmms/titlestring.c:323
+msgid "Track name"
+msgstr "트랙명"
+
+#: libxmms/titlestring.c:324
+msgid "Track number"
+msgstr "트랙 번호"
+
+#: libxmms/titlestring.c:325
+msgid "Date"
+msgstr "날짜"
+
+#: libxmms/titlestring.c:326
+msgid "Year"
+msgstr "연도"
+
+#: libxmms/titlestring.c:327
+msgid "Comment"
+msgstr "설명"
+
+#: libxmms/util.c:95
+msgid "Error"
+msgstr "오류"
+
+#: wmxmms/getopt.c:676 xmms/getopt.c:676
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr "%s: 알 수 없는 옵션 %s\n"
+
+#: wmxmms/getopt.c:707 xmms/getopt.c:707
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr "%s: `--%s' 옵션은 인수를 사용하지 않음\n"
+
+#: wmxmms/getopt.c:714 xmms/getopt.c:714
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr "%s: `%c%s' 옵션은 인수를 사용하지 않음\n"
+
+#: wmxmms/getopt.c:736 wmxmms/getopt.c:957 xmms/getopt.c:736 xmms/getopt.c:957
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr "%s: `%s' 옵션은 인수가 필요함\n"
+
+#: wmxmms/getopt.c:774 xmms/getopt.c:774
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr "%s: 알 수 없는 옵션 `--%s'\n"
+
+#: wmxmms/getopt.c:780 xmms/getopt.c:780
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr "%s: 알 수 없는 옵션 %c%s'\n"
+
+#: wmxmms/getopt.c:811 xmms/getopt.c:811
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr "%s: 부 적절한 옵션 -- %c\n"
+
+#: wmxmms/getopt.c:816 xmms/getopt.c:816
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr "%s: 잘못된 옵션 -- %c\n"
+
+#: wmxmms/getopt.c:849 wmxmms/getopt.c:1019 xmms/getopt.c:849
+#: xmms/getopt.c:1019
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr "%s: 인수가 필요한 옵션 -- %c\n"
+
+#: wmxmms/getopt.c:912 xmms/getopt.c:912
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr "%s: 알 수 없는 옵션 `-W %s'\n"
+
+#: wmxmms/getopt.c:937 xmms/getopt.c:937
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr "%s: `-W %s' 옵션은 인수를 사용하지 않음\n"
+
+#: wmxmms/wmxmms.c:812
+#, c-format
+msgid "ERROR: Couldn't find %s\n"
+msgstr "오류: %s을(를) 찾을 수 없음\n"
+
+#: wmxmms/wmxmms.c:904
+#, c-format
+msgid ""
+"Usage: %s [options]\n"
+"\n"
+"Options:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tDisplay this text and exit.\n"
+"-g, --geometry\t\tSet the geometry (for example +20+20)\n"
+"-s, --session\t\tSet the xmms session to use (Default: 0)\n"
+"-c, --command\t\tCommand to launch xmms (Default: xmms)\n"
+"-i, --icon\t\tSet the icon to use when xmms is not running\n"
+"-n, --single\t\tOnly a single click is needed to start xmms\n"
+"-t, --title\t\tDisplay song title when mouse is in window\n"
+"-v, --version\t\tDisplay version information and exit\n"
+"\n"
+msgstr ""
+"사용법: %s [옵션]\n"
+"\n"
+"옵션:\n"
+"--------\n"
+"\n"
+"-h, --help\t\t현재 글들을 보여주고 마침.\n"
+"-g, --geometry\t\t창 크기를 설정 (예 +20+20)\n"
+"-s, --session\t\t사용할 xmms 세션 설정 (기본값: 0)\n"
+"-c, --command\t\txmms 실행 명령 설정 (기본값: xmms)\n"
+"-i, --icon\t\txmms를 사용하지 않을때 사용될 아이콘 지정\n"
+"-n, --single\t\t한번 클릭으로 xmms 사용 가능\n"
+"-t, --title\t\t창에 마우스가 오면 곡명을 보여줌\n"
+"-v, --version\t\t버전 정보를 보여주고 마침\n"
+"\n"
+
+#: xmms/about.c:29
+msgid "Main Programming:"
+msgstr "주 프로그래밍:"
+
+#: xmms/about.c:30
+msgid "Peter Alm"
+msgstr "Peter Alm"
+
+#: xmms/about.c:32
+msgid "Additional Programming:"
+msgstr "추가 프로그래밍:"
+
+#: xmms/about.c:34 xmms/about.c:179
+msgid "Haavard Kvaalen"
+msgstr "Haavard Kvaalen"
+
+#: xmms/about.c:35
+msgid "Derrik Pates"
+msgstr "Derrik Pates"
+
+#: xmms/about.c:37
+msgid "With Additional Help:"
+msgstr "도움 주신 분들:"
+
+#: xmms/about.c:38
+msgid "Tony Arcieri"
+msgstr "Tony Arcieri"
+
+#: xmms/about.c:39
+msgid "Sean Atkinson"
+msgstr "Sean Atkinson"
+
+#: xmms/about.c:40 xmms/about.c:134
+msgid "Jorn Baayen"
+msgstr "Jorn Baayen"
+
+#: xmms/about.c:41
+msgid "James M. Cape"
+msgstr "Javmes M. Cape"
+
+#: xmms/about.c:42
+msgid "Anders Carlsson (effect plugins)"
+msgstr "Anders Carlsson (효과 플러그인)"
+
+#: xmms/about.c:43
+msgid "Chun-Chung Chen (xfont patch)"
+msgstr "Chun-Chung Chen (xfont 패치)"
+
+#: xmms/about.c:44
+msgid "Tim Ferguson (joystick plugin)"
+msgstr "Tim Ferguson (조이스틱 플러그인)"
+
+#: xmms/about.c:45
+msgid "Ben Gertzfield"
+msgstr "Ben Gertzfield"
+
+#: xmms/about.c:46
+msgid "Vesa Halttunen"
+msgstr "Vesa Halttunen"
+
+#: xmms/about.c:47
+msgid "Logan Hanks"
+msgstr "Logan Hanks"
+
+#: xmms/about.c:48
+msgid "Eric L. Hernes (FreeBSD patches)"
+msgstr "Eric L. Hernes (FreeBSD 패치)"
+
+#: xmms/about.c:49
+msgid "Ville Herva"
+msgstr "Ville Herva"
+
+#: xmms/about.c:50
+msgid "higway (MMX)"
+msgstr "higway (MMX)"
+
+#: xmms/about.c:51
+#, fuzzy
+msgid "Michael Hipp and others (original MPG123 engine)"
+msgstr "Michael Hipp 외 (MPG123 엔진)"
+
+#: xmms/about.c:53
+msgid "Olle Hallnas (compiling fixes)"
+msgstr "Olle Haellnaes (컴파일 문제 고침)"
+
+#: xmms/about.c:54
+msgid "David Jacoby"
+msgstr "David Jacoby"
+
+#: xmms/about.c:55
+msgid "Osamu Kayasono (3DNow!/MMX)"
+msgstr "Osamu Kayasono (3DNow!/MMX)"
+
+#: xmms/about.c:56
+msgid "Lyle B Kempler"
+msgstr "Lyle B Kempler"
+
+#: xmms/about.c:57
+msgid "J. Nick Koston (MikMod plugin)"
+msgstr "J. Nick Koston (MikMod 플러그인)"
+
+#: xmms/about.c:58
+msgid "Aaron Lehmann"
+msgstr "Aaron Lehmann"
+
+#: xmms/about.c:59
+msgid "Johan Levin (echo + stereo plugin)"
+msgstr "Johan Levin (에코 + 스테레오 플러그인)"
+
+#: xmms/about.c:60
+msgid "Eric Lindvall"
+msgstr "Eric Lindvall"
+
+#: xmms/about.c:61 xmms/about.c:152
+msgid "Colin Marquardt"
+msgstr "Colin Marquardt"
+
+#: xmms/about.c:62
+msgid "Willem Monsuwe"
+msgstr "Willem Monsuwe"
+
+#: xmms/about.c:63
+msgid "Gian-Carlo Pascutto"
+msgstr "Gian-Carlo Pascutto"
+
+#: xmms/about.c:64
+msgid "John Riddoch (Solaris plugin)"
+msgstr "John Riddoch (솔라리스 플러그인)"
+
+#: xmms/about.c:65
+msgid "Josip Rodin"
+msgstr "Josip Rodin"
+
+#: xmms/about.c:66
+msgid "Pablo Saratxaga (i18n)"
+msgstr "Pablo Saratxaga (국제화)"
+
+#: xmms/about.c:67
+msgid "Carl van Schaik (pro logic plugin)"
+msgstr "Carl van Schaik (프로 로직 플러그인)"
+
+#: xmms/about.c:69
+msgid "Joerg Schuler"
+msgstr "Joerg Schuler"
+
+#: xmms/about.c:70
+msgid "Charles Sielski (irman plugin)"
+msgstr "Charles Sielski (irman 플러그인)"
+
+#: xmms/about.c:71 xmms/about.c:180
+msgid "Espen Skoglund"
+msgstr "Espen Skoglund"
+
+#: xmms/about.c:72
+msgid "Matthieu Sozeau (ALSA plugin)"
+msgstr "Matthieu Sozeau (ALSA 플러그인)"
+
+#: xmms/about.c:73
+msgid "Kimura Takuhiro (3DNow!)"
+msgstr "Kimura Takuhiro (3DNow!)"
+
+#: xmms/about.c:74
+msgid "Zinx Verituse"
+msgstr "Zinx Verituse"
+
+#: xmms/about.c:75
+msgid "Ryan Weaver (RPMs among other things)"
+msgstr "Ryan Weaver (RPM 패키지와 그 외 몇가지)"
+
+#: xmms/about.c:76
+msgid "Chris Wilson"
+msgstr "Chris Wilson"
+
+#: xmms/about.c:77
+msgid "Dave Yearke"
+msgstr "Dave Yearke"
+
+#: xmms/about.c:78
+msgid "Stephan K. Zitz"
+msgstr "Stephan K. Zitz"
+
+#: xmms/about.c:80
+msgid "Default skin:"
+msgstr "기본값 스킨:"
+
+#: xmms/about.c:81
+msgid "Leonard \"Blayde\" Tan"
+msgstr "Leonard \"Blayde\" Tan"
+
+#: xmms/about.c:82
+msgid "Robin Sylvestre (Equalizer and Playlist)"
+msgstr "Robin Sylvestre (이퀄라이저와 연주목록)"
+
+#: xmms/about.c:83
+msgid "Thomas Nilsson (New titles and cleanups)"
+msgstr "Thomas Nilsson (새 타이틀과 코드정리)"
+
+#: xmms/about.c:85
+msgid "Homepage and Graphics:"
+msgstr "홈페이지 및 그래픽:"
+
+#: xmms/about.c:86 xmms/about.c:204
+msgid "Thomas Nilsson"
+msgstr "Thomas Nilsson"
+
+#: xmms/about.c:88
+msgid "Support and Docs:"
+msgstr "지원 및 문서:"
+
+#: xmms/about.c:90 xmms/about.c:203
+msgid "Olle Hallnas"
+msgstr "Olle Haellnaes"
+
+#: xmms/about.c:96
+msgid "Afrikaans:"
+msgstr "아프리카어:"
+
+#: xmms/about.c:98
+msgid "Schalk W. Cronje"
+msgstr "Schalk W. Cronje"
+
+#: xmms/about.c:99
+msgid "Albanian:"
+msgstr "알바니아어:"
+
+#: xmms/about.c:100
+msgid "Naim Daka"
+msgstr "Naim Daka"
+
+#: xmms/about.c:101
+msgid "Azerbaijani:"
+msgstr "아제르바잔어:"
+
+#: xmms/about.c:103
+msgid "Metin Amiroff"
+msgstr "Metin Amiroff"
+
+#: xmms/about.c:105
+msgid "Vasif Ismailoglu"
+msgstr "Vasif Ismailoglu"
+
+#: xmms/about.c:106
+msgid "Basque:"
+msgstr "바스크어:"
+
+#: xmms/about.c:108
+msgid "Inigo Salvador Azurmendi"
+msgstr "Inigo Salvador Azurmendi"
+
+#: xmms/about.c:109
+msgid "Belarusian:"
+msgstr "Belarusian:"
+
+#: xmms/about.c:110
+msgid "Smaliakou Zmicer"
+msgstr "Smaliakou Zmicer"
+
+#: xmms/about.c:111
+msgid "Bosnian:"
+msgstr "보스니아어:"
+
+#: xmms/about.c:113
+msgid "Amila Akagic"
+msgstr "Amila Akagic"
+
+#: xmms/about.c:114
+msgid "Grabovica Eldin"
+msgstr "Grabovica Eldin"
+
+#: xmms/about.c:114
+msgid "Vedran Ljubovic"
+msgstr "Vedran Ljubovic"
+
+#: xmms/about.c:115
+msgid "Brazilian Portuguese:"
+msgstr "브라질 포르투갈어:"
+
+#: xmms/about.c:116
+msgid "Juan Carlos Castro y Castro"
+msgstr "Juan Carlos Castro y Castro"
+
+#: xmms/about.c:117
+msgid "Bulgarian:"
+msgstr "불가리아어:"
+
+#: xmms/about.c:118
+msgid "Boyan Ivanov"
+msgstr "Boyan Ivanov"
+
+#: xmms/about.c:118
+msgid "Yovko D. Lambrev"
+msgstr "Yovko D. Lambrev"
+
+#: xmms/about.c:119
+msgid "Catalan:"
+msgstr "카탈로니아어:"
+
+#: xmms/about.c:120
+msgid "Albert Astals Cid"
+msgstr "Albert Astals Cid"
+
+#: xmms/about.c:120
+msgid "Quico Llach"
+msgstr "Quico Llach"
+
+#: xmms/about.c:120 xmms/about.c:199
+msgid "Jordi Mallach"
+msgstr "Jordi Mallach"
+
+#: xmms/about.c:121
+msgid "Chinese:"
+msgstr "중국어:"
+
+#: xmms/about.c:122
+msgid "Chun-Chung Chen"
+msgstr "Chun-Chung Chen"
+
+#: xmms/about.c:122
+msgid "Jouston Huang"
+msgstr "Jouston Huang"
+
+#: xmms/about.c:122
+msgid "Andrew Lee"
+msgstr "Andrew Lee"
+
+#: xmms/about.c:123
+msgid "Chih-Wei Huang"
+msgstr "Chih-Wei Huang"
+
+#: xmms/about.c:123
+msgid "Shiyu Tang"
+msgstr "Shiyu Tang"
+
+#: xmms/about.c:123
+msgid "Danny Zeng"
+msgstr "Danny Zeng"
+
+#: xmms/about.c:124
+msgid "Croatian:"
+msgstr "크로아티아어:"
+
+#: xmms/about.c:125
+msgid "Vlatko Kosturjak"
+msgstr "Vlatko Kosturjak"
+
+#: xmms/about.c:125
+msgid "Vladimir Vuksan"
+msgstr "Vladimir Vuksan"
+
+#: xmms/about.c:126
+msgid "Czech:"
+msgstr "체코어:"
+
+#: xmms/about.c:128
+msgid "Vladimir Marek"
+msgstr "Vladimir Marek"
+
+#: xmms/about.c:129
+msgid "Radek Vybiral"
+msgstr "Radek Vybiral"
+
+#: xmms/about.c:130
+msgid "Danish:"
+msgstr "덴마크어:"
+
+#: xmms/about.c:131
+msgid "Nikolaj Berg Amondsen"
+msgstr "Nikolaj Berg Amondsen"
+
+#: xmms/about.c:131
+msgid "Troels Liebe Bentsen"
+msgstr "Troels Liebe Bentsen"
+
+#: xmms/about.c:132
+msgid "Kenneth Christiansen"
+msgstr "Kenneth Christiansen"
+
+#: xmms/about.c:132
+msgid "Keld Simonsen"
+msgstr "Keld Simonsen"
+
+#: xmms/about.c:133
+msgid "Dutch:"
+msgstr "네덜란드어:"
+
+#: xmms/about.c:134
+msgid "Bart Coppens"
+msgstr "Bart Coppens"
+
+#: xmms/about.c:134
+msgid "Wilmer van der Gaast"
+msgstr "Wilmer van der Gaast"
+
+#: xmms/about.c:135
+msgid "Tom Laermans"
+msgstr "Tom Laermans"
+
+#: xmms/about.c:136
+msgid "Esperanto:"
+msgstr "에스페란토어:"
+
+#: xmms/about.c:137
+msgid "D. Dale Gulledge"
+msgstr "D. Dale Gulledge"
+
+#: xmms/about.c:138
+msgid "Estonian:"
+msgstr "에스토니아어:"
+
+#: xmms/about.c:139
+msgid "Marek Laane"
+msgstr "Marek Laane"
+
+#: xmms/about.c:140
+msgid "Finnish:"
+msgstr "핀란드어:"
+
+#: xmms/about.c:141
+msgid "Thomas Backlund"
+msgstr "Thomas Backlund"
+
+#: xmms/about.c:141
+msgid "Matias Griese"
+msgstr "Matias Griese"
+
+#: xmms/about.c:142
+msgid "French:"
+msgstr "프랑스어:"
+
+#: xmms/about.c:143
+msgid "Arnaud Boissinot"
+msgstr "Arpad Boissinot"
+
+#: xmms/about.c:143
+msgid "Eric Fernandez-Bellot"
+msgstr "Eric Fernandez-Bellot"
+
+#: xmms/about.c:144
+msgid "Galician:"
+msgstr "갈릴리어:"
+
+#: xmms/about.c:146
+msgid "Alberto Garcia"
+msgstr "Alberto Garcia"
+
+#: xmms/about.c:148
+msgid "David Fernandez Vaamonde"
+msgstr "David Fernandez Vaamonde"
+
+#: xmms/about.c:149
+msgid "Georgian:"
+msgstr "그루지야어:"
+
+#: xmms/about.c:150
+msgid "Aiet Kolkhi"
+msgstr "Aiet Kolkhi"
+
+#: xmms/about.c:151
+msgid "German:"
+msgstr "독일어:"
+
+#: xmms/about.c:152
+msgid "Stefan Siegel"
+msgstr "Stefan Siegel"
+
+#: xmms/about.c:153
+msgid "Greek:"
+msgstr "그리스어:"
+
+#: xmms/about.c:154
+msgid "Kyritsis Athanasios"
+msgstr "Kyritsis Athanasios"
+
+#: xmms/about.c:155
+msgid "Hungarian:"
+msgstr "헝가리어:"
+
+#: xmms/about.c:156
+msgid "Arpad Biro"
+msgstr "Arpad Biro"
+
+#: xmms/about.c:157
+msgid "Indonesian:"
+msgstr "인도네시아어:"
+
+#: xmms/about.c:158
+msgid "Budi Rachmanto"
+msgstr "Budi Rachmanto"
+
+#: xmms/about.c:159
+msgid "Irish:"
+msgstr "아일랜드어:"
+
+#: xmms/about.c:160
+msgid "Alastair McKinstry"
+msgstr "Alastair McKinstry"
+
+#: xmms/about.c:161
+msgid "Italian:"
+msgstr "이태리어:"
+
+#: xmms/about.c:162
+msgid "Paolo Lorenzin"
+msgstr "Paolo Lorenzin"
+
+#: xmms/about.c:162
+msgid "Daniele Pighin"
+msgstr "Daniele Pighin"
+
+#: xmms/about.c:163
+msgid "Japanese:"
+msgstr "일본어:"
+
+#: xmms/about.c:164
+msgid "Hiroshi Takekawa"
+msgstr "Hiroshi Takekawa"
+
+#: xmms/about.c:165
+msgid "Korean:"
+msgstr "한국어:"
+
+#: xmms/about.c:166
+msgid "Jaegeum Choe"
+msgstr "최재금"
+
+#: xmms/about.c:166
+msgid "Sang-Jin Hwang"
+msgstr "황상진"
+
+#: xmms/about.c:166
+msgid "Byeong-Chan Kim"
+msgstr "김병찬"
+
+#: xmms/about.c:167
+msgid "Man-Yong Lee"
+msgstr "이만용"
+
+#: xmms/about.c:168
+msgid "Lithuanian:"
+msgstr "리투아니아어:"
+
+#: xmms/about.c:169
+msgid "Gediminas Paulauskas"
+msgstr "Gediminas Paulauskas"
+
+#: xmms/about.c:170
+msgid "Latvian:"
+msgstr "라트비아어:"
+
+#: xmms/about.c:172
+msgid "Juris Kudins"
+msgstr "Juris Kudins"
+
+#: xmms/about.c:173
+msgid "Vitauts Stochka"
+msgstr "Vitauts Stochka"
+
+#: xmms/about.c:174
+msgid "Malay:"
+msgstr "말레이어:"
+
+#: xmms/about.c:175
+msgid "Muhammad Najmi Ahmad Zabidi"
+msgstr "Muhammad Najmi Ahmad Zabidi"
+
+#: xmms/about.c:176
+msgid "Norwegian:"
+msgstr "노르웨이어:"
+
+#: xmms/about.c:178
+msgid "Andreas Bergstrom"
+msgstr "Andreas Bergstrom"
+
+#: xmms/about.c:179
+msgid "Terje Bjerkelia"
+msgstr "Terje Bjerkelia"
+
+#: xmms/about.c:179
+msgid "Roy-Magne Mo"
+msgstr "Roy-Magne Mo"
+
+#: xmms/about.c:181
+msgid "Polish:"
+msgstr "폴란드어:"
+
+#: xmms/about.c:182
+msgid "Grzegorz Kowal"
+msgstr "Grzegorz Kowal"
+
+#: xmms/about.c:183
+msgid "Portuguese:"
+msgstr "포르투갈어:"
+
+#: xmms/about.c:184
+msgid "Jorge Costa"
+msgstr "Jorge Costa"
+
+#: xmms/about.c:185
+msgid "Romanian:"
+msgstr "루마니아어:"
+
+#: xmms/about.c:186
+msgid "Florin Grad"
+msgstr "Florin Grad"
+
+#: xmms/about.c:188
+msgid "Misu Moldovan"
+msgstr "Misu Moldovan"
+
+#: xmms/about.c:189
+msgid "Russian:"
+msgstr "러시아어:"
+
+#: xmms/about.c:190
+msgid "Valek Filippov"
+msgstr "Valek Filippov"
+
+#: xmms/about.c:190
+msgid "Alexandr P. Kovalenko"
+msgstr "Alexandr P. Kovalenko"
+
+#: xmms/about.c:191
+msgid "Maxim Koshelev"
+msgstr "Maxim Koshelev"
+
+#: xmms/about.c:191
+msgid "Aleksey Smirnov"
+msgstr "Aleksey Smirnov"
+
+#: xmms/about.c:192
+msgid "Serbian:"
+msgstr "세르비아어:"
+
+#: xmms/about.c:193
+msgid "Tomislav Jankovic"
+msgstr "Tomislav Jankovic"
+
+#: xmms/about.c:194
+msgid "Slovak:"
+msgstr "슬로베니아어:"
+
+#: xmms/about.c:195
+msgid "Pavol Cvengros"
+msgstr "Pavol Cvengros"
+
+#: xmms/about.c:196
+msgid "Slovenian:"
+msgstr "슬로베니아어:"
+
+#: xmms/about.c:197
+msgid "Tadej Panjtar"
+msgstr "Tadej Panjtar"
+
+#: xmms/about.c:197
+msgid "Tomas Hornocek"
+msgstr "Tomas Hornocek"
+
+#: xmms/about.c:197
+msgid "Jan Matis"
+msgstr "Jan Matis"
+
+#: xmms/about.c:198
+msgid "Spanish:"
+msgstr "스페인어:"
+
+#: xmms/about.c:199
+msgid "Fabian Mandelbaum"
+msgstr "Fabian Mandelbaum"
+
+#: xmms/about.c:201
+msgid "Juan Manuel Garcia Molina"
+msgstr "Juan Manuel Garcia Molina"
+
+#: xmms/about.c:202
+msgid "Swedish:"
+msgstr "스웨덴어:"
+
+#: xmms/about.c:203
+msgid "David Hedbor"
+msgstr "David Hedbor"
+
+#: xmms/about.c:204
+msgid "Christian Rose"
+msgstr "Christian Rose"
+
+#: xmms/about.c:204
+msgid "Fuad Sabanovic"
+msgstr "Fuad Sabanovic"
+
+#: xmms/about.c:205
+msgid "Tajik:"
+msgstr "타지크어:"
+
+#: xmms/about.c:206
+msgid "Roger Kovacs"
+msgstr "Roger Kovacs"
+
+#: xmms/about.c:206
+msgid "Dilshod Marupov"
+msgstr "Dilshod Marupov"
+
+#: xmms/about.c:207
+msgid "Thai:"
+msgstr "태국어:"
+
+#: xmms/about.c:208
+msgid "Pramote Khuwijitjaru"
+msgstr "Pramote Khuwijitjaru"
+
+#: xmms/about.c:208
+msgid "Supphachoke Suntiwichaya"
+msgstr "Supphachoke Suntiwichaya"
+
+#: xmms/about.c:209
+msgid "Turkish:"
+msgstr "터키어:"
+
+#: xmms/about.c:210
+msgid "Nazmi Savga"
+msgstr "Nazmi Savga"
+
+#: xmms/about.c:212
+msgid "Omer Fadil Usta"
+msgstr "Omer Fadil Usta"
+
+#: xmms/about.c:213
+msgid "Ukrainian:"
+msgstr "우크라이나어:"
+
+#: xmms/about.c:214
+msgid "Dmytro Koval'ov"
+msgstr "Dmytro Koval'ov"
+
+#: xmms/about.c:215
+msgid "Uzbek:"
+msgstr "우즈베크어:"
+
+#: xmms/about.c:216
+msgid "Mashrab Kuvatov"
+msgstr "Mashrab Kuvatov"
+
+#: xmms/about.c:217
+msgid "Vietnamese:"
+msgstr "베트남어:"
+
+#: xmms/about.c:218
+msgid "Trinh Minh Thanh"
+msgstr "Trinh Minh Thanh"
+
+#: xmms/about.c:219
+msgid "Walloon:"
+msgstr "왈룬어:"
+
+#: xmms/about.c:220
+msgid "Lucyin Mahin"
+msgstr "Lucyin Mahin"
+
+#: xmms/about.c:220
+msgid "Pablo Saratxaga"
+msgstr "Pablo Saratxaga"
+
+#: xmms/about.c:221
+msgid "Welsh:"
+msgstr "Welsh:"
+
+#: xmms/about.c:222
+msgid "Rhoslyn Prys"
+msgstr "Rhoslyn Prys"
+
+#: xmms/about.c:299 xmms/main.c:3042
+msgid "About XMMS"
+msgstr "XMMS 정보"
+
+#: xmms/about.c:328
+#, c-format
+msgid "XMMS %s - Cross platform multimedia player"
+msgstr "XMMS %s - 크로스 플랫폼 멀티미디어 연주기"
+
+#: xmms/about.c:335
+msgid "Copyright (C) 1997-2004 4Front Technologies and The XMMS Team"
+msgstr "Copyright (C) 1997-2004 4Front Technologies and The XMMS Team"
+
+#: xmms/about.c:345
+msgid "Credits"
+msgstr "만든이"
+
+#: xmms/about.c:350
+msgid "Translators"
+msgstr "번역한 사람들"
+
+#: xmms/eq_slider.c:114
+msgid "PREAMP"
+msgstr "PREAMP"
+
+#: xmms/eq_slider.c:114
+msgid "60HZ"
+msgstr "60HZ"
+
+#: xmms/eq_slider.c:114
+msgid "170HZ"
+msgstr "170HZ"
+
+#: xmms/eq_slider.c:115
+msgid "310HZ"
+msgstr "310HZ"
+
+#: xmms/eq_slider.c:115
+msgid "600HZ"
+msgstr "600HZ"
+
+#: xmms/eq_slider.c:115
+msgid "1KHZ"
+msgstr "1KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "3KHZ"
+msgstr "3KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "6KHZ"
+msgstr "6KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "12KHZ"
+msgstr "12KHZ"
+
+#: xmms/eq_slider.c:117
+msgid "14KHZ"
+msgstr "14KHZ"
+
+#: xmms/eq_slider.c:117
+msgid "16KHZ"
+msgstr "16KHZ"
+
+#: xmms/equalizer.c:132
+#, fuzzy
+msgid "Load"
+msgstr "/읽기"
+
+#: xmms/equalizer.c:134 xmms/equalizer.c:146 xmms/equalizer.c:153
+#, fuzzy
+msgid "Preset"
+msgstr "설정"
+
+#: xmms/equalizer.c:135 xmms/equalizer.c:147 xmms/equalizer.c:154
+#, fuzzy
+msgid "Auto-load preset"
+msgstr "/읽기/자동-읽기 설정"
+
+#: xmms/equalizer.c:138
+msgid "Zero"
+msgstr ""
+
+#: xmms/equalizer.c:140
+#, fuzzy
+msgid "From file"
+msgstr "/읽기/파일"
+
+#: xmms/equalizer.c:141
+#, fuzzy
+msgid "From WinAMP EQF file"
+msgstr "/읽기/WinAMP EQF 파일"
+
+#: xmms/equalizer.c:142
+#, fuzzy
+msgid "Import"
+msgstr "/수입"
+
+#: xmms/equalizer.c:143
+#, fuzzy
+msgid "WinAMP Presets"
+msgstr "/수입/Winamp 설정"
+
+#: xmms/equalizer.c:144 xmms/playlistwin.c:1212 xmms/util.c:1026
+msgid "Save"
+msgstr "저장"
+
+#: xmms/equalizer.c:150
+#, fuzzy
+msgid "To file"
+msgstr "파일 읽기"
+
+#: xmms/equalizer.c:151
+#, fuzzy
+msgid "To WinAMP EQF file"
+msgstr "/저장/WinAMP EQF파일"
+
+#: xmms/equalizer.c:152 xmms/equalizer.c:1816 xmms/equalizer.c:1832
+msgid "Delete"
+msgstr "지우기"
+
+#: xmms/equalizer.c:155 xmms/equalizer.c:2001
+msgid "Configure Equalizer"
+msgstr "이퀄라이져 설정"
+
+#: xmms/equalizer.c:891
+msgid "XMMS Equalizer"
+msgstr "XMMS 이퀄라이저"
+
+#: xmms/equalizer.c:1577
+msgid "Presets"
+msgstr "설정"
+
+#: xmms/equalizer.c:1646
+msgid "Load preset"
+msgstr "설정 읽기"
+
+#: xmms/equalizer.c:1666
+msgid "Load auto-preset"
+msgstr "자동-설정 읽기"
+
+#: xmms/equalizer.c:1702 xmms/equalizer.c:1710
+msgid "Load equalizer preset"
+msgstr "이퀄라이저 설정 읽기"
+
+#: xmms/equalizer.c:1721
+msgid "Import equalizer presets"
+msgstr "이퀄라이저 설정 수입"
+
+#: xmms/equalizer.c:1733
+msgid "Save preset"
+msgstr "설정 저장"
+
+#: xmms/equalizer.c:1755
+msgid "Save auto-preset"
+msgstr "자동-설정 저장"
+
+#: xmms/equalizer.c:1791 xmms/equalizer.c:1801
+msgid "Save equalizer preset"
+msgstr "이퀄라이저 설정 저장"
+
+#: xmms/equalizer.c:1812
+msgid "Delete preset"
+msgstr "설정 지우기"
+
+#: xmms/equalizer.c:1828
+msgid "Delete auto-preset"
+msgstr "자동 설정 지우기"
+
+#: xmms/equalizer.c:2022
+msgid "Directory preset file:"
+msgstr "디렉토리 기설정 파일:"
+
+#: xmms/equalizer.c:2030
+msgid "File preset extension:"
+msgstr "파일 기설정 확장자:"
+
+#: xmms/equalizer.c:2037
+msgid ""
+"If \"Auto\" is enabled on the equalizer, xmms will try to load equalizer "
+"presets like this:\n"
+"1: Look for a preset file in the directory of the file we are about to "
+"play.\n"
+"2: Look for a directory preset file in the same directory.\n"
+"3: Look for a preset saved with the \"auto-load\" feature\n"
+"4: Finally, try to load the \"default\" preset"
+msgstr ""
+"이퀄라이져에서 \"자동\"을 켜면, 이퀄라이져 다음처럼 이퀄라이져 기설정을 로드"
+"합니다:\n"
+"1: 연주할 파일 디렉토리 안에서 기설정 파일을 찾는다\n"
+"2: 같은 디렉토리 안에서 디렉토리 기설정 파일을 찾는다\n"
+"3: \"자동 적재\" 기능으로 저장된 기설정 파일을 찾는다\n"
+"4: 마지막으로 \"기본\" 기설정 파일을 적재하려 시도한다."
+
+#: xmms/input.c:217
+msgid "No output plugin"
+msgstr "출력 플러그인이 없음"
+
+#: xmms/input.c:218
+msgid "No output plugin has been selected"
+msgstr "출력 플러그인이 선택되어 있지 않습니다"
+
+#: xmms/input.c:432
+msgid "No input plugin recognized this file"
+msgstr "이 파일에 어떤 입력 플러그인을 사용해야 할 지 모르겠습니다"
+
+#: xmms/input.c:435
+#, c-format
+msgid "Input plugin: %s"
+msgstr "입력 플러그인: %s"
+
+#: xmms/main.c:1417
+msgid "Jump to time"
+msgstr "시간 이동"
+
+#: xmms/main.c:1426
+msgid "Jump to:"
+msgstr "이동할 위치:"
+
+#: xmms/main.c:1442
+msgid "minutes:seconds"
+msgstr "분:초"
+
+#: xmms/main.c:1449
+msgid "Track length:"
+msgstr "트랙 길이:"
+
+#: xmms/main.c:1463 xmms/main.c:1883
+msgid "Jump"
+msgstr "이동"
+
+#: xmms/main.c:1540 xmms/main.c:1830
+msgid "Queue"
+msgstr "큐"
+
+#: xmms/main.c:1545
+msgid "Unqueue"
+msgstr "큐에서 제거"
+
+#: xmms/main.c:1820
+msgid "Jump to file"
+msgstr "파일 이동"
+
+#: xmms/main.c:1842
+msgid "Files"
+msgstr "파일"
+
+#: xmms/main.c:1855
+msgid "Search: "
+msgstr "찾기:"
+
+#: xmms/main.c:1984 xmms/playlistwin.c:877
+msgid "Select directory to add:"
+msgstr "더할 디렉토리 선택:"
+
+#: xmms/main.c:2048
+msgid "Enter location to play:"
+msgstr "연주할 위치 입력:"
+
+#: xmms/main.c:2173
+#, c-format
+msgid "SEEK TO: %d:%-2.2d/%d:%-2.2d (%d%%)"
+msgstr "이동 위치: %d:%-2.2d/%d:%-2.2d (%d%%)"
+
+#: xmms/main.c:2199 xmms/main.c:2550
+#, c-format
+msgid "VOLUME: %d%%"
+msgstr "음량: %d%%"
+
+#: xmms/main.c:2236 xmms/main.c:2556
+#, c-format
+msgid "BALANCE: %d%% LEFT"
+msgstr "밸런스: %d%% 왼쪽"
+
+#: xmms/main.c:2241 xmms/main.c:2560
+msgid "BALANCE: CENTER"
+msgstr "밸런스: 가운데"
+
+#: xmms/main.c:2246 xmms/main.c:2564
+#, c-format
+msgid "BALANCE: %d%% RIGHT"
+msgstr "밸런스: %d%% 오른쪽"
+
+#: xmms/main.c:2383
+msgid "OPTIONS MENU"
+msgstr "옵션 메뉴"
+
+#: xmms/main.c:2391
+msgid "DISABLE ALWAYS ON TOP (N/A)"
+msgstr "항상 맨 위 해제 (N/A)"
+
+#: xmms/main.c:2395
+msgid "ENABLE ALWAYS ON TOP (N/A)"
+msgstr "항상 맨 위로 보임 (N/A)"
+
+#: xmms/main.c:2400
+msgid "DISABLE ALWAYS ON TOP"
+msgstr "항상 맨 위 해제"
+
+#: xmms/main.c:2404
+msgid "ENABLE ALWAYS ON TOP"
+msgstr "항상 맨 위로 보기"
+
+#: xmms/main.c:2409
+msgid "FILE INFO BOX"
+msgstr "파일 정보 상자"
+
+#: xmms/main.c:2415
+msgid "DISABLE DOUBLESIZE"
+msgstr "두배크기 해제"
+
+#: xmms/main.c:2419
+msgid "ENABLE DOUBLESIZE"
+msgstr "두배크기 설정"
+
+#: xmms/main.c:2424
+msgid "VISUALIZATION MENU"
+msgstr "시각효과 메뉴"
+
+#: xmms/main.c:2963 xmms/prefswin.c:993
+msgid "Preferences"
+msgstr "선택사항"
+
+#: xmms/main.c:2964
+#, fuzzy
+msgid "Skin Browser"
+msgstr "/스킨 찾기"
+
+#: xmms/main.c:2965
+#, fuzzy
+msgid "Reload skin"
+msgstr "/스킨 다시 읽기"
+
+#: xmms/main.c:2969
+#, fuzzy
+msgid "No Playlist Advance"
+msgstr "/고급 연주 목록 없음"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Elapsed"
+msgstr "/경과 시간"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Remaining"
+msgstr "/남은 시간"
+
+#: xmms/main.c:2976
+#, fuzzy
+msgid "Always On Top"
+msgstr "/항상 맨 위"
+
+#: xmms/main.c:2977
+#, fuzzy
+msgid "Show on all desktops"
+msgstr "/모든 데스크탑에 보이기"
+
+#: xmms/main.c:2978
+#, fuzzy
+msgid "WindowShade Mode"
+msgstr "/창줄임 모드"
+
+#: xmms/main.c:2979
+#, fuzzy
+msgid "Playlist WindowShade Mode"
+msgstr "/연주 목록 창줄임 모드"
+
+#: xmms/main.c:2980
+#, fuzzy
+msgid "Equalizer WindowShade Mode"
+msgstr "/이퀄라이져 창줄임 모드"
+
+#: xmms/main.c:2981
+#, fuzzy
+msgid "DoubleSize"
+msgstr "/두배 크기"
+
+#: xmms/main.c:2982
+#, fuzzy
+msgid "Easy Move"
+msgstr "/쉬운 이동"
+
+#: xmms/main.c:2990
+msgid "File Info"
+msgstr "파일 정보"
+
+#: xmms/main.c:2991
+#, fuzzy
+msgid "Jump To File"
+msgstr "/파일 건너뛰기"
+
+#: xmms/main.c:2992
+#, fuzzy
+msgid "Jump To Time"
+msgstr "/시간 건너뛰기"
+
+#: xmms/main.c:2993
+#, fuzzy
+msgid "Autoscroll Song Name"
+msgstr "/노래제목 자동 스크롤"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Analyzer"
+msgstr "/스펙트럼 모드"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Scope"
+msgstr "/파형 모드"
+
+#: xmms/main.c:3000
+msgid "Off"
+msgstr ""
+
+#: xmms/main.c:3001 xmms/main.c:3004
+msgid "Normal"
+msgstr ""
+
+#: xmms/main.c:3001
+msgid "Fire"
+msgstr ""
+
+#: xmms/main.c:3001
+#, fuzzy
+msgid "Vertical Lines"
+msgstr "/스펙트럼 모드/수직선"
+
+#: xmms/main.c:3002
+#, fuzzy
+msgid "Lines"
+msgstr "라인 아웃"
+
+#: xmms/main.c:3002
+msgid "Bars"
+msgstr ""
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Dot Scope"
+msgstr "/파형 모드/점 파형"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Line Scope"
+msgstr "라인 아웃"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Solid Scope"
+msgstr "/파형 모드/고체 파형"
+
+#: xmms/main.c:3004
+msgid "Smooth"
+msgstr ""
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Full (~50 fps)"
+msgstr "/재생율/최대 (~50 fps)"
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Half (~25 fps)"
+msgstr "/재생율/중간 (~25 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Quarter (~13 fps)"
+msgstr "/재생율/25% (~13 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Eighth (~6 fps)"
+msgstr "/재생율/12.5% (~6 fps)"
+
+#: xmms/main.c:3010
+msgid "Slowest"
+msgstr ""
+
+#: xmms/main.c:3010
+#, fuzzy
+msgid "Slow"
+msgstr "슬로우 잼"
+
+#: xmms/main.c:3010
+msgid "Medium"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fast"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fastest"
+msgstr ""
+
+#: xmms/main.c:3014
+#, fuzzy
+msgid "Visualization Mode"
+msgstr "/시각효과 모드"
+
+#: xmms/main.c:3016
+#, fuzzy
+msgid "Analyzer Mode"
+msgstr "/스펙트럼 모드"
+
+#: xmms/main.c:3022
+msgid "Peaks"
+msgstr ""
+
+#: xmms/main.c:3023
+#, fuzzy
+msgid "Scope Mode"
+msgstr "/파형 모드"
+
+#: xmms/main.c:3025
+#, fuzzy
+msgid "WindowShade VU Mode"
+msgstr "/창줄임 VU 모드"
+
+#: xmms/main.c:3027
+#, fuzzy
+msgid "Refresh Rate"
+msgstr "/재생율"
+
+#: xmms/main.c:3029
+#, fuzzy
+msgid "Analyzer Falloff"
+msgstr "/스펙트럼 감소"
+
+#: xmms/main.c:3031
+#, fuzzy
+msgid "Peaks Falloff"
+msgstr "/최고점 감소"
+
+#: xmms/main.c:3033 xmms/prefswin.c:1234
+msgid "Visualization plugins"
+msgstr "시각효과 플러그인"
+
+#: xmms/main.c:3044
+#, fuzzy
+msgid "Play File"
+msgstr "/파일 연주"
+
+#: xmms/main.c:3045
+#, fuzzy
+msgid "Play Directory"
+msgstr "/디렉토리 연주"
+
+#: xmms/main.c:3046
+#, fuzzy
+msgid "Play Location"
+msgstr "/위치 연주"
+
+#: xmms/main.c:3047 xmms/playlistwin.c:294
+#, fuzzy
+msgid "View File Info"
+msgstr "/파일 정보 보기"
+
+#: xmms/main.c:3049 xmms/prefswin.c:1426
+msgid "Main Window"
+msgstr "기본 창"
+
+#: xmms/main.c:3050
+#, fuzzy
+msgid "Playlist Editor"
+msgstr "/연주목록 편집기"
+
+#: xmms/main.c:3051
+#, fuzzy
+msgid "Graphical EQ"
+msgstr "/그래픽 EQ"
+
+#: xmms/main.c:3054
+#, fuzzy
+msgid "Playback"
+msgstr "/연주"
+
+#: xmms/main.c:3056
+#, fuzzy
+msgid "Previous"
+msgstr "이전"
+
+#: xmms/main.c:3062
+#, fuzzy
+msgid "Back 5 Seconds"
+msgstr "/연주/5초 전"
+
+#: xmms/main.c:3063
+#, fuzzy
+msgid "Fwd 5 Seconds"
+msgstr "/연주/5초 후"
+
+#: xmms/main.c:3064
+#, fuzzy
+msgid "Start of List"
+msgstr "/연주/목록 처음"
+
+#: xmms/main.c:3065
+#, fuzzy
+msgid "10 Tracks Back"
+msgstr "/연주/10곡 전"
+
+#: xmms/main.c:3066
+#, fuzzy
+msgid "10 Tracks Fwd"
+msgstr "/연주/10곡 후"
+
+#: xmms/main.c:3068
+#, fuzzy
+msgid "Jump to Time"
+msgstr "시간 이동"
+
+#: xmms/main.c:3069
+#, fuzzy
+msgid "Jump to File"
+msgstr "파일 이동"
+
+#: xmms/main.c:3070
+#, fuzzy
+msgid "Clear Queue"
+msgstr "/연주/큐 비우기"
+
+#: xmms/main.c:3071
+#, fuzzy
+msgid "Visualization"
+msgstr "/시각효과"
+
+#: xmms/main.c:3073
+#, fuzzy
+msgid "Exit"
+msgstr "/마침"
+
+#: xmms/main.c:3657
+msgid "Couldn't open audio"
+msgstr "오디오를 열 수 없음"
+
+#: xmms/main.c:3658
+msgid ""
+"Please check that:\n"
+"\n"
+"Your soundcard is configured properly\n"
+"You have the correct output plugin selected\n"
+"No other program is blocking the soundcard"
+msgstr ""
+"점검 사항:\n"
+"\n"
+"사운드카드의 올바른 설정 여부\n"
+"올바른 출력 플러그인 선택 여부\n"
+"다른 프로그램의 사운드카드 사용 여부"
+
+#: xmms/main.c:3892
+#, c-format
+msgid ""
+"Usage: xmms [options] [files] ...\n"
+"\n"
+"Options:\n"
+"--------\n"
+msgstr ""
+"사용법: xmms [옵션들] [파일들] ...\n"
+"\n"
+"옵션들:\n"
+"-------\n"
+
+#: xmms/main.c:3897
+#, c-format
+msgid "Display this text and exit."
+msgstr "현재 글 보여준 후 마침"
+
+#: xmms/main.c:3900
+#, c-format
+msgid "Select XMMS session (Default: 0)"
+msgstr "XMMS 세션 선택(기본값: 0)"
+
+#: xmms/main.c:3903
+#, c-format
+msgid "Skip backwards in playlist"
+msgstr "연주목록에서 뒤로 건너뛰기"
+
+#: xmms/main.c:3906
+#, c-format
+msgid "Start playing current playlist"
+msgstr "현재 연주목록 연주 시작"
+
+#: xmms/main.c:3909
+#, c-format
+msgid "Pause current song"
+msgstr "현재 곡 멈춤"
+
+#: xmms/main.c:3912
+#, c-format
+msgid "Stop current song"
+msgstr "현재 곡 중지"
+
+#: xmms/main.c:3915
+#, c-format
+msgid "Pause if playing, play otherwise"
+msgstr "연주중이면 멈춤, 아니면 연주"
+
+#: xmms/main.c:3918
+#, c-format
+msgid "Skip forward in playlist"
+msgstr "연주목록에서 앞으로 건너뛰기"
+
+#: xmms/main.c:3921
+#, c-format
+msgid "Don't clear the playlist"
+msgstr "연주 목록 보존"
+
+#: xmms/main.c:3924
+#, c-format
+msgid "Show the main window."
+msgstr "주 창 보이기"
+
+#: xmms/main.c:3927
+#, c-format
+msgid "Previous session ID"
+msgstr "이전 세션 ID"
+
+#: xmms/main.c:3930
+#, c-format
+msgid "Print version number and exit."
+msgstr "버전 출력 후 마침"
+
+#: xmms/main.c:4203
+#, fuzzy
+msgid ""
+"\n"
+"Segmentation fault\n"
+"\n"
+"You've probably found a bug in XMMS, sorry for that\n"
+msgstr ""
+"\n"
+"세그멘테이션 실패\n"
+"\n"
+"XMMS의 버그를 발견한 듯 합니다. http://bugs.xmms.org\n"
+"에 접속하여 버그 보고서를 작성해 주시기 바랍니다.\n"
+
+#: xmms/playlist.c:604
+#, c-format
+msgid "ADDING FILES: %d"
+msgstr ""
+
+#: xmms/playlistwin.c:270
+#, fuzzy
+msgid "Sort List"
+msgstr "/목록 정렬"
+
+#: xmms/playlistwin.c:271 xmms/playlistwin.c:276
+#, fuzzy
+msgid "By Title"
+msgstr "제목"
+
+#: xmms/playlistwin.c:272 xmms/playlistwin.c:277
+#, fuzzy
+msgid "By Filename"
+msgstr "파일명:"
+
+#: xmms/playlistwin.c:273 xmms/playlistwin.c:278
+#, fuzzy
+msgid "By Path + Filename"
+msgstr "/목록 정렬/경로 + 파일명 순"
+
+#: xmms/playlistwin.c:274 xmms/playlistwin.c:279
+#, fuzzy
+msgid "By Date"
+msgstr "날짜"
+
+#: xmms/playlistwin.c:275
+#, fuzzy
+msgid "Sort Selection"
+msgstr "/선택 정렬"
+
+#: xmms/playlistwin.c:281
+#, fuzzy
+msgid "Randomize List"
+msgstr "/무작위 목록"
+
+#: xmms/playlistwin.c:282
+#, fuzzy
+msgid "Reverse List"
+msgstr "/역순 목록"
+
+#: xmms/playlistwin.c:287
+#, fuzzy
+msgid "Remove Dead Files"
+msgstr "/없는 파일 지우기"
+
+#: xmms/playlistwin.c:288
+#, fuzzy
+msgid "Physically Delete Files"
+msgstr "/물리적으로 파일 지우기"
+
+#: xmms/playlistwin.c:295
+#, fuzzy
+msgid "Queue - Unqueue"
+msgstr "/Queue - Unqueue"
+
+#: xmms/playlistwin.c:297 xmms/util.c:954 xmms/util.c:959
+msgid "Add"
+msgstr "더하기"
+
+#: xmms/playlistwin.c:298
+#, fuzzy
+msgid "File"
+msgstr "파일"
+
+#: xmms/playlistwin.c:299
+#, fuzzy
+msgid "Directory"
+msgstr "디렉토리:"
+
+#: xmms/playlistwin.c:300
+msgid "Url"
+msgstr ""
+
+#: xmms/playlistwin.c:301
+msgid "Cancel Adding Files"
+msgstr ""
+
+#: xmms/playlistwin.c:302
+#, fuzzy
+msgid "Remove"
+msgstr "/지우기"
+
+#: xmms/playlistwin.c:303
+#, fuzzy
+msgid "Selected"
+msgstr "/지우기/선택된 것"
+
+#: xmms/playlistwin.c:304
+msgid "Crop"
+msgstr ""
+
+#: xmms/playlistwin.c:305
+msgid "All"
+msgstr ""
+
+#: xmms/playlistwin.c:306
+msgid "Misc"
+msgstr ""
+
+#: xmms/playlistwin.c:307
+#, fuzzy
+msgid "Selection"
+msgstr "/선택"
+
+#: xmms/playlistwin.c:309
+#, fuzzy
+msgid "Select All"
+msgstr "/선택/모두 선택"
+
+#: xmms/playlistwin.c:310
+#, fuzzy
+msgid "Select None"
+msgstr "/선택"
+
+#: xmms/playlistwin.c:311
+#, fuzzy
+msgid "Invert Selection"
+msgstr "/선택 정렬"
+
+#: xmms/playlistwin.c:313
+#, fuzzy
+msgid "Read Extended Info"
+msgstr "/선택/확장 정보 읽기"
+
+#: xmms/playlistwin.c:315
+#, fuzzy
+msgid "Sort"
+msgstr "/정렬"
+
+#: xmms/playlistwin.c:317
+#, fuzzy
+msgid "Load List"
+msgstr "파일 읽기"
+
+#: xmms/playlistwin.c:318
+#, fuzzy
+msgid "Save List"
+msgstr "연주목록 저장"
+
+#: xmms/playlistwin.c:319
+#, fuzzy
+msgid "New List"
+msgstr "/연주목록/새 목록"
+
+#: xmms/playlistwin.c:850
+msgid "Enter URL to add:"
+msgstr "더할 URL 입력:"
+
+#: xmms/playlistwin.c:938
+msgid "Unable to write playlist!"
+msgstr "연주목록을 저장할 수 없습니다!"
+
+#: xmms/playlistwin.c:941
+#, c-format
+msgid "Error writing playlist \"%s\": %s"
+msgstr "연주목록 \"%s\"을(를) 쓸 수 없습니다: %s"
+
+#: xmms/playlistwin.c:994
+msgid "File exists!"
+msgstr "파일이 있습니다!"
+
+#: xmms/playlistwin.c:997
+#, c-format
+msgid "%s already exists."
+msgstr "%s이(가) 이미 있습니다."
+
+#: xmms/playlistwin.c:1008
+msgid "Overwrite"
+msgstr "덮어쓰기"
+
+#: xmms/playlistwin.c:1075
+#, c-format
+msgid "Unknown file type for %s"
+msgstr "알 수 없는 파일 타입: %s"
+
+#: xmms/playlistwin.c:1077
+msgid "Unable to save playlist"
+msgstr "연주목록 저장 오류"
+
+#: xmms/playlistwin.c:1157
+msgid "Load playlist"
+msgstr "연주목록 읽기"
+
+#: xmms/playlistwin.c:1209
+msgid "Save playlist"
+msgstr "연주목록 저장"
+
+#: xmms/playlistwin.c:1233
+msgid "Save options"
+msgstr "옵션 저장"
+
+#: xmms/playlistwin.c:1237
+msgid "Determine file type:"
+msgstr "파일 타입 결정:"
+
+#: xmms/playlistwin.c:1241
+#, fuzzy
+msgid "By extension"
+msgstr "/파일 확장자"
+
+#: xmms/playlistwin.c:1708
+#, c-format
+msgid "Failed to delete \"%s\": %s."
+msgstr "\"%s\" 삭제 실패: %s."
+
+#: xmms/playlistwin.c:1729
+#, c-format
+msgid "%d of %d files successfully deleted."
+msgstr "%2$d 파일 중 %1$d이(가) 삭제되었습니다."
+
+#: xmms/playlistwin.c:1734
+msgid "XMMS: Files deleted"
+msgstr "XMMS: 파일이 삭제되었습니다."
+
+#: xmms/playlistwin.c:1771
+msgid "XMMS: Delete files?"
+msgstr "XMMS: 파일을 지울까요?"
+
+#: xmms/playlistwin.c:1782
+#, c-format
+msgid "Really delete %d files?"
+msgstr "정말로 %d 파일을 지울까요?"
+
+#: xmms/playlistwin.c:1786
+#, c-format
+msgid "Really delete: \"%s\"?"
+msgstr "정말로 지웁니까: 「%s」?"
+
+#: xmms/playlistwin.c:2508
+msgid "XMMS Playlist"
+msgstr "XMMS 연주목록"
+
+#: xmms/prefswin.c:141
+msgid "Effects plugins"
+msgstr "효과 플러그인"
+
+#: xmms/prefswin.c:505
+msgid ""
+"Realtime priority is a way for XMMS to get a higher\n"
+"priority  for CPU time.  This might give less \"skips\".\n"
+"\n"
+"This requires that XMMS is run with root privileges and\n"
+"may, although it's very unusual, lock up your computer.\n"
+"Running XMMS with root privileges might also have other\n"
+"security implications.\n"
+"\n"
+"Using this feature is not recommended.\n"
+"To activate this you need to restart XMMS."
+msgstr ""
+"실시간 우선권은 XMMS가 오디오 파일을 디코딩하는\n"
+"동안 노래가 \"끊어지는 것\"을 방지하기 위해 필요한\n"
+"CPU 시간을 확보하는 방법입니다.\n"
+"\n"
+"이를 위해서는 루트 권한으로 XMMS를 실행하여야 하며\n"
+"잘못되면 여러분의 컴퓨터를 정지시키는 수가 있습니다.\n"
+"XMMS를 루트 권한으로 실행하면 보안 문제가 발생할\n"
+"수도 있습니다.\n"
+"\n"
+"이 기능의 사용은 자제하시기 바랍니다.\n"
+"이 기능을 사용하려면 XMMS를 다시 실행시키기 바랍니다."
+
+#: xmms/prefswin.c:698
+msgid "Select playlist font:"
+msgstr "연주목록 글꼴 선택"
+
+#: xmms/prefswin.c:707
+msgid "Select main window font:"
+msgstr "기본 창 글꼴 선택"
+
+#: xmms/prefswin.c:1014
+msgid "Input Plugins"
+msgstr "입력 플러그인"
+
+#: xmms/prefswin.c:1022
+msgid "Input plugins"
+msgstr "입력 플러그인"
+
+#: xmms/prefswin.c:1041 xmms/prefswin.c:1079 xmms/prefswin.c:1140
+#: xmms/prefswin.c:1195 xmms/prefswin.c:1255
+msgid "Configure"
+msgstr "설정"
+
+#: xmms/prefswin.c:1053 xmms/prefswin.c:1155 xmms/prefswin.c:1210
+#: xmms/prefswin.c:1270
+msgid "Enable plugin"
+msgstr "플러그인 사용"
+
+#: xmms/prefswin.c:1062
+msgid "Output Plugin"
+msgstr "출력 플러그인"
+
+#: xmms/prefswin.c:1088
+msgid "Audio I/O Plugins"
+msgstr "오디오 입/출력 플러그인"
+
+#: xmms/prefswin.c:1094 xmms/prefswin.c:1163
+msgid "Effects Plugins"
+msgstr "효과 플러그인"
+
+#: xmms/prefswin.c:1119
+msgid "Move up (called earlier)"
+msgstr ""
+
+#: xmms/prefswin.c:1125
+msgid "Move down (called later)"
+msgstr ""
+
+#: xmms/prefswin.c:1169 xmms/prefswin.c:1218
+msgid "General Plugins"
+msgstr "일반 플러그인"
+
+#: xmms/prefswin.c:1175
+msgid "General plugins"
+msgstr "일반 플러그인"
+
+#: xmms/prefswin.c:1226 xmms/prefswin.c:1278
+msgid "Visualization Plugins"
+msgstr "시각효과 플러그인"
+
+#: xmms/prefswin.c:1293
+msgid "Read info on"
+msgstr "정보 읽기"
+
+#: xmms/prefswin.c:1295
+msgid "play"
+msgstr "연주"
+
+#: xmms/prefswin.c:1296
+msgid "Read song title and length only when starting to play"
+msgstr "노래 제목과 길이를 연주를 시작할 때만 읽기"
+
+#: xmms/prefswin.c:1298
+msgid "demand"
+msgstr "요청시"
+
+#: xmms/prefswin.c:1299
+msgid "Read song title and length when the song is visible in the playlist"
+msgstr "노래 제목과 길이를 연주목록에 표시될 때 읽기"
+
+#: xmms/prefswin.c:1301
+msgid "load"
+msgstr "읽을시"
+
+#: xmms/prefswin.c:1303
+msgid ""
+"Read song title and length as soon as the song is loaded to the playlist"
+msgstr "노래 제목과 길이를 연주목록에 읽어올 때 읽기"
+
+#: xmms/prefswin.c:1306
+msgid "Allow multiple instances"
+msgstr "다중 객체 허용"
+
+#: xmms/prefswin.c:1310
+msgid "Convert %20 to space"
+msgstr "20% 빈공간으로 전환"
+
+#: xmms/prefswin.c:1314
+msgid "Always show clutterbar"
+msgstr "상태창 옆 메뉴바 항상 보이기"
+
+#: xmms/prefswin.c:1316
+msgid ""
+"The \"clutterbar\" is the row of buttons at the left side of the main window"
+msgstr "\"상태창 옆 메뉴바\"는 메인 창의 왼쪽에 있는 단추들의 열입니다"
+
+#: xmms/prefswin.c:1318
+msgid "Convert underscore to space"
+msgstr "밑줄 빈공간으로 전환"
+
+#: xmms/prefswin.c:1320
+msgid "Save window positions"
+msgstr "창 위치 저장"
+
+#: xmms/prefswin.c:1324
+msgid "Dim titlebar when inactive"
+msgstr "비활성시 제목막대 스펙트럼 끄기"
+
+#: xmms/prefswin.c:1328
+msgid "Show numbers in playlist"
+msgstr "연주목록에 번호 보이기"
+
+#: xmms/prefswin.c:1332
+msgid "Sort \"Jump to file\" alphabetically"
+msgstr "알파벳 순으로 \"파일로 이동\" 정렬"
+
+#: xmms/prefswin.c:1336
+msgid "Equalizer doublesize linked"
+msgstr "두배 크기 모드에서 이퀄라이져 연결됨"
+
+#: xmms/prefswin.c:1340
+msgid "Use realtime priority when available"
+msgstr "실시간 우선권 사용"
+
+#: xmms/prefswin.c:1344
+msgid "Run XMMS with higher priority (not recommended)"
+msgstr "더 높은 우선순위로 XMMS 실행 (추천안함)"
+
+#: xmms/prefswin.c:1347
+msgid "Smooth title scroll"
+msgstr "제목 스크롤 부드럽게"
+
+#: xmms/prefswin.c:1354
+msgid "Pause between songs for"
+msgstr "지정된 시간 이전에 멈춤"
+
+#: xmms/prefswin.c:1359
+msgid "seconds"
+msgstr "초"
+
+#: xmms/prefswin.c:1365
+msgid "Snap windows at"
+msgstr "창 집기"
+
+#: xmms/prefswin.c:1370
+msgid "pixels"
+msgstr "픽셀"
+
+#: xmms/prefswin.c:1375
+msgid "Show window manager decorations"
+msgstr "창관리자의 장식달기"
+
+#: xmms/prefswin.c:1379
+msgid "Use '\\' as a directory delimiter"
+msgstr "디렉토리 구분자로 '\\' 사용"
+
+#: xmms/prefswin.c:1381
+msgid ""
+"Recommended if you want to load playlists that was created in MS Windows"
+msgstr "MS 윈도우즈에서 만들어진 연주목록을 읽어들이고 싶을 경우 사용"
+
+#: xmms/prefswin.c:1385
+msgid "Mouse Wheel adjusts Volume by (%)"
+msgstr "마우스 휠에 의한 조절 음량 (%s)"
+
+#: xmms/prefswin.c:1394
+msgid "Use meta-data in playlists"
+msgstr "연주목록에 메타 데이터 사용"
+
+#: xmms/prefswin.c:1433
+msgid "Use X font"
+msgstr "X 글꼴 사용"
+
+#: xmms/prefswin.c:1448
+msgid "Fonts"
+msgstr "글꼴"
+
+#: xmms/prefswin.c:1454 xmms/prefswin.c:1471
+msgid "Title"
+msgstr "제목"
+
+#: xmms/prefswin.c:1652 xmms/prefswin.c:1684
+msgid " (enabled)"
+msgstr " (사용)"
+
+#: xmms/prefswin.c:1716
+msgid " (disabled)"
+msgstr " (사용안함)"
+
+#: xmms/skinwin.c:85
+msgid "Skin selector"
+msgstr "스킨 선택기"
+
+#: xmms/skinwin.c:96
+msgid "Skins"
+msgstr "스킨"
+
+#: xmms/skinwin.c:116
+msgid "Select random skin on play"
+msgstr "연주시 스킨을 무작위로 선택"
+
+#: xmms/skinwin.c:276
+msgid "(none)"
+msgstr "(없음)"
+
+#: xmms/util.c:651
+msgid "Enqueue"
+msgstr "연주목록 추가"
+
+#: xmms/util.c:938
+msgid "Play files"
+msgstr "파일 연주"
+
+#: xmms/util.c:942
+msgid "Load files"
+msgstr "파일 읽기"
+
+#: xmms/util.c:947
+msgid "Add selected files"
+msgstr "선택된 파일 더하기"
+
+#: xmms/util.c:948
+msgid "Add all files in directory"
+msgstr "디렉토리 내의 모든 파일 더하기"
+
+#, fuzzy
+#~ msgid "Downmix to stereo"
+#~ msgstr "조인트 스테레오"
+
+#, fuzzy
+#~ msgid "Vorbis Tag:"
+#~ msgstr "Ogg Vorbis 태그:"
+
+#, fuzzy
+#~ msgid "FLAC Info:"
+#~ msgstr "CD 정보"
+
+#~ msgid "Select the directory where you want to store the MPEG streams:"
+#~ msgstr "MPEG 정보를 저장할 디렉토리를 선택하세요:"
+
+#~ msgid "MPG123 Configuration"
+#~ msgstr "MPG123 설정"
+
+#~ msgid "Stereo (if available)"
+#~ msgstr "스테레오 (가능한 경우)"
+
+#~ msgid "Down sample:"
+#~ msgstr "샘플 다운"
+
+#~ msgid "Decoder"
+#~ msgstr "디코더"
+
+#~ msgid "SHOUT/Icecast:"
+#~ msgstr "샤우트/아이스캐스트:"
+
+#~ msgid "Enable Icecast Metadata UDP Channel"
+#~ msgstr "아이스캐스트 메타정보 UDP 채널 사용"
+
+#~ msgid "Disable ID3V2 tags"
+#~ msgstr "ID3V2 태그 사용 안함"
+
+#~ msgid "ID3 format:"
+#~ msgstr "ID3 형식:"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to read from file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "파일에 쓸 수 없습니다: %s"
+
+#~ msgid "Couldn't write tag!"
+#~ msgstr "태그를 쓸 수 없음!"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to write to file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "파일에 쓸 수 없습니다: %s"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to open file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "파일을 열 수 없습니다: %s"
+
+#~ msgid "No tag to remove!"
+#~ msgstr "제거할 태그 없음!"
+
+#~ msgid "Couldn't remove tag!"
+#~ msgstr "태그를 제거할 수 없음!"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to truncate file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "파일을 자를 수 없습니다: %s"
+
+#~ msgid "ID3 Tag:"
+#~ msgstr "ID3 태그:"
+
+#~ msgid "Remove ID3"
+#~ msgstr "ID3 삭제"
+
+#~ msgid "MPEG Info:"
+#~ msgstr "MPEG 정보:"
+
+#, c-format
+#~ msgid ""
+#~ "%d frames\n"
+#~ "Filesize: %lu B"
+#~ msgstr ""
+#~ "%d 프레임\n"
+#~ "파일 크기: %lu B"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s:%d"
+#~ msgstr "호스트 %s:%d에 연결할 수 없음"
+
+#, c-format
+#~ msgid "Couldn't look up host %s"
+#~ msgstr "호스트 %s을(를) 찾을 수 없음"
+
+#, c-format
+#~ msgid "LOOKING UP %s"
+#~ msgstr "%s 찾는 중"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s"
+#~ msgstr "호스트 %s에 연결할 수 없음"
+
+#~ msgid "CONNECTED: WAITING FOR REPLY"
+#~ msgstr "연결됨: 응답을 기다리는 중"
+
+#, c-format
+#~ msgid ""
+#~ "Couldn't connect to host %s\n"
+#~ "Server reported: %s"
+#~ msgstr ""
+#~ "호스트 %s에 연결할 수 없음\n"
+#~ "서버 응답: %s"
+
+#~ msgid "Blues"
+#~ msgstr "블루스"
+
+#~ msgid "Classic Rock"
+#~ msgstr "고전 록"
+
+#~ msgid "Country"
+#~ msgstr "컨트리"
+
+#~ msgid "Dance"
+#~ msgstr "댄스"
+
+#~ msgid "Disco"
+#~ msgstr "디스코"
+
+#~ msgid "Funk"
+#~ msgstr "펑크"
+
+#~ msgid "Grunge"
+#~ msgstr "그런지"
+
+#~ msgid "Hip-Hop"
+#~ msgstr "힙합"
+
+#~ msgid "Jazz"
+#~ msgstr "재즈"
+
+#~ msgid "Metal"
+#~ msgstr "메탈"
+
+#~ msgid "New Age"
+#~ msgstr "뉴에이지"
+
+#~ msgid "Oldies"
+#~ msgstr "올드팝"
+
+#~ msgid "Other"
+#~ msgstr "기타"
+
+#~ msgid "Pop"
+#~ msgstr "팝"
+
+#~ msgid "R&B"
+#~ msgstr "R&B"
+
+#~ msgid "Rap"
+#~ msgstr "랩"
+
+#~ msgid "Reggae"
+#~ msgstr "레게"
+
+#~ msgid "Rock"
+#~ msgstr "록"
+
+#~ msgid "Techno"
+#~ msgstr "테크노"
+
+#~ msgid "Industrial"
+#~ msgstr "인터스트리얼"
+
+#~ msgid "Alternative"
+#~ msgstr "얼터너티브"
+
+#~ msgid "Ska"
+#~ msgstr "스카"
+
+#~ msgid "Death Metal"
+#~ msgstr "데스 메탈"
+
+#~ msgid "Pranks"
+#~ msgstr "프랭크스"
+
+#~ msgid "Soundtrack"
+#~ msgstr "사운드트랙"
+
+#~ msgid "Euro-Techno"
+#~ msgstr "유로-테크노"
+
+#~ msgid "Ambient"
+#~ msgstr "엠비엔트"
+
+#~ msgid "Trip-Hop"
+#~ msgstr "트립 합"
+
+#~ msgid "Vocal"
+#~ msgstr "보컬"
+
+#~ msgid "Jazz+Funk"
+#~ msgstr "재즈+펑크"
+
+#~ msgid "Fusion"
+#~ msgstr "퓨젼"
+
+#~ msgid "Trance"
+#~ msgstr "트랜스"
+
+#~ msgid "Classical"
+#~ msgstr "클래식"
+
+#~ msgid "Instrumental"
+#~ msgstr "기악"
+
+#~ msgid "Acid"
+#~ msgstr "에시드"
+
+#~ msgid "House"
+#~ msgstr "하우스"
+
+#~ msgid "Game"
+#~ msgstr "게임"
+
+#~ msgid "Sound Clip"
+#~ msgstr "음향 클립"
+
+#~ msgid "Gospel"
+#~ msgstr "성가"
+
+#~ msgid "Noise"
+#~ msgstr "잡음"
+
+#~ msgid "AlternRock"
+#~ msgstr "AlternRock"
+
+#~ msgid "Bass"
+#~ msgstr "베이스"
+
+#~ msgid "Soul"
+#~ msgstr "소울"
+
+#~ msgid "Punk"
+#~ msgstr "펑크"
+
+#~ msgid "Space"
+#~ msgstr "우주"
+
+#~ msgid "Meditative"
+#~ msgstr "명상"
+
+#~ msgid "Instrumental Pop"
+#~ msgstr "인스트루멘탈 팝"
+
+#~ msgid "Instrumental Rock"
+#~ msgstr "인스트루멘탈 록"
+
+#~ msgid "Ethnic"
+#~ msgstr "민족"
+
+#~ msgid "Gothic"
+#~ msgstr "고딕"
+
+#~ msgid "Darkwave"
+#~ msgstr "다크웨이브"
+
+#~ msgid "Techno-Industrial"
+#~ msgstr "인터스트리얼 테크노"
+
+#~ msgid "Electronic"
+#~ msgstr "전자음악"
+
+#~ msgid "Pop-Folk"
+#~ msgstr "팝-포크"
+
+#~ msgid "Eurodance"
+#~ msgstr "유로댄스"
+
+#~ msgid "Dream"
+#~ msgstr "드림"
+
+#~ msgid "Southern Rock"
+#~ msgstr "사우슨 록"
+
+#~ msgid "Comedy"
+#~ msgstr "코메디"
+
+#~ msgid "Cult"
+#~ msgstr "컬트"
+
+#~ msgid "Gangsta Rap"
+#~ msgstr "갱스터 랩"
+
+#~ msgid "Top 40"
+#~ msgstr "톱 40"
+
+#~ msgid "Christian Rap"
+#~ msgstr "기독교 랩"
+
+#~ msgid "Pop/Funk"
+#~ msgstr "팝/펑크"
+
+#~ msgid "Jungle"
+#~ msgstr "정글"
+
+#~ msgid "Native American"
+#~ msgstr "북미 토속"
+
+#~ msgid "Cabaret"
+#~ msgstr "카바레"
+
+#~ msgid "New Wave"
+#~ msgstr "뉴 웨이브"
+
+#~ msgid "Psychedelic"
+#~ msgstr "환각풍"
+
+#~ msgid "Rave"
+#~ msgstr "레이브"
+
+#~ msgid "Showtunes"
+#~ msgstr "쇼 음악"
+
+#~ msgid "Trailer"
+#~ msgstr "예고음악"
+
+#~ msgid "Lo-Fi"
+#~ msgstr "로-파이"
+
+#~ msgid "Tribal"
+#~ msgstr "트라이벌"
+
+#~ msgid "Acid Punk"
+#~ msgstr "에시드 펑크"
+
+#~ msgid "Acid Jazz"
+#~ msgstr "에시드 재즈"
+
+#~ msgid "Polka"
+#~ msgstr "폴카"
+
+#~ msgid "Retro"
+#~ msgstr "레트로"
+
+#~ msgid "Musical"
+#~ msgstr "뮤지컬"
+
+#~ msgid "Rock & Roll"
+#~ msgstr "록 & 롤"
+
+#~ msgid "Hard Rock"
+#~ msgstr "하드록"
+
+#~ msgid "Folk"
+#~ msgstr "포크"
+
+#~ msgid "Folk/Rock"
+#~ msgstr "포크/록"
+
+#~ msgid "National Folk"
+#~ msgstr "내쇼날 포크"
+
+#~ msgid "Swing"
+#~ msgstr "스윙"
+
+#~ msgid "Fast-Fusion"
+#~ msgstr "빠른-퓨전"
+
+#~ msgid "Bebob"
+#~ msgstr "Bebob"
+
+#~ msgid "Latin"
+#~ msgstr "라틴"
+
+#~ msgid "Revival"
+#~ msgstr "리바이벌"
+
+#~ msgid "Celtic"
+#~ msgstr "켈트"
+
+#~ msgid "Bluegrass"
+#~ msgstr "블루그래스"
+
+#~ msgid "Avantgarde"
+#~ msgstr "전위"
+
+#~ msgid "Gothic Rock"
+#~ msgstr "고딕 록"
+
+#~ msgid "Progressive Rock"
+#~ msgstr "프로그래시브 록"
+
+#~ msgid "Psychedelic Rock"
+#~ msgstr "록(환각풍)"
+
+#~ msgid "Symphonic Rock"
+#~ msgstr "록(교향악단풍)"
+
+#~ msgid "Slow Rock"
+#~ msgstr "느린 록"
+
+#~ msgid "Big Band"
+#~ msgstr "큰 밴드"
+
+#~ msgid "Chorus"
+#~ msgstr "코러스"
+
+#~ msgid "Easy Listening"
+#~ msgstr "이지 리스닝"
+
+#~ msgid "Acoustic"
+#~ msgstr "어쿠스틱"
+
+#~ msgid "Humour"
+#~ msgstr "유머"
+
+#~ msgid "Speech"
+#~ msgstr "연설"
+
+#~ msgid "Chanson"
+#~ msgstr "샹숑"
+
+#~ msgid "Opera"
+#~ msgstr "오페라"
+
+#~ msgid "Chamber Music"
+#~ msgstr "실내악"
+
+#~ msgid "Sonata"
+#~ msgstr "소나타"
+
+#~ msgid "Symphony"
+#~ msgstr "교향악"
+
+#~ msgid "Booty Bass"
+#~ msgstr "부티 배스"
+
+#~ msgid "Primus"
+#~ msgstr "프라이머스"
+
+#~ msgid "Porn Groove"
+#~ msgstr "포르노풍"
+
+#~ msgid "Satire"
+#~ msgstr "풍자"
+
+#~ msgid "Slow Jam"
+#~ msgstr "슬로우 잼"
+
+#~ msgid "Club"
+#~ msgstr "클럽"
+
+#~ msgid "Tango"
+#~ msgstr "탱고"
+
+#~ msgid "Samba"
+#~ msgstr "삼바"
+
+#~ msgid "Folklore"
+#~ msgstr "민속악"
+
+#~ msgid "Ballad"
+#~ msgstr "발라드"
+
+#~ msgid "Power Ballad"
+#~ msgstr "파워 발라드"
+
+#~ msgid "Rhythmic Soul"
+#~ msgstr "리드믹 소울"
+
+#~ msgid "Freestyle"
+#~ msgstr "프리스타일"
+
+#~ msgid "Duet"
+#~ msgstr "듀엣"
+
+#~ msgid "Punk Rock"
+#~ msgstr "펑크 록"
+
+#~ msgid "Drum Solo"
+#~ msgstr "드럼 독주"
+
+#~ msgid "A Cappella"
+#~ msgstr "아 카펠라"
+
+#~ msgid "Euro-House"
+#~ msgstr "유로-하우스"
+
+#~ msgid "Dance Hall"
+#~ msgstr "댄스홀"
+
+#~ msgid "Goa"
+#~ msgstr "인도풍"
+
+#~ msgid "Drum & Bass"
+#~ msgstr "드럼 & 베이스"
+
+#~ msgid "Club-House"
+#~ msgstr "클럽-하우스"
+
+#~ msgid "Hardcore"
+#~ msgstr "하드코어"
+
+#~ msgid "Terror"
+#~ msgstr "콩포"
+
+#~ msgid "Indie"
+#~ msgstr "인디"
+
+#~ msgid "BritPop"
+#~ msgstr "영국팝"
+
+#, fuzzy
+#~ msgid "Afro Punk"
+#~ msgstr "에시드 펑크"
+
+#~ msgid "Polsk Punk"
+#~ msgstr "Polsk 펑크"
+
+#~ msgid "Beat"
+#~ msgstr "비트"
+
+#~ msgid "Christian Gangsta Rap"
+#~ msgstr "기독교 갱스터 랩"
+
+#~ msgid "Heavy Metal"
+#~ msgstr "헤비 메탈"
+
+#~ msgid "Black Metal"
+#~ msgstr "흑인 메탈"
+
+#~ msgid "Crossover"
+#~ msgstr "크로스 오버"
+
+#~ msgid "Contemporary Christian"
+#~ msgstr "현재 기독교"
+
+#~ msgid "Christian Rock"
+#~ msgstr "기독교 록"
+
+#~ msgid "Merengue"
+#~ msgstr "메렝계"
+
+#~ msgid "Salsa"
+#~ msgstr "살사"
+
+#~ msgid "Thrash Metal"
+#~ msgstr "트래시 메탈"
+
+#~ msgid "Anime"
+#~ msgstr "만화"
+
+#~ msgid "JPop"
+#~ msgstr "일본 팝"
+
+#~ msgid "Synthpop"
+#~ msgstr "신스팝"
+
+#, fuzzy
+#~ msgid "Art Rock"
+#~ msgstr "하드록"
+
+#, fuzzy
+#~ msgid "Big Beat"
+#~ msgstr "큰 밴드"
+
+#, fuzzy
+#~ msgid "Downtempo"
+#~ msgstr "다운샘플:"
+
+#, fuzzy
+#~ msgid "Eclectic"
+#~ msgstr "전자음악"
+
+#, fuzzy
+#~ msgid "Electro"
+#~ msgstr "전자음악"
+
+#, fuzzy
+#~ msgid "Electroclash"
+#~ msgstr "전자음악"
+
+#, fuzzy
+#~ msgid "Illbient"
+#~ msgstr "엠비엔트"
+
+#, fuzzy
+#~ msgid "Industro-Goth"
+#~ msgstr "인터스트리얼"
+
+#, fuzzy
+#~ msgid "Jam Band"
+#~ msgstr "큰 밴드"
+
+#, fuzzy
+#~ msgid "Leftfield"
+#~ msgstr "Ben Gertzfield"
+
+#, fuzzy
+#~ msgid "Lounge"
+#~ msgstr "그런지"
+
+#, fuzzy
+#~ msgid "Math Rock"
+#~ msgstr "고딕 록"
+
+#, fuzzy
+#~ msgid "Post-Punk"
+#~ msgstr "Polsk 펑크"
+
+#, fuzzy
+#~ msgid "Post-Rock"
+#~ msgstr "록"
+
+#, fuzzy
+#~ msgid "Psytrance"
+#~ msgstr "트랜스"
+
+#, fuzzy
+#~ msgid "Space Rock"
+#~ msgstr "우주"
+
+#, fuzzy
+#~ msgid "Trop Rock"
+#~ msgstr "하드록"
+
+#, fuzzy
+#~ msgid "Neoclassical"
+#~ msgstr "클래식"
+
+#, fuzzy
+#~ msgid "Audio Theatre"
+#~ msgstr "오디오 장치:"
+
+#, fuzzy
+#~ msgid "Indie Rock"
+#~ msgstr "인디"
+
+#, fuzzy
+#~ msgid "G-Funk"
+#~ msgstr "펑크"
+
+#, fuzzy
+#~ msgid "Garage Rock"
+#~ msgstr "하드록"
+
+#, fuzzy
+#~ msgid "Psybient"
+#~ msgstr "엠비엔트"
+
+#~ msgid "About MPEG Layer 1/2/3 plugin"
+#~ msgstr "MPEG 레이어 1/2/3 플러그인 정보"
+
+#~ msgid ""
+#~ "mpg123 decoding engine by Michael Hipp <mh@mpg123.de>\n"
+#~ "Plugin by The XMMS team"
+#~ msgstr ""
+#~ "mpg123 디코딩 엔진(Michael Hipp <mh@mpg123.de>)\n"
+#~ "플러그인, XMMS 팀"
+
+#, c-format
+#~ msgid "MPEG Layer 1/2/3 Player %s"
+#~ msgstr "MPEG 레이어 1/2/3 연주기 %s"
+
+#~ msgid "Select the directory where you want to store the Ogg Vorbis streams:"
+#~ msgstr "Ogg Vorbis 스트림을 저장할 디렉토리를 선택하세요:"
+
+#~ msgid "Ogg Vorbis Configuration"
+#~ msgstr "Ogg Vorbis 설정"
+
+#~ msgid "Ogg Vorbis Tags:"
+#~ msgstr "Ogg Vorbis 태그:"
+
+#~ msgid "ReplayGain Settings:"
+#~ msgstr "리플레이게인 설정:"
+
+#~ msgid "Enable Clipping Prevention"
+#~ msgstr "잘림 방지 사용"
+
+#~ msgid "Enable ReplayGain"
+#~ msgstr "리플레이게인 사용"
+
+#~ msgid "ReplayGain Type:"
+#~ msgstr "리플레이게인 타입:"
+
+#~ msgid "use Track Gain/Peak"
+#~ msgstr "트랙 Gain/Peak 사용"
+
+#~ msgid "use Album Gain/Peak"
+#~ msgstr "앨범 Gain/Peak 사용"
+
+#~ msgid "Enable 6dB Boost + Hard Limiting"
+#~ msgstr "6dB 부스트 + 하드 제한 사용"
+
+#~ msgid "ReplayGain"
+#~ msgstr "리플레이게인"
+
+#, fuzzy
+#~ msgid "Channels"
+#~ msgstr "채널:"
+
+#, c-format
+#~ msgid ""
+#~ "An error occurred:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "오류 발생:\n"
+#~ "%s"
+
+#~ msgid "Error!"
+#~ msgstr "오류!"
+
+#~ msgid "Failed to modify tag"
+#~ msgstr "태그 수정 실패"
+
+#~ msgid "Ogg Vorbis Tag:"
+#~ msgstr "Ogg Vorbis 태그:"
+
+#~ msgid "Date:"
+#~ msgstr "날짜:"
+
+#~ msgid "Description:"
+#~ msgstr "설명:"
+
+#~ msgid "Location:"
+#~ msgstr "위치:"
+
+#~ msgid "Version:"
+#~ msgstr "버전:"
+
+#~ msgid "ISRC number:"
+#~ msgstr "ISRC 번호:"
+
+#~ msgid "Organization:"
+#~ msgstr "기관:"
+
+#~ msgid "Copyright:"
+#~ msgstr "사용권:"
+
+#~ msgid "Track peak:"
+#~ msgstr "트랙 peak:"
+
+#~ msgid "Album peak:"
+#~ msgstr "앨범 peak:"
+
+#~ msgid "Remove Tag"
+#~ msgstr "태그 제거"
+
+#~ msgid "Ogg Vorbis Info:"
+#~ msgstr "Ogg Vorbis 정보:"
+
+#, c-format
+#~ msgid "Nominal bitrate: %d kbps"
+#~ msgstr "명목 비트율: %d kbps"
+
+#, c-format
+#~ msgid "Ogg Vorbis Player %s"
+#~ msgstr "Ogg Vorbis 연주기 %s"
+
+#~ msgid "About Ogg Vorbis Plugin"
+#~ msgstr "Ogg Vorbis 플러그인 정보"
+
+#~ msgid ""
+#~ "Ogg Vorbis Plugin by the Xiph.org Foundation\n"
+#~ "\n"
+#~ "Original code by\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Contributions from\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "Gian-Carlo Pascutto <gcp@sjeng.org>\n"
+#~ "\n"
+#~ "Visit the Xiph.org Foundation at http://www.xiph.org/\n"
+#~ msgstr ""
+#~ "Xiph.org Foundation의 Ogg Vorbis 플러그인\n"
+#~ "\n"
+#~ "원래 코드:\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "기여한 사람:\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "Gian-Carlo Pascutto <gcp@sjeng.org>\n"
+#~ "\n"
+#~ "Xiph.org Foundation 주소 - http://www.xiph.org/\n"
+
+#~ msgid "CD Index:"
+#~ msgstr "CD 색인:"
+
+#~ msgid "Use CD Index"
+#~ msgstr "CD 색인 사용"
+
+#~ msgid "CD Index server:"
+#~ msgstr "CD 색인 서버:"
+
+#~ msgid "Automatic detection"
+#~ msgstr "자동 인식"
+
+#~ msgid "3DNow! optimized decoder"
+#~ msgstr "3DNow! 최적화된 디코더"
+
+#~ msgid "MMX optimized decoder"
+#~ msgstr "MMX 최적화된 디코더"
+
+#~ msgid "FPU decoder"
+#~ msgstr "FPU 디코더"
+
+#~ msgid "X Multimedia System"
+#~ msgstr "X 멀티미디어 시스템"
+
+#~ msgid "Latitude"
+#~ msgstr "위도"
+
+#~ msgid "Longitude"
+#~ msgstr "경도"
+
+#~ msgid "Description"
+#~ msgstr "설명"
+
+#~ msgid "CDDB"
+#~ msgstr "CDDB"
+
+#~ msgid "Unable to connect to CDDB-server"
+#~ msgstr "CDDB 서버에 연결할 수 없습니다"
+
+#~ msgid ""
+#~ "Can't get server list from the current CDDB-server\n"
+#~ "Unsupported CDDB protocol level"
+#~ msgstr ""
+#~ "현재 CDDB 서버에서 서버 목록을 얻을 수 없습니다\n"
+#~ "지원되지 않는 CDDB 프로토콜을 사용합니다"
+
+#~ msgid "No site information available"
+#~ msgstr "사이트 정보가 없습니다"
+
+#~ msgid "CDDB servers"
+#~ msgstr "CDDB 서버"
+
+#~ msgid "Get server list"
+#~ msgstr "서버 목록 가져옴"
+
+#~ msgid "/Load/Preset"
+#~ msgstr "/읽기/설정"
+
+#~ msgid "/Load/Default"
+#~ msgstr "/읽기/기본값"
+
+#~ msgid "/Load/-"
+#~ msgstr "/읽기/-"
+
+#~ msgid "/Load/Zero"
+#~ msgstr "/읽기/없음"
+
+#~ msgid "/Save"
+#~ msgstr "/저장"
+
+#~ msgid "/Save/Preset"
+#~ msgstr "/저장/설정"
+
+#~ msgid "/Save/Auto-load preset"
+#~ msgstr "/저장/자동-읽기 설정"
+
+#~ msgid "/Save/Default"
+#~ msgstr "/저장/기본값"
+
+#~ msgid "/Save/-"
+#~ msgstr "/저장/-"
+
+#~ msgid "/Save/To file"
+#~ msgstr "/저장/파일"
+
+#~ msgid "/Delete"
+#~ msgstr "/지우기"
+
+#~ msgid "/Delete/Preset"
+#~ msgstr "/지우기/설정"
+
+#~ msgid "/Delete/Auto-load preset"
+#~ msgstr "/지우기/자동-읽기 설정"
+
+#~ msgid "/Configure Equalizer"
+#~ msgstr "/이퀄라이져 설정"
+
+#~ msgid "/Preferences"
+#~ msgstr "/선택사항"
+
+#~ msgid "/-"
+#~ msgstr "/-"
+
+#~ msgid "/Repeat"
+#~ msgstr "/반복"
+
+#~ msgid "/Shuffle"
+#~ msgstr "/뒤섞임"
+
+#~ msgid "/File Info"
+#~ msgstr "/파일 정보"
+
+#~ msgid "/Visualization Mode/Analyzer"
+#~ msgstr "/시각효과 모드/스펙트럼"
+
+#~ msgid "/Visualization Mode/Scope"
+#~ msgstr "/시각효과 모드/파형"
+
+#~ msgid "/Visualization Mode/Off"
+#~ msgstr "/시각효과 모드/끄기"
+
+#~ msgid "/Analyzer Mode/Normal"
+#~ msgstr "/스펙트럼 모드/일반"
+
+#~ msgid "/Analyzer Mode/Fire"
+#~ msgstr "/스펙트럼 모드/화염"
+
+#~ msgid "/Analyzer Mode/-"
+#~ msgstr "/스펙트럼 모드/-"
+
+#~ msgid "/Analyzer Mode/Lines"
+#~ msgstr "/스펙트럼 모드/선"
+
+#~ msgid "/Analyzer Mode/Bars"
+#~ msgstr "/스펙트럼 모드/막대기"
+
+#~ msgid "/Analyzer Mode/Peaks"
+#~ msgstr "/스펙트럼 모드/꼭지점"
+
+#~ msgid "/Scope Mode/Line Scope"
+#~ msgstr "/파형 모드/선 파형"
+
+#~ msgid "/WindowShade VU Mode/Normal"
+#~ msgstr "/창줄임 VU 모드/일반"
+
+#~ msgid "/WindowShade VU Mode/Smooth"
+#~ msgstr "/창줄임 VU 모드/부드러움"
+
+#~ msgid "/Analyzer Falloff/Slowest"
+#~ msgstr "/스펙트럼 감소/최대한 느리게"
+
+#~ msgid "/Analyzer Falloff/Slow"
+#~ msgstr "/스펙트럼 감소/느리게"
+
+#~ msgid "/Analyzer Falloff/Medium"
+#~ msgstr "/스펙트럼 감소/느리게/중간"
+
+#~ msgid "/Analyzer Falloff/Fast"
+#~ msgstr "/스펙트럼 감소/빠르게"
+
+#~ msgid "/Analyzer Falloff/Fastest"
+#~ msgstr "/스펙트럼 감소/최대한 빠르게"
+
+#~ msgid "/Peaks Falloff/Slowest"
+#~ msgstr "/최고점 감소/최대한 느리게"
+
+#~ msgid "/Peaks Falloff/Slow"
+#~ msgstr "/최고점 감소/느리게"
+
+#~ msgid "/Peaks Falloff/Medium"
+#~ msgstr "/최고점 감소/중간"
+
+#~ msgid "/Peaks Falloff/Fast"
+#~ msgstr "/최고점 감소/빠르게"
+
+#~ msgid "/Peaks Falloff/Fastest"
+#~ msgstr "/최고점 감소/최대한 빠르게"
+
+#~ msgid "/Visualization plugins"
+#~ msgstr "/시각효과 플러그인"
+
+#~ msgid "/About XMMS"
+#~ msgstr "/XMMS 정보"
+
+#~ msgid "/Main Window"
+#~ msgstr "/기본 창"
+
+#~ msgid "/Options"
+#~ msgstr "/옵션"
+
+#~ msgid "/Playback/Previous"
+#~ msgstr "/연주/이전곡"
+
+#~ msgid "/Playback/Play"
+#~ msgstr "/연주/연주"
+
+#~ msgid "/Playback/Pause"
+#~ msgstr "/연주/일시정지"
+
+#~ msgid "/Playback/Stop"
+#~ msgstr "/연주/정지"
+
+#~ msgid "/Playback/Next"
+#~ msgstr "/연주/다음"
+
+#~ msgid "/Playback/-"
+#~ msgstr "/연주/-"
+
+#~ msgid "/Playback/Jump to Time"
+#~ msgstr "/연주/시간 이동"
+
+#~ msgid "/Playback/Jump to File"
+#~ msgstr "/연주/파일 이동"
+
+#~ msgid "GLib does not support threads."
+#~ msgstr "GLib이 쓰레드를 지원하지 않습니다."
+
+#, c-format
+#~ msgid ""
+#~ "Sorry, your GTK+ version (%d.%d.%d) doesn't work with XMMS.\n"
+#~ "Please use GTK+ %s or newer.\n"
+#~ msgstr ""
+#~ "사용 중인 GTK+ 버젼 (%d.%d.%d)에서는 XMMS가 동작하지 않습니다.\n"
+#~ "GTK+ %s 이상을 사용하세요.\n"
+
+#~ msgid "/Sort List/By Title"
+#~ msgstr "/목록 정렬/곡명 순"
+
+#~ msgid "/Sort List/By Filename"
+#~ msgstr "/목록 정렬/파일명 순"
+
+#~ msgid "/Sort List/By Date"
+#~ msgstr "/목록 정렬/날짜 순"
+
+#~ msgid "/Sort Selection/By Title"
+#~ msgstr "/선택 정렬/곡명 순"
+
+#~ msgid "/Sort Selection/By Filename"
+#~ msgstr "/선택 정렬/파일명 순"
+
+#~ msgid "/Sort Selection/By Path + Filename"
+#~ msgstr "/선택 정렬/경로 + 파일명 순"
+
+#~ msgid "/Sort Selection/By Date"
+#~ msgstr "/선택 정렬/날짜 순"
+
+#~ msgid "/Add"
+#~ msgstr "/더하기"
+
+#~ msgid "/Add/File"
+#~ msgstr "/더하기/파일"
+
+#~ msgid "/Add/Directory"
+#~ msgstr "/더하기/디렉토리"
+
+#~ msgid "/Add/Url"
+#~ msgstr "/더하기/URL"
+
+#~ msgid "/Remove/Crop"
+#~ msgstr "/지우기/Crop"
+
+#~ msgid "/Remove/All"
+#~ msgstr "/지우기/모두"
+
+#~ msgid "/Remove/Misc"
+#~ msgstr "/지우기/기타"
+
+#~ msgid "/Selection/Select None"
+#~ msgstr "/선택/모두 선택 해제"
+
+#~ msgid "/Selection/Invert Selection"
+#~ msgstr "/선택/선택 반전"
+
+#~ msgid "/Selection/-"
+#~ msgstr "/선택/-"
+
+#~ msgid "/Playlist"
+#~ msgstr "/연주목록"
+
+#~ msgid "/Playlist/Load List"
+#~ msgstr "/연주목록/목록 읽기"
+
+#~ msgid "/Playlist/Save List"
+#~ msgstr "/연주목록/목록 저장"
+
+#~ msgid "Use fontsets (Enable for multi-byte charset support)"
+#~ msgstr "폰트셋 사용하기 (멀티 바이트 지원 설정)"

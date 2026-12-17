@@ -1,55 +1,71 @@
-# Prerequisites
-*.d
-
-# Object files
+/ABOUT-NLS
+/aclocal.m4
+/autom4te.cache/
+*~
+/compile
+/config.guess
+/config.h.in
+/config.rpath
+/config.sub
+/configure
+/depcomp
+/install-sh
+/ltmain.sh
+/missing
+/mkinstalldirs
+/m4/*
+!/m4/xmms.m4
+stamp-h[0-9]*
+Makefile.in
+Makefile
+/config.cache
+/config.h
+/config.log
+/config.status
+/libtool
+/xmms.1
+/wmxmms.1
+/xmms.spec
+/xmms-config
+/xmms/i18n.h
+/po/*.gmo
+/po/Makefile.in.in
+/po/Makevars.template
+/po/POTFILES
+/po/Rules-quot
+/po/boldquot.sed
+/po/en@boldquot.header
+/po/en@quot.header
+/po/insert-header.sin
+/po/quot.sed
+/po/remove-potcdate.sed
+/po/remove-potcdate.sin
+/po/stamp-po
+/po/xmms.pot
+.deps/
+.libs/
 *.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
 *.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
+*.la
 *.so
-*.so.*
-*.dylib
+/xmms/xmms
+/wmxmms/wmxmms
+/xmms-*.tar.gz
+/xmms-*.tar.bz2
+/deb-build/
+*.deb
+*.ddeb
+*.changes
+*.buildinfo
+/debian/.debhelper/
+/debian/tmp/
+/debian/xmms/
+/debian/xmms-dev/
+/debian/libxmms/
+/debian/files
+/debian/*.substvars
+/debian/*.debhelper
+/debian/*.debhelper.log
+/debian/debhelper-build-stamp
 
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+/cscope.*

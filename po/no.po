@@ -1,0 +1,5157 @@
+# XMMS Cross platform multimedia player.
+# Copyright (c) 1999 Free Software Foundation, Inc.
+# Håvard Kvålen <havardk@xmms.org>, 2000,2003
+# Espen Skoglund <esk@ira.uka.de>, 2000
+# Terje Bjerkelia <terje@bjerkelia.com>, 2000,2002
+# Andreas Bergstrøm <abergstr(at)halden.net>, 2000
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xmms 1.2.7\n"
+"Report-Msgid-Bugs-To: http://bugs.xmms.org\n"
+"POT-Creation-Date: 2026-12-11 13:06+0100\n"
+"PO-Revision-Date: 2004-01-17 00:55+0100\n"
+"Last-Translator: Håvard Kvålen <havardk@xmms.org>\n"
+"Language-Team: Norwegian <no@li.org>\n"
+"Language: no\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Effect/echo_plugin/echo.c:47
+#, c-format
+msgid "Echo Plugin %s"
+msgstr "Echo Plugin %s"
+
+#: Effect/echo_plugin/gui.c:8
+msgid ""
+"Echo Plugin\n"
+"By Johan Levin 1999.\n"
+"\n"
+"Surround echo by Carl van Schaik 1999"
+msgstr ""
+"Ekko-Plugin\n"
+"\n"
+"av Johan Levin 1999.\n"
+"\n"
+"Surround ekko av Carl van Schaik 1999"
+
+#: Effect/echo_plugin/gui.c:24
+msgid "About Echo Plugin"
+msgstr "Om Ekko-plugin"
+
+#: Effect/echo_plugin/gui.c:25 Effect/echo_plugin/gui.c:144
+#: Effect/stereo_plugin/stereo.c:69 Effect/stereo_plugin/stereo.c:145
+#: Effect/surround/surround.c:484 Effect/surround/surround.c:672
+#: Effect/voice/about.c:36 General/ir/about.c:54 General/ir/configure.c:303
+#: General/ir/configure.c:481 General/joystick/about.c:37
+#: General/joystick/configure.c:293 General/song_change/song_change.c:309
+#: Input/cdaudio/configure.c:727 Input/ffmpeg/configure.c:279
+#: Input/ffmpeg/configure.c:647 Input/mod/plugin.c:124 Input/mod/plugin.c:713
+#: Input/tonegen/tonegen.c:55 Output/OSS/about.c:47 Output/OSS/configure.c:353
+#: Output/disk_writer/disk_writer.c:912 Output/esd/about.c:46
+#: Output/esd/configure.c:214 Output/pipewire/pipewire.c:103
+#: Output/pipewire/pipewire.c:259 Output/pulse/pulse.c:107
+#: Output/pulse/pulse.c:323 Output/solaris/about.c:26
+#: Output/solaris/configure.c:291 Output/sun/about.c:38
+#: Output/sun/configure.c:605 Output/alsa/about.c:48
+#: Output/alsa/configure.c:463 Visualization/blur_scope/config.c:110
+#: Visualization/opengl_spectrum/configure.c:87 libxmms/util.c:95
+#: xmms/equalizer.c:1650 xmms/equalizer.c:1670 xmms/equalizer.c:1737
+#: xmms/equalizer.c:1759 xmms/equalizer.c:2061 xmms/input.c:219
+#: xmms/main.c:3662 xmms/playlistwin.c:953 xmms/playlistwin.c:1078
+#: xmms/playlistwin.c:1734 xmms/playlistwin.c:1798 xmms/prefswin.c:513
+#: xmms/prefswin.c:1482 xmms/util.c:639 xmms/util.c:1026
+msgid "Ok"
+msgstr "Ok"
+
+#: Effect/echo_plugin/gui.c:84
+msgid "Configure Echo"
+msgstr "Konfigurer Ekko"
+
+#: Effect/echo_plugin/gui.c:97
+msgid "Delay: (ms)"
+msgstr "Forsinkelse: (ms)"
+
+#: Effect/echo_plugin/gui.c:102
+msgid "Feedback: (%)"
+msgstr "Feedback: (%)"
+
+#: Effect/echo_plugin/gui.c:107
+msgid "Volume: (%)"
+msgstr "Lydstyrke: (%)"
+
+#: Effect/echo_plugin/gui.c:130
+msgid "Surround echo"
+msgstr "Surround ekko"
+
+#: Effect/echo_plugin/gui.c:152 Effect/stereo_plugin/stereo.c:154
+#: Effect/surround/surround.c:678 General/ir/configure.c:310
+#: General/ir/configure.c:488 General/joystick/configure.c:300
+#: General/song_change/song_change.c:315 Input/cdaudio/configure.c:736
+#: Input/ffmpeg/configure.c:652 Input/mod/plugin.c:720
+#: Output/OSS/configure.c:359 Output/disk_writer/disk_writer.c:919
+#: Output/esd/configure.c:221 Output/pipewire/pipewire.c:264
+#: Output/pulse/pulse.c:328 Output/solaris/configure.c:303
+#: Output/sun/configure.c:613 Output/alsa/configure.c:469
+#: Visualization/blur_scope/config.c:117
+#: Visualization/opengl_spectrum/configure.c:93 xmms/equalizer.c:1651
+#: xmms/equalizer.c:1671 xmms/equalizer.c:1738 xmms/equalizer.c:1760
+#: xmms/equalizer.c:2065 xmms/main.c:1468 xmms/playlistwin.c:1017
+#: xmms/playlistwin.c:1211 xmms/playlistwin.c:1799 xmms/prefswin.c:1486
+#: xmms/util.c:659 xmms/util.c:1025
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: Effect/echo_plugin/gui.c:159 Effect/stereo_plugin/stereo.c:161
+#: Effect/surround/surround.c:683 General/joystick/configure.c:306
+#: Output/solaris/configure.c:298 xmms/equalizer.c:2071 xmms/prefswin.c:1490
+msgid "Apply"
+msgstr "Bruk"
+
+#: Effect/stereo_plugin/stereo.c:30
+msgid ""
+"Extra Stereo Plugin\n"
+"\n"
+"By Johan Levin 1999."
+msgstr ""
+"Ekstra-stereo-plugin\n"
+"\n"
+"av Johan Levin 1999."
+
+#: Effect/stereo_plugin/stereo.c:42
+#, c-format
+msgid "Extra Stereo Plugin %s"
+msgstr "Extra Stereo Plugin %s"
+
+#: Effect/stereo_plugin/stereo.c:68
+msgid "About Extra Stereo Plugin"
+msgstr "Om Extra-stereo-plugin"
+
+#: Effect/stereo_plugin/stereo.c:122
+msgid "Configure Extra Stereo"
+msgstr "Konfigurer extra-stereo"
+
+#: Effect/stereo_plugin/stereo.c:124
+msgid "Effect intensity:"
+msgstr "Effektintensitet:"
+
+#: Effect/surround/surround.c:161
+#, fuzzy, c-format
+msgid "Surround Plugin %s"
+msgstr "eSound Output Plugin %s"
+
+#: Effect/surround/surround.c:473
+#, fuzzy
+msgid "About Surround Plugin"
+msgstr "Om ESounD-plugin"
+
+#: Effect/surround/surround.c:474
+msgid ""
+"Surround plugin\n"
+"By Eric Koldeweij 2026\n"
+"\n"
+"Spreads stereo over 3.0, 4.0, 5.0, 5.1, 6.1 or 7.1\n"
+"speakers: the front speakers play the stereo\n"
+"channels, the centre both, the left surround\n"
+"speakers the left and the right surround speakers\n"
+"the right channel; the LFE channel gets both,\n"
+"optionally low-pass filtered.\n"
+"Works on stereo audio only, mono and surround input are\n"
+"passed unchanged."
+msgstr ""
+
+#: Effect/surround/surround.c:593
+#, fuzzy
+msgid "Surround Configuration"
+msgstr "Mikmod-konfigurasjon"
+
+#: Effect/surround/surround.c:603
+msgid "Speakers:"
+msgstr ""
+
+#: Effect/surround/surround.c:604
+msgid "Layout:"
+msgstr ""
+
+#: Effect/surround/surround.c:614
+msgid "The surround setup to emulate."
+msgstr ""
+
+#: Effect/surround/surround.c:618
+msgid "Centre level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:621
+msgid "Level of the centre channel,No effect on the 4.0 layout."
+msgstr ""
+
+#: Effect/surround/surround.c:625
+#, fuzzy
+msgid "Surround level (%):"
+msgstr "Surround ekko"
+
+#: Effect/surround/surround.c:628
+msgid "Level of the surround channels"
+msgstr ""
+
+#: Effect/surround/surround.c:631
+#, fuzzy
+msgid "Surround delay (ms):"
+msgstr "Surround ekko"
+
+#: Effect/surround/surround.c:635
+msgid ""
+"Delays the surround channels to make the sound seem to come from the front. "
+"50ms maximum.\n"
+"0 = off, 10-20 ms is typical."
+msgstr ""
+
+#: Effect/surround/surround.c:642
+msgid "LFE (subwoofer):"
+msgstr ""
+
+#: Effect/surround/surround.c:643
+msgid "LFE level (%):"
+msgstr ""
+
+#: Effect/surround/surround.c:646
+msgid "Level of the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:649
+#, fuzzy
+msgid "Low-pass filter"
+msgstr "Last filer"
+
+#: Effect/surround/surround.c:652
+msgid "Only send low frequencies to the LFE channel."
+msgstr ""
+
+#: Effect/surround/surround.c:655
+msgid "Cutoff frequency (Hz):"
+msgstr ""
+
+#: Effect/surround/surround.c:659
+msgid "Cutoff frequency of the low-pass filter in Hz "
+msgstr ""
+
+#: Effect/voice/about.c:32
+msgid "About Voice Removal Plugin"
+msgstr "Om Voice-Removal-Plugin"
+
+#: Effect/voice/about.c:33
+msgid ""
+"XMMS Voice Removal Plugin\n"
+"\n"
+"A simple voice removal plugin by Anders Carlsson <andersca@gnu.org>"
+msgstr ""
+"XMMS Voice-Removal-Plugin\n"
+"\n"
+"En enkel stemmefjernings-plugin av Anders Carlsson <andersca@gnu.org>"
+
+#: Effect/voice/voice.c:31
+#, c-format
+msgid "Voice removal plugin %s"
+msgstr "Voice removal plugin %s"
+
+#: General/ir/about.c:30 xmms/prefswin.c:1049 xmms/prefswin.c:1083
+#: xmms/prefswin.c:1151 xmms/prefswin.c:1206 xmms/prefswin.c:1266
+msgid "About"
+msgstr "Om"
+
+#: General/ir/about.c:38
+msgid "XMMS IRman Plugin:"
+msgstr "XMMS IRman-Plugin:"
+
+#: General/ir/about.c:44
+msgid ""
+"Created by Charles Sielski <stray@teklabs.net>\n"
+"Control XMMS with your TV / VCR / Stereo remote \n"
+"IRman page - http://www.evation.com/irman/"
+msgstr ""
+"Laget av Charles Sielski <stray@teklabs.net>\n"
+"Kontroller XMMS med TV- / Video- / Stereo-fjernkontroll \n"
+"IRman-hjemmeside - http://www.evation.com/irman/"
+
+#: General/ir/configure.c:27 xmms/main.c:3057 xmms/util.c:955
+msgid "Play"
+msgstr "Spill"
+
+#: General/ir/configure.c:27 General/joystick/configure.c:25 xmms/main.c:3059
+msgid "Stop"
+msgstr "Stopp"
+
+#: General/ir/configure.c:27 xmms/main.c:3058
+msgid "Pause"
+msgstr "Pause"
+
+#: General/ir/configure.c:28
+msgid "Prev"
+msgstr "Forrige"
+
+#: General/ir/configure.c:28 xmms/main.c:3060
+msgid "Next"
+msgstr "Neste"
+
+#: General/ir/configure.c:28
+msgid "Vol +"
+msgstr "Lyd +"
+
+#: General/ir/configure.c:29
+msgid "Seek -5s"
+msgstr "Søk -5s"
+
+#: General/ir/configure.c:29
+msgid "Seek +5s"
+msgstr "Søk +5s"
+
+#: General/ir/configure.c:29
+msgid "Vol -"
+msgstr "Lyd -"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:27 xmms/main.c:2968
+msgid "Shuffle"
+msgstr "Omstokking"
+
+#: General/ir/configure.c:30 General/joystick/configure.c:28 xmms/main.c:2967
+msgid "Repeat"
+msgstr "Gjenta"
+
+#: General/ir/configure.c:30 xmms/playlistwin.c:316 xmms/prefswin.c:1411
+msgid "Playlist"
+msgstr "Spilleliste"
+
+#: General/ir/configure.c:31
+msgid "+100"
+msgstr "+100"
+
+#: General/ir/configure.c:35
+msgid "0"
+msgstr "0"
+
+#: General/ir/configure.c:35
+msgid "1"
+msgstr "1"
+
+#: General/ir/configure.c:35
+msgid "2"
+msgstr "2"
+
+#: General/ir/configure.c:35
+msgid "3"
+msgstr "3"
+
+#: General/ir/configure.c:35
+msgid "4"
+msgstr "4"
+
+#: General/ir/configure.c:36
+msgid "5"
+msgstr "5"
+
+#: General/ir/configure.c:36
+msgid "6"
+msgstr "6"
+
+#: General/ir/configure.c:36
+msgid "7"
+msgstr "7"
+
+#: General/ir/configure.c:36
+msgid "8"
+msgstr "8"
+
+#: General/ir/configure.c:36
+msgid "9"
+msgstr "9"
+
+#: General/ir/configure.c:210
+#, c-format
+msgid "`%s' Button Setup"
+msgstr "`%s' Knappeoppsett"
+
+#: General/ir/configure.c:220
+msgid "Enter code or use remote"
+msgstr "Tast inn kode eller bruk fjernkontroll"
+
+#: General/ir/configure.c:358
+msgid "XMMS IRman Configuration"
+msgstr "XMMS IRman konfigurasjon"
+
+#: General/ir/configure.c:372 Input/cdaudio/configure.c:457
+#: Input/cdaudio/configure.c:465 Output/pipewire/pipewire.c:229
+#: Output/pulse/pulse.c:297
+msgid "Device:"
+msgstr "Enhet:"
+
+#: General/ir/configure.c:381
+msgid "Device: "
+msgstr "Enhet: "
+
+#: General/ir/configure.c:391
+msgid "IR code length: "
+msgstr "IR-kodelengde:"
+
+#: General/ir/configure.c:404
+msgid "Controls:"
+msgstr "Styring:"
+
+#: General/ir/configure.c:444
+msgid "Playlists:"
+msgstr "Spilleliste:"
+
+#: General/ir/configure.c:473 Input/ffmpeg/configure.c:521
+msgid "General"
+msgstr "Generelt"
+
+#: General/ir/ir.c:50
+#, c-format
+msgid "IRman Control %s"
+msgstr "IRman Control %s"
+
+#: General/ir/ir.c:208
+#, c-format
+msgid "unable to open port `%s' (%s)\n"
+msgstr "kan ikke åpne port `%s' (%s)\n"
+
+#: General/joystick/about.c:30
+msgid "About Joystick Driver"
+msgstr "Om Joystick-driveren"
+
+#: General/joystick/about.c:31
+msgid ""
+"Joystick Control Plugin\n"
+"\n"
+"Created by Tim Ferguson <timf@dgs.monash.edu.au>.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"5+ button support by Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"Control XMMS with one or two joysticks.\n"
+msgstr ""
+"Joystickstyrings-plugin\n"
+"\n"
+"av Tim Ferguson <timf@dgs.monash.edu.au>.\n"
+"http://www.dgs.monash.edu.au/~timf/\n"
+"\n"
+"støtte for 5+ knapper av Justin Wake <justin@globalsoft.com.au>\n"
+"\n"
+"Kontroller XMMS ved hjelp av en eller to joysticker.\n"
+
+#: General/joystick/configure.c:25
+msgid "Play/Pause"
+msgstr "Avspilling/Pause"
+
+#: General/joystick/configure.c:25
+msgid "Next Track"
+msgstr "Neste sang"
+
+#: General/joystick/configure.c:25
+msgid "Prev Track"
+msgstr "Forrige sang"
+
+#: General/joystick/configure.c:26
+msgid "Fwd 5 tracks"
+msgstr "5 spor forrover"
+
+#: General/joystick/configure.c:26
+msgid "Back 5 tracks"
+msgstr "5 spor bakover"
+
+#: General/joystick/configure.c:26
+msgid "Volume Up"
+msgstr "Øk lydstyrke"
+
+#: General/joystick/configure.c:27
+msgid "Volume Down"
+msgstr "Senk lydstyrke"
+
+#: General/joystick/configure.c:27
+msgid "Forward 5s"
+msgstr "5s forrover"
+
+#: General/joystick/configure.c:27
+msgid "Rewind 5s"
+msgstr "5s bakover"
+
+#: General/joystick/configure.c:28
+msgid "Alternate"
+msgstr "Alternativ"
+
+#: General/joystick/configure.c:28
+msgid "Nothing"
+msgstr "Ingenting"
+
+#: General/joystick/configure.c:103
+msgid "XMMS Joystick Configuration"
+msgstr "XMMS joystick-konfigurasjon"
+
+#: General/joystick/configure.c:127
+msgid "Devices:"
+msgstr "Enheter:"
+
+#: General/joystick/configure.c:137
+msgid "Joystick 1:"
+msgstr "Joystick 1:"
+
+#: General/joystick/configure.c:149
+msgid "Joystick 2:"
+msgstr "Joystick 2:"
+
+#: General/joystick/configure.c:161
+msgid "Sensitivity (10-32767):"
+msgstr "Sensitivitet (10-32767):"
+
+#: General/joystick/configure.c:192
+msgid "Directionals:"
+msgstr "Retninger"
+
+#: General/joystick/configure.c:224
+msgid "Directionals (alternate):"
+msgstr "Retninger (alternativ)"
+
+#: General/joystick/configure.c:256
+msgid "Buttons:"
+msgstr "Knapper:"
+
+#: General/joystick/configure.c:267
+#, c-format
+msgid "Button %d:"
+msgstr "Knapp %d:"
+
+#: General/joystick/joy.c:59
+#, c-format
+msgid "Joystick Control %s"
+msgstr "Joystick kontroll %s"
+
+#: General/joystick/joy.c:169
+msgid "Joystick Control"
+msgstr "Joystick kontroll"
+
+#: General/joystick/joy.c:247 General/joystick/joy.c:323
+msgid ""
+"\n"
+"Joystick Control: error reading"
+msgstr ""
+"\n"
+"Joystick kontroll: feil ved lesing"
+
+#: General/song_change/song_change.c:46
+#, c-format
+msgid "Song Change %s"
+msgstr "Sangskifte %s"
+
+#: General/song_change/song_change.c:132 xmms/prefswin.c:504
+msgid "Warning"
+msgstr "Varsel"
+
+#: General/song_change/song_change.c:143
+msgid ""
+"Filename and song title tags should be inside double quotes (\").  Not doing "
+"so might be a security risk.  Continue anyway?"
+msgstr ""
+"Filnavn og tittel bør være innenfor anførselstegn (\").  Hvis de ikke er det "
+"kan det være en sikkerhetsrissiko.  Vil du fortsette likevel?"
+
+#: General/song_change/song_change.c:156 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "Yes"
+msgstr "Ja"
+
+#: General/song_change/song_change.c:166 Input/ffmpeg/ffmpeg.c:1751
+#: Input/ffmpeg/ffmpeg.c:1752 Input/ffmpeg/ffmpeg.c:1753
+msgid "No"
+msgstr "Nei"
+
+#: General/song_change/song_change.c:234
+msgid "Song Change Configuration"
+msgstr "Sangskifte-konfigurasjon"
+
+#: General/song_change/song_change.c:241
+msgid "Song change"
+msgstr "Sangskifte"
+
+#: General/song_change/song_change.c:247
+msgid "Playlist end"
+msgstr "Spilleliste-slutt"
+
+#: General/song_change/song_change.c:254
+#, c-format
+msgid ""
+"Shell-command to run when xmms changes song.  It can optionally include the "
+"string %%s which will be replaced by the new song title."
+msgstr ""
+"Shell-kommando som skal kjøres når XMMS skifter til ny sang.  Denne "
+"kommandoen kan også inkludere strengen %%s som vil bli byttet ut med sangens "
+"tittel."
+
+#: General/song_change/song_change.c:267 General/song_change/song_change.c:291
+msgid "Command:"
+msgstr "Kommando:"
+
+#: General/song_change/song_change.c:281
+msgid "Shell-command to run when xmms reaches the end of the playlist."
+msgstr "Shell-kommando som skal kjøres når XMMS når slutten av en spilleliste."
+
+#: Input/cdaudio/cdaudio.c:163
+#, c-format
+msgid "CD Audio Player %s"
+msgstr "CD Audio Player %s"
+
+#: Input/cdaudio/cdaudio.c:851 Input/cdaudio/cdaudio.c:861
+#, c-format
+msgid "CD Audio Track %02u"
+msgstr "CD Audio spor %02u"
+
+#: Input/cdaudio/cddb.c:883 xmms/about.c:356 xmms/equalizer.c:1817
+#: xmms/equalizer.c:1833 xmms/input.c:447 xmms/main.c:1895 xmms/skinwin.c:125
+#: xmms/util.c:949
+msgid "Close"
+msgstr "Lukk"
+
+#: Input/cdaudio/cdinfo.c:158 Input/cdaudio/cdinfo.c:159
+#: Input/cdaudio/cdinfo.c:160
+msgid "(unknown)"
+msgstr "(ukjent)"
+
+#: Input/cdaudio/configure.c:235 Input/cdaudio/configure.c:251
+#: Input/cdaudio/configure.c:624
+#, c-format
+msgid "Drive %d"
+msgstr "Spiller %d"
+
+#: Input/cdaudio/configure.c:305
+#, c-format
+msgid ""
+"Failed to open device %s\n"
+"Error: %s\n"
+"\n"
+msgstr ""
+"Klarte ikke å åpne enheten %s\n"
+"Feil: %s.\n"
+"\n"
+
+#: Input/cdaudio/configure.c:316
+msgid ""
+"Failed to read \"Table of Contents\"\n"
+"Maybe no disc in the drive?\n"
+"\n"
+msgstr ""
+"Klarte ikke å lese \"innholdsfortegnelse\"\n"
+"Ingen CD i spilleren?\n"
+"\n"
+
+#: Input/cdaudio/configure.c:322
+#, c-format
+msgid ""
+"Device %s OK.\n"
+"Disc has %d tracks"
+msgstr ""
+"Enhet %s er OK.\n"
+"CD-en har %d spor."
+
+#: Input/cdaudio/configure.c:340
+#, c-format
+msgid " (%d data tracks)"
+msgstr "(%d dataspor)"
+
+#: Input/cdaudio/configure.c:344
+#, c-format
+msgid ""
+"\n"
+"Total length: %d:%.2d\n"
+msgstr ""
+"\n"
+"Total lengde: %d:%.2d\n"
+
+#: Input/cdaudio/configure.c:352
+msgid "Digital audio extraction not tested as the disc has no audio tracks\n"
+msgstr "Digital avspilling ble ikke testet da platen ikke har noen lydspor\n"
+
+#: Input/cdaudio/configure.c:377
+msgid ""
+"Digital audio extraction test: OK\n"
+"\n"
+msgstr ""
+"Digital avspillingstest: OK\n"
+"\n"
+
+#: Input/cdaudio/configure.c:383
+#, c-format
+msgid ""
+"Digital audio extraction test failed: %s\n"
+"\n"
+msgstr ""
+"Digital avspillingstest feilet: %s\n"
+"\n"
+
+#: Input/cdaudio/configure.c:399
+#, c-format
+msgid ""
+"Failed to check directory %s\n"
+"Error: %s"
+msgstr ""
+"Klarte ikke å sjekke katalogen %s\n"
+"Feil: %s"
+
+#: Input/cdaudio/configure.c:408
+#, c-format
+msgid "Error: %s exists, but is not a directory"
+msgstr "Feil: %s eksisterer, men er ikke en katalog"
+
+#: Input/cdaudio/configure.c:413
+#, c-format
+msgid "Directory %s OK."
+msgstr "Katalog %s OK."
+
+#: Input/cdaudio/configure.c:474
+msgid "Directory:"
+msgstr "Katalog:"
+
+#: Input/cdaudio/configure.c:483
+msgid "Play mode:"
+msgstr "Avspillingsmodus:"
+
+#: Input/cdaudio/configure.c:489
+msgid "Analog"
+msgstr "Analog"
+
+# FIXME
+#: Input/cdaudio/configure.c:493
+msgid "Digital audio extraction"
+msgstr "Digital"
+
+#: Input/cdaudio/configure.c:503
+msgid "Volume control:"
+msgstr "Volumkontroll:"
+
+#: Input/cdaudio/configure.c:509
+msgid "No mixer"
+msgstr "Ingen mikser"
+
+#: Input/cdaudio/configure.c:512
+msgid "CD-ROM drive"
+msgstr "CDROM-spiller"
+
+#: Input/cdaudio/configure.c:515
+msgid "OSS mixer"
+msgstr "OSS-mikser"
+
+#: Input/cdaudio/configure.c:548
+msgid "Check drive..."
+msgstr "Sjekk spiller..."
+
+#: Input/cdaudio/configure.c:554
+msgid "Remove drive"
+msgstr "Fjern drev"
+
+#: Input/cdaudio/configure.c:600
+msgid "CD Audio Player Configuration"
+msgstr "CD Audio spiller-konfigurasjon"
+
+#: Input/cdaudio/configure.c:635
+msgid "Add drive"
+msgstr "Legg til drev"
+
+#: Input/cdaudio/configure.c:646
+msgid "Device"
+msgstr "Enhet"
+
+#: Input/cdaudio/configure.c:655
+msgid "CDDB:"
+msgstr "CDDB:"
+
+#: Input/cdaudio/configure.c:666
+msgid "Use CDDB"
+msgstr "Benytt CDDB"
+
+#: Input/cdaudio/configure.c:670
+msgid "Show network window"
+msgstr "Vis nettverksvindu"
+
+#: Input/cdaudio/configure.c:680
+msgid "CDDB server:"
+msgstr "CDDB tjener"
+
+#: Input/cdaudio/configure.c:691
+msgid "Track names:"
+msgstr "Sangnavn:"
+
+#: Input/cdaudio/configure.c:697 Input/ffmpeg/configure.c:526
+msgid "Override generic titles"
+msgstr "Overstyr standard tittel"
+
+#: Input/cdaudio/configure.c:710
+msgid "Name format:"
+msgstr "Navneformat:"
+
+#: Input/cdaudio/configure.c:720
+msgid "CD Info"
+msgstr "CD-info"
+
+#: Input/ffmpeg/configure.c:269
+#, c-format
+msgid ""
+"XMMS FFmpeg driver\n"
+"\n"
+"Plays the audio formats of FFmpeg (libavformat %s, libavcodec %s)\n"
+"that the other input plugins don't handle: AAC, ALAC, AC-3, Opus,\n"
+"Musepack, Monkey's Audio, WMA, RealAudio, VQF, WavPack and more.\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"Author: Eric Koldeweij (eric@no-sense.net)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:279
+#, fuzzy
+msgid "About FFmpeg Input Plugin"
+msgstr "Input-plugins"
+
+#: Input/ffmpeg/configure.c:418 Output/OSS/configure.c:309
+#: Output/esd/configure.c:169 Output/pipewire/pipewire.c:239
+#: Output/pulse/pulse.c:306 Output/solaris/configure.c:256
+#: Output/sun/configure.c:285
+msgid "Buffering:"
+msgstr "Buffering:"
+
+#: Input/ffmpeg/configure.c:422
+msgid "Buffer size (kb):"
+msgstr "Bufferstørrelse (kB):"
+
+#: Input/ffmpeg/configure.c:425 Output/OSS/configure.c:330
+#: Output/esd/configure.c:196 Output/solaris/configure.c:277
+#: Output/sun/configure.c:316
+msgid "Pre-buffer (percent):"
+msgstr "Pre-Buffer (prosent):"
+
+#: Input/ffmpeg/configure.c:428
+msgid "Proxy:"
+msgstr "Proxy:"
+
+#: Input/ffmpeg/configure.c:429
+msgid "Use proxy"
+msgstr "Benytt proxy"
+
+#: Input/ffmpeg/configure.c:439 Output/esd/configure.c:111
+#: Output/esd/configure.c:142
+msgid "Host:"
+msgstr "Vert:"
+
+#: Input/ffmpeg/configure.c:443 Output/esd/configure.c:151
+msgid "Port:"
+msgstr "Port:"
+
+#: Input/ffmpeg/configure.c:445
+msgid "Use authentication"
+msgstr "Benytt autentisering"
+
+#: Input/ffmpeg/configure.c:455
+msgid "Username:"
+msgstr "Brukernavn:"
+
+#: Input/ffmpeg/configure.c:459
+msgid "Password:"
+msgstr "Passord:"
+
+#: Input/ffmpeg/configure.c:468
+msgid "Save stream to disk:"
+msgstr "Lagre strøm på disk:"
+
+#: Input/ffmpeg/configure.c:469
+msgid "Save stream to disk"
+msgstr "Lagre strøm på disk"
+
+#: Input/ffmpeg/configure.c:472
+msgid ""
+"The stream is saved as received, named after the station or the URL, with "
+"the extension of its format"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:479
+#, fuzzy
+msgid "Select directory"
+msgstr "Velg katalog som skal legges til:"
+
+#: Input/ffmpeg/configure.c:483 Output/disk_writer/disk_writer.c:864
+msgid "Path:"
+msgstr "Filsti:"
+
+#: Input/ffmpeg/configure.c:488
+#, fuzzy
+msgid "Stream titles:"
+msgstr "Lagre strøm på disk:"
+
+#: Input/ffmpeg/configure.c:489
+#, fuzzy
+msgid "Show SHOUTcast/Icecast stream titles"
+msgstr "Slå på SHOUT/Icecast tittel-streaming"
+
+#: Input/ffmpeg/configure.c:508
+#, fuzzy
+msgid "FFmpeg Configuration"
+msgstr "Mikmod-konfigurasjon"
+
+#: Input/ffmpeg/configure.c:522
+msgid "Streaming"
+msgstr "Streaming"
+
+#: Input/ffmpeg/configure.c:525 Input/ffmpeg/ffmpeg.c:1833
+msgid "Title:"
+msgstr "Tittel:"
+
+#: Input/ffmpeg/configure.c:536 xmms/prefswin.c:1463
+msgid "Title format:"
+msgstr "Navneformat:"
+
+#: Input/ffmpeg/configure.c:546
+#, fuzzy
+msgid "ReplayGain:"
+msgstr "ReplayGain"
+
+#: Input/ffmpeg/configure.c:547
+msgid "Use ReplayGain information from the tags"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:550
+msgid ""
+"REPLAYGAIN_* tags, Opus R128 gain tags and the gain fields in Musepack "
+"headers"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:562
+msgid "Gain:"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:565
+#, fuzzy
+msgid "Track"
+msgstr "Neste sang"
+
+#: Input/ffmpeg/configure.c:567 libxmms/titlestring.c:318
+msgid "Album"
+msgstr "Album"
+
+#: Input/ffmpeg/configure.c:571
+msgid "Falls back to the album gain if a file has no track gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:573
+msgid "Falls back to the track gain if a file has no album gain"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:579
+msgid "Preamp (dB):"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:585
+msgid ""
+"Added to the ReplayGain value; files without ReplayGain tags are not changed"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:590
+msgid "Prevent clipping (uses the peak tags)"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:596 Output/pipewire/pipewire.c:221
+#: Output/pulse/pulse.c:269
+#, fuzzy
+msgid "Output:"
+msgstr "Ouput porter:"
+
+#: Input/ffmpeg/configure.c:597
+msgid "Dither after ReplayGain and equalizer"
+msgstr ""
+
+#: Input/ffmpeg/configure.c:600
+msgid ""
+"Lossless files are played at their own bit depth, lossy files at 24 bit.  "
+"When ReplayGain or the equalizer change the samples, they are dithered "
+"instead of rounded."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:607
+#, fuzzy
+msgid "Detect file type by:"
+msgstr "Avgjør filtype:"
+
+#: Input/ffmpeg/configure.c:608
+msgid "Content"
+msgstr "Innhold"
+
+#: Input/ffmpeg/configure.c:610
+msgid "Extension"
+msgstr "Filendelse"
+
+#: Input/ffmpeg/configure.c:612
+msgid "Extension and content"
+msgstr "Innhold og filendelse"
+
+#: Input/ffmpeg/configure.c:614
+msgid ""
+"Open every file added to the playlist and let FFmpeg look for an audio "
+"stream.  Finds files with any name, but adding large directories is slow.  "
+"WAV and module files are then played by FFmpeg too."
+msgstr ""
+
+#: Input/ffmpeg/configure.c:620
+msgid ""
+"Files with a known extension are accepted by name, all other files are "
+"opened and checked."
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:166
+#, fuzzy, c-format
+msgid "FFmpeg %s input plugin"
+msgstr "ALSA %s output-plugin"
+
+#: Input/ffmpeg/ffmpeg.c:1701 Input/mod/plugin.c:576
+msgid "Stereo"
+msgstr "Stereo"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Joint stereo"
+msgstr "Joint Stereo"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Dual channel"
+msgstr "Dobbel kanal"
+
+#: Input/ffmpeg/ffmpeg.c:1701
+msgid "Single channel"
+msgstr "Enkel kanal"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "None"
+msgstr "Ingen"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "50/15 ms"
+msgstr "50/15 ms"
+
+#: Input/ffmpeg/ffmpeg.c:1705
+msgid "Reserved"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1705
+#, fuzzy
+msgid "CCITT J.17"
+msgstr "CCIT J.17"
+
+#: Input/ffmpeg/ffmpeg.c:1747
+#, fuzzy, c-format
+msgid ""
+"MPEG-%s Layer %d, %s\n"
+"Error protection: %s\n"
+"Copyright: %s\n"
+"Original: %s\n"
+"Emphasis: %s"
+msgstr ""
+"%s\n"
+"Error protection: %s\n"
+"Copyright: %s\n"
+"Original: %s\n"
+"Emphasis: %s"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Album gain"
+msgstr "Album"
+
+#: Input/ffmpeg/ffmpeg.c:1769
+#, fuzzy
+msgid "Track gain"
+msgstr "Sangnavn"
+
+#: Input/ffmpeg/ffmpeg.c:1773
+#, c-format
+msgid ", peak %.4f"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1784
+#, fuzzy
+msgid "ReplayGain:\n"
+msgstr "ReplayGain"
+
+#: Input/ffmpeg/ffmpeg.c:1813 xmms/input.c:412
+msgid "Filename:"
+msgstr "Filnavn:"
+
+#: Input/ffmpeg/ffmpeg.c:1826
+#, fuzzy
+msgid "Tags:"
+msgstr "ID3-tags:"
+
+#: Input/ffmpeg/ffmpeg.c:1834
+msgid "Artist:"
+msgstr "Artist:"
+
+#: Input/ffmpeg/ffmpeg.c:1835
+msgid "Album:"
+msgstr "Album:"
+
+#: Input/ffmpeg/ffmpeg.c:1836
+msgid "Comment:"
+msgstr "Kommentar:"
+
+#: Input/ffmpeg/ffmpeg.c:1837
+msgid "Year:"
+msgstr "År:"
+
+#: Input/ffmpeg/ffmpeg.c:1838
+msgid "Track number:"
+msgstr "Sangnummer:"
+
+#: Input/ffmpeg/ffmpeg.c:1839
+msgid "Genre:"
+msgstr "Sjanger:"
+
+#: Input/ffmpeg/ffmpeg.c:1846
+msgid "OK"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1852
+#, fuzzy
+msgid "Stream Info:"
+msgstr "Streaming"
+
+#: Input/ffmpeg/ffmpeg.c:1881 xmms/input.c:401
+#, c-format
+msgid "File Info - %s"
+msgstr "Filinfo - %s"
+
+#: Input/ffmpeg/ffmpeg.c:1913
+#, c-format
+msgid "Format: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1915
+#, c-format
+msgid "Codec: %s"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1917
+#, c-format
+msgid "Channels: %d"
+msgstr "Kanaler: %d"
+
+#: Input/ffmpeg/ffmpeg.c:1919
+#, c-format
+msgid "Bits per sample: %d"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1920
+msgid "Bits per sample: lossy"
+msgstr ""
+
+#: Input/ffmpeg/ffmpeg.c:1921
+#, c-format
+msgid "Samplerate: %d Hz"
+msgstr "Samplerate: %d Hz"
+
+#: Input/ffmpeg/ffmpeg.c:1924
+#, fuzzy, c-format
+msgid "Length: %d:%02d"
+msgstr "Lengde: %d:%.2d"
+
+#: Input/ffmpeg/ffmpeg.c:1927
+#, fuzzy
+msgid "File size: %"
+msgstr "Filstørrelse: %d B"
+
+#: Input/ffmpeg/ffmpeg.c:1931
+#, fuzzy, c-format
+msgid "Encoder: %s"
+msgstr "Dekoder:"
+
+#: Input/ffmpeg/ffmpeg.c:1950
+#, fuzzy
+msgid "Bitrate: variable, average %"
+msgstr ""
+"Bitrate: variabel,\n"
+"Gjennomsnitt: %d kB/s"
+
+#: Input/ffmpeg/ffmpeg.c:1957 Input/ffmpeg/ffmpeg.c:1965
+#, fuzzy
+msgid "Bitrate: %"
+msgstr "Bitrate: %d kB/s"
+
+#: Input/ffmpeg/stream.c:506
+#, c-format
+msgid "PRE-BUFFERING: %dKB/%dKB"
+msgstr "PRE-BUFFERING: %dKB/%dKB"
+
+#: Input/ffmpeg/stream.c:643
+#, fuzzy
+msgid "CONNECTING"
+msgstr "KOBLER OPP TIL %s:%d"
+
+#: Input/mod/plugin.c:87
+msgid "About mikmod plugin"
+msgstr "Om Mikmod-plugin"
+
+#: Input/mod/plugin.c:114
+msgid ""
+"Mikmod Plugin\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"Ported to xmms by J. Nick Koston"
+msgstr ""
+"Mikmod-Plugin\n"
+"http://www.multimania.com/miodrag/mikmod/\n"
+"Tilrettelagt for XMMS av J. Nick Koston"
+
+#: Input/mod/plugin.c:191
+#, c-format
+msgid "MikMod Player %s"
+msgstr "MikMod Player %s"
+
+#: Input/mod/plugin.c:442
+msgid "Couldn't load mod"
+msgstr "Kunne ikke laste modul"
+
+#: Input/mod/plugin.c:507
+msgid "MikMod Configuration"
+msgstr "Mikmod-konfigurasjon"
+
+#: Input/mod/plugin.c:532
+msgid "Resolution:"
+msgstr "Oppløsning:"
+
+#: Input/mod/plugin.c:543
+msgid "16 bit"
+msgstr "16 bit"
+
+#: Input/mod/plugin.c:554
+msgid "8 bit"
+msgstr "8 bit"
+
+#: Input/mod/plugin.c:565
+msgid "Channels:"
+msgstr "Kanaler:"
+
+#: Input/mod/plugin.c:587
+msgid "Mono"
+msgstr "Mono"
+
+#: Input/mod/plugin.c:598
+msgid "Downsample:"
+msgstr "Nedsampling:"
+
+#: Input/mod/plugin.c:609
+msgid "1:1 (44 kHz)"
+msgstr "1:1 (44 kHz)"
+
+#: Input/mod/plugin.c:620
+msgid "1:2 (22 kHz)"
+msgstr "1:2 (22 kHz)"
+
+#: Input/mod/plugin.c:631
+msgid "1:4 (11 kHz)"
+msgstr "1:4 (11 kHz)"
+
+#: Input/mod/plugin.c:646
+msgid "Look for hidden patterns in modules "
+msgstr "Se etter gjemte spor i modulene"
+
+#: Input/mod/plugin.c:656
+msgid "Use surround mixing"
+msgstr "Benytt surround-mixing"
+
+#: Input/mod/plugin.c:666
+msgid "Force volume fade at the end of the module"
+msgstr "Juster alltid ned lydstyrken ved slutten av en modul"
+
+#: Input/mod/plugin.c:676
+msgid "Use interpolation"
+msgstr "Benytt interpolasjon"
+
+#: Input/mod/plugin.c:686
+msgid "Default panning separation"
+msgstr "Standard balansefordeling"
+
+#: Input/mod/plugin.c:698
+msgid "Quality"
+msgstr "Kvalitet"
+
+#: Input/mod/plugin.c:703 xmms/equalizer.c:2013 xmms/equalizer.c:2049
+#: xmms/main.c:3053 xmms/prefswin.c:1285 xmms/prefswin.c:1397
+#: xmms/prefswin.c:1404
+msgid "Options"
+msgstr "Opsjoner"
+
+#: Input/tonegen/tonegen.c:49
+msgid "About Tone Generator"
+msgstr "Om tonegenerator"
+
+#: Input/tonegen/tonegen.c:51
+#, fuzzy
+msgid ""
+"Sine tone generator by Haavard Kvaalen <havardk@xmms.org>\n"
+"Modified by Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"To use it, add a URL: tone://frequency1;frequency2;frequency3;...\n"
+"e.g. tone://2000;2005 to play a 2000Hz tone and a 2005Hz tone"
+msgstr ""
+"Sinus tonegenerator av Håvard Kvålen <havardk@xmms.org>\n"
+"Modifisert av Daniel J. Peng <danielpeng@bigfoot.com>\n"
+"\n"
+"For å bruke denne, legg til en URL: tone://frekvens1;frekvens2;"
+"frekvens3;...\n"
+"f.eks. tone://2000;2005 for å spille en 2000Hz og en 2005Hz tone"
+
+#: Input/tonegen/tonegen.c:189
+msgid "Tone Generator: "
+msgstr "Tonegenerator: "
+
+#: Input/tonegen/tonegen.c:300
+#, c-format
+msgid "Tone Generator %s"
+msgstr "Tonegenerator %s"
+
+#: Input/wav/wav.c:57
+#, c-format
+msgid "Wave Player %s"
+msgstr "Wave Player %s"
+
+#: Output/OSS/OSS.c:44
+#, c-format
+msgid "OSS Driver %s"
+msgstr "OSS Driver %s"
+
+#: Output/OSS/about.c:32
+msgid "About OSS Driver"
+msgstr "Om OSS-driver"
+
+#: Output/OSS/about.c:33
+msgid ""
+"XMMS OSS Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"XMMS OSS-driver\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+
+#: Output/OSS/configure.c:156
+#, c-format
+msgid "Default (%s)"
+msgstr "Standardvalg (%s)"
+
+#: Output/OSS/configure.c:178 Output/pipewire/pipewire.c:135
+#: Output/pulse/pulse.c:141 Output/pulse/pulse.c:281 xmms/equalizer.c:136
+#: xmms/equalizer.c:148
+msgid "Default"
+msgstr "Standardvalg"
+
+#: Output/OSS/configure.c:203
+msgid "OSS Driver configuration"
+msgstr "OSS-driver-konfigurasjon"
+
+#: Output/OSS/configure.c:217 Output/sun/configure.c:210
+#: Output/alsa/configure.c:338
+msgid "Audio device:"
+msgstr "Audio-enhet:"
+
+#: Output/OSS/configure.c:236 Output/OSS/configure.c:281
+msgid "Use alternate device:"
+msgstr "Bruk alternativ enhet:"
+
+#: Output/OSS/configure.c:262 Output/sun/configure.c:247
+#: Output/alsa/configure.c:401
+msgid "Mixer device:"
+msgstr "Mikser-enhet:"
+
+#: Output/OSS/configure.c:307 Output/solaris/configure.c:254
+#: Output/sun/configure.c:274
+msgid "Devices"
+msgstr "Enheter"
+
+#: Output/OSS/configure.c:321 Output/esd/configure.c:182
+#: Output/solaris/configure.c:268 Output/sun/configure.c:298
+msgid "Buffer size (ms):"
+msgstr "Bufferstørrelse (ms):"
+
+#: Output/OSS/configure.c:337 Output/esd/configure.c:207
+#: Output/solaris/configure.c:284 Output/sun/configure.c:330
+msgid "Buffering"
+msgstr "Buffering"
+
+#: Output/OSS/configure.c:338
+msgid "Mixer Settings:"
+msgstr "Mikser-innstillinger:"
+
+#: Output/OSS/configure.c:343
+msgid "Volume controls Master not PCM"
+msgstr "Lydstyrke kontrollerer Master, ikke PCM"
+
+#: Output/OSS/configure.c:346 Output/sun/configure.c:422
+msgid "Mixer"
+msgstr "Mikser"
+
+#: Output/disk_writer/disk_writer.c:215
+#, c-format
+msgid "Disk Writer Plugin %s"
+msgstr "Disk Writer Plugin %s"
+
+#: Output/disk_writer/disk_writer.c:270
+#, c-format
+msgid ""
+"The file \"%s\" already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:274
+#, fuzzy
+msgid "Disk Writer"
+msgstr "Disk Writer Plugin %s"
+
+#: Output/disk_writer/disk_writer.c:393
+msgid ""
+"You cannot use the Disk Writer plugin\n"
+"when you're running in realtime mode."
+msgstr ""
+"Disk-writer-plugin kan ikke benyttes\n"
+"ved kjøring i realtime-modus."
+
+#: Output/disk_writer/disk_writer.c:791
+msgid "Select the directory where you want to store the output files:"
+msgstr "Velg katalogen hvor du ønsker å lagre output-filene:"
+
+#: Output/disk_writer/disk_writer.c:853
+msgid "Disk Writer Configuration"
+msgstr "Disk writer-konfigurasjon"
+
+#: Output/disk_writer/disk_writer.c:879 xmms/prefswin.c:1421
+#: xmms/prefswin.c:1440
+msgid "Browse"
+msgstr "Velg"
+
+#: Output/disk_writer/disk_writer.c:886
+msgid "Apply the active effect plugin"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:889
+msgid ""
+"Write the audio as processed by the effect plugin selected in the "
+"preferences.  Takes effect from the next song."
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:895
+msgid "Write 16-bit WAV files only"
+msgstr ""
+
+#: Output/disk_writer/disk_writer.c:898
+msgid ""
+"Convert 24-bit audio to 16 bit instead of writing 24-bit WAV files.  Takes "
+"effect from the next song."
+msgstr ""
+
+#: Output/esd/about.c:31
+msgid "About ESounD Plugin"
+msgstr "Om ESounD-plugin"
+
+#: Output/esd/about.c:32
+msgid ""
+"XMMS ESounD Plugin\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+msgstr ""
+"XMMS ESounD-plugin\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+
+#: Output/esd/configure.c:101
+msgid "ESD Plugin configuration"
+msgstr "ESD-plugin-konfigurasjon"
+
+#: Output/esd/configure.c:123
+msgid "Use remote host"
+msgstr "Benytt fjernvert"
+
+#: Output/esd/configure.c:130
+msgid "Volume controls OSS mixer"
+msgstr "Lydstyrke kontrollerer OSS mikser"
+
+#: Output/esd/configure.c:167
+msgid "Server"
+msgstr "Tjener"
+
+#: Output/esd/esd.c:44
+#, c-format
+msgid "eSound Output Plugin %s"
+msgstr "eSound Output Plugin %s"
+
+#: Output/pipewire/pipewire.c:49
+#, fuzzy, c-format
+msgid "PipeWire %s output plugin"
+msgstr "ALSA %s output-plugin"
+
+#: Output/pipewire/pipewire.c:100
+#, fuzzy
+msgid "About PipeWire Output Plugin"
+msgstr "Output-plugin"
+
+#: Output/pipewire/pipewire.c:101
+msgid ""
+"XMMS PipeWire output plugin\n"
+"\n"
+"Plays audio directly through PipeWire."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:212
+#, fuzzy
+msgid "PipeWire Configuration"
+msgstr "Disk writer-konfigurasjon"
+
+#: Output/pipewire/pipewire.c:234
+msgid "The PipeWire sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/pipewire/pipewire.c:245 Output/pulse/pulse.c:312
+#, fuzzy
+msgid "Buffer length (ms):"
+msgstr "Bufferstørrelse (ms):"
+
+#: Output/pipewire/pipewire.c:250
+msgid ""
+"Audio buffered by XMMS ahead of PipeWire.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:49
+#, fuzzy, c-format
+msgid "PulseAudio %s output plugin"
+msgstr "ALSA %s output-plugin"
+
+#: Output/pulse/pulse.c:104
+#, fuzzy
+msgid "About PulseAudio Output Plugin"
+msgstr "eSound Output Plugin %s"
+
+#: Output/pulse/pulse.c:105
+msgid ""
+"PulseAudio output plugin\n"
+"\n"
+"Plays audio through a PulseAudio sound server."
+msgstr ""
+
+#: Output/pulse/pulse.c:260
+#, fuzzy
+msgid "PulseAudio Configuration"
+msgstr "Mikmod-konfigurasjon"
+
+#: Output/pulse/pulse.c:277
+#, fuzzy
+msgid "Server:"
+msgstr "Tjener"
+
+#: Output/pulse/pulse.c:289
+msgid ""
+"Leave empty to use the default server.  Changes take effect for the next "
+"song."
+msgstr ""
+
+#: Output/pulse/pulse.c:302
+msgid "The PulseAudio sink to play to.  Changes take effect for the next song."
+msgstr ""
+
+#: Output/solaris/Sun.c:31
+#, c-format
+msgid "Solaris audio plugin %s"
+msgstr "Solaris plugin %s"
+
+#: Output/solaris/about.c:22
+msgid "About Solaris Audio Driver"
+msgstr "Om Solaris-plugin"
+
+#: Output/solaris/about.c:23
+msgid ""
+"XMMS Solaris Audio Driver\n"
+"\n"
+"Written by John Riddoch (jr@scms.rgu.ac.uk)\n"
+"with help from many contributors."
+msgstr ""
+"XMMS Solaris Audio Driver\n"
+"\n"
+"Skrevet av John Riddoch (jr@scms.rgu.ac.uk)\n"
+"med hjelp fra mange andre."
+
+#: Output/solaris/configure.c:116
+#, c-format
+msgid "Default - %s"
+msgstr "Standardvalg - %s"
+
+#: Output/solaris/configure.c:139
+#, c-format
+msgid "Soundcard #%d - %s"
+msgstr "Lydkort nr. %d - %s"
+
+#: Output/solaris/configure.c:172
+msgid "Configure Solaris driver"
+msgstr "Konfigurer Solaris-plugin"
+
+#: Output/solaris/configure.c:213
+msgid "Always use AUDIODEV environment variable"
+msgstr "Bruk alltid AUDIODEV environment-variablen"
+
+#: Output/solaris/configure.c:219
+msgid "Output ports:"
+msgstr "Ouput porter:"
+
+#: Output/solaris/configure.c:229
+msgid "Line out"
+msgstr "Linje ut"
+
+#: Output/solaris/configure.c:230
+msgid "Headphones"
+msgstr "Hodetelefoner"
+
+#: Output/solaris/configure.c:231
+msgid "Internal speaker"
+msgstr "Intern høytaler"
+
+#: Output/sun/about.c:34
+msgid "About the Sun Driver"
+msgstr "Om Sun-driver"
+
+#: Output/sun/about.c:35
+msgid ""
+"XMMS BSD Sun Driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"Maintainer: <vedge at csoft.org>.\n"
+msgstr ""
+"XMMS BSD Sun-driver\n"
+"\n"
+"Copyright (c) 2001 CubeSoft Communications, Inc.\n"
+"Maintainer: <vedge at csoft.org>.\n"
+
+#: Output/sun/configure.c:228
+msgid "Audio control device:"
+msgstr "Audio kontrollenhet:"
+
+#: Output/sun/configure.c:375
+msgid "Volume controls device:"
+msgstr "Volumkontrollenhet:"
+
+#: Output/sun/configure.c:388
+msgid "XMMS uses mixer exclusively."
+msgstr "XMMS bruker mikseren eksklusivt."
+
+#: Output/sun/configure.c:523
+msgid "Status"
+msgstr "Status"
+
+#: Output/sun/configure.c:584
+msgid "Sun driver configuration"
+msgstr "Sun-driver-konfigurasjon"
+
+#: Output/sun/sun.c:51
+#, c-format
+msgid "BSD Sun Driver %s"
+msgstr "BSD Sun-driver %s"
+
+#: Output/alsa/about.c:32
+msgid "About ALSA Driver"
+msgstr "Om Alsa-driver"
+
+#: Output/alsa/about.c:33
+msgid ""
+"XMMS ALSA Driver\n"
+"\n"
+" This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA.\n"
+"Author: Matthieu Sozeau (mattam@altern.org)"
+msgstr ""
+"XMMS ALSA-driver\n"
+"\n"
+"This program is free software; you can redistribute it and/or modify\n"
+"it under the terms of the GNU General Public License as published by\n"
+"the Free Software Foundation; either version 2 of the License, or\n"
+"(at your option) any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
+"Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307,\n"
+"USA."
+
+#: Output/alsa/alsa.c:44
+#, c-format
+msgid "ALSA %s output plugin"
+msgstr "ALSA %s output-plugin"
+
+#: Output/alsa/configure.c:163
+#, c-format
+msgid "Card %d (not present)"
+msgstr ""
+
+#: Output/alsa/configure.c:203
+msgid "Unknown soundcard"
+msgstr "Ukjent lydkort"
+
+#: Output/alsa/configure.c:259
+#, c-format
+msgid "Default PCM device (%s)"
+msgstr "Standardvalg (%s)"
+
+#: Output/alsa/configure.c:325
+msgid "ALSA Driver configuration"
+msgstr "ALSA-driver-konfigurasjon"
+
+#: Output/alsa/configure.c:362
+msgid "Mixer:"
+msgstr "Mikser:"
+
+#: Output/alsa/configure.c:370
+#, fuzzy
+msgid "Use software volume control"
+msgstr "Volumkontroll:"
+
+#: Output/alsa/configure.c:384
+msgid "Mixer card:"
+msgstr "Mikser-kort:"
+
+#: Output/alsa/configure.c:407
+msgid "Device settings"
+msgstr "Enhetsinnstillinger:"
+
+#: Output/alsa/configure.c:409
+msgid "Advanced settings:"
+msgstr "Avanserte innstillinger:"
+
+#: Output/alsa/configure.c:422
+msgid "Buffer time (ms):"
+msgstr "Bufferstørrelse (ms):"
+
+#: Output/alsa/configure.c:436
+msgid "Period time (ms):"
+msgstr "Periodetid (ms):"
+
+#: Output/alsa/configure.c:450
+msgid "Mmap mode"
+msgstr "Mmap modus"
+
+#: Output/alsa/configure.c:456
+msgid "Advanced settings"
+msgstr "Avanserte innstillinger"
+
+#: Visualization/blur_scope/blur_scope.c:64
+#, c-format
+msgid "Blur Scope %s"
+msgstr "Blur Scope %s"
+
+#: Visualization/blur_scope/blur_scope.c:184
+msgid "Blur scope"
+msgstr "Blur scope"
+
+#: Visualization/blur_scope/config.c:78
+msgid "Color Entry"
+msgstr "Fargeinngang"
+
+#: Visualization/blur_scope/config.c:86
+#: Visualization/opengl_spectrum/configure.c:61
+msgid "Options:"
+msgstr "Opsjoner:"
+
+#: Visualization/opengl_spectrum/configure.c:53
+msgid "OpenGL Spectrum configuration"
+msgstr "OpenGL spektrum konfigurasjon"
+
+#: Visualization/opengl_spectrum/configure.c:67
+#, fuzzy
+msgid "Full screen"
+msgstr "3DFX Fullscreen mode"
+
+#: Visualization/opengl_spectrum/configure.c:70
+msgid ""
+"Show the spectrum analyzer full screen.  While it is shown, F switches "
+"between full screen and a window and Escape leaves full screen."
+msgstr ""
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:128
+#: Visualization/opengl_spectrum/opengl_spectrum.c:129
+msgid "OpenGL Spectrum analyzer"
+msgstr "OpenGL spektrumanalyserer"
+
+#: Visualization/opengl_spectrum/opengl_spectrum.c:161
+#, c-format
+msgid "OpenGL Spectrum analyzer %s"
+msgstr "OpenGL spektrumanalyserer %s"
+
+#: Visualization/sanalyzer/spectrum.c:66
+#, c-format
+msgid "Simple spectrum analyzer %s"
+msgstr "Simple spectrum analyzer %s"
+
+#: Visualization/sanalyzer/spectrum.c:115
+msgid "Spectrum analyzer"
+msgstr "Spektrumanalyserer"
+
+#: libxmms/dirbrowser.c:61
+#, fuzzy
+msgid "_Cancel"
+msgstr "Avbryt"
+
+#: libxmms/dirbrowser.c:62
+msgid "_OK"
+msgstr ""
+
+#: libxmms/titlestring.c:317
+msgid "Performer/Artist"
+msgstr "Performer/Artist"
+
+#: libxmms/titlestring.c:319
+msgid "Genre"
+msgstr "Sjanger"
+
+#: libxmms/titlestring.c:320
+msgid "File name"
+msgstr "Filnavn"
+
+#: libxmms/titlestring.c:321
+msgid "File path"
+msgstr "Filsti"
+
+#: libxmms/titlestring.c:322
+msgid "File extension"
+msgstr "Filendelse"
+
+#: libxmms/titlestring.c:323
+msgid "Track name"
+msgstr "Sangnavn"
+
+#: libxmms/titlestring.c:324
+msgid "Track number"
+msgstr "Sangnummer"
+
+#: libxmms/titlestring.c:325
+msgid "Date"
+msgstr "Dato"
+
+#: libxmms/titlestring.c:326
+msgid "Year"
+msgstr "År"
+
+#: libxmms/titlestring.c:327
+msgid "Comment"
+msgstr "Kommentar"
+
+#: libxmms/util.c:95
+msgid "Error"
+msgstr "Feil"
+
+#: wmxmms/getopt.c:676 xmms/getopt.c:676
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr "%s: opsjon `%s' er tvetydig\n"
+
+#: wmxmms/getopt.c:707 xmms/getopt.c:707
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr "%s: opsjon `--%s' tillater ingen argumenter\n"
+
+#: wmxmms/getopt.c:714 xmms/getopt.c:714
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr "%s: opsjon `%c%s' tillater ingen argumenter\n"
+
+#: wmxmms/getopt.c:736 wmxmms/getopt.c:957 xmms/getopt.c:736 xmms/getopt.c:957
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr "%s: opsjon `%s' behøver et argument\n"
+
+#: wmxmms/getopt.c:774 xmms/getopt.c:774
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr "%s: ukjent opsjon `--%s'\n"
+
+#: wmxmms/getopt.c:780 xmms/getopt.c:780
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr "%s: ukjent opsjon `%c%s'\n"
+
+#: wmxmms/getopt.c:811 xmms/getopt.c:811
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr "%s: ulovlig opsjon -- %c\n"
+
+#: wmxmms/getopt.c:816 xmms/getopt.c:816
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr "%s: ugyldig opsjon -- %c\n"
+
+#: wmxmms/getopt.c:849 wmxmms/getopt.c:1019 xmms/getopt.c:849
+#: xmms/getopt.c:1019
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr "%s: opsjon behøver et argument -- %c\n"
+
+#: wmxmms/getopt.c:912 xmms/getopt.c:912
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr "%s: opsjon `-W %s' et tvetydig\n"
+
+#: wmxmms/getopt.c:937 xmms/getopt.c:937
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr "%s: opsjon `-W %s' tillater ikke argumenter\n"
+
+#: wmxmms/wmxmms.c:812
+#, c-format
+msgid "ERROR: Couldn't find %s\n"
+msgstr "FEIL: Kunne ikke finne %s\n"
+
+#: wmxmms/wmxmms.c:904
+#, c-format
+msgid ""
+"Usage: %s [options]\n"
+"\n"
+"Options:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tDisplay this text and exit.\n"
+"-g, --geometry\t\tSet the geometry (for example +20+20)\n"
+"-s, --session\t\tSet the xmms session to use (Default: 0)\n"
+"-c, --command\t\tCommand to launch xmms (Default: xmms)\n"
+"-i, --icon\t\tSet the icon to use when xmms is not running\n"
+"-n, --single\t\tOnly a single click is needed to start xmms\n"
+"-t, --title\t\tDisplay song title when mouse is in window\n"
+"-v, --version\t\tDisplay version information and exit\n"
+"\n"
+msgstr ""
+"Bruk: %s [opsjoner]\n"
+"\n"
+"Opsjoner:\n"
+"--------\n"
+"\n"
+"-h, --help\t\tVis denne teksten og avslutt\n"
+"-g, --geometry\t\tSet geometri (f.eks. +20+20)\n"
+"-s, --session\t\tVelg XMMS sesjon (Standardvalg: 0)\n"
+"-c, --command\t\tKommando for å starte xmms (Standardvalg: xmms)\n"
+"-i, --icon\t\tVelg ikon som skal benyttes når XMMS ikke kjører\n"
+"-n, --single\t\tKun et enkelt klikk behøver for å starte XMMS\n"
+"-t, --title\t\tVis sangtittel når muspekeren er over vinduet\n"
+"-v, --version\t\tVis versjonsinfo og avlsutt\n"
+"\n"
+
+#: xmms/about.c:29
+msgid "Main Programming:"
+msgstr "Hovedprogrammering:"
+
+#: xmms/about.c:30
+msgid "Peter Alm"
+msgstr "Peter Alm"
+
+#: xmms/about.c:32
+msgid "Additional Programming:"
+msgstr "Annen programmering:"
+
+#: xmms/about.c:34 xmms/about.c:179
+msgid "Haavard Kvaalen"
+msgstr "Håvard Kvålen"
+
+#: xmms/about.c:35
+msgid "Derrik Pates"
+msgstr "Derrik Pates"
+
+#: xmms/about.c:37
+msgid "With Additional Help:"
+msgstr "Med ytterligere hjelp av:"
+
+#: xmms/about.c:38
+msgid "Tony Arcieri"
+msgstr "Tony Arcieri"
+
+#: xmms/about.c:39
+msgid "Sean Atkinson"
+msgstr "Sean Atkinson"
+
+#: xmms/about.c:40 xmms/about.c:134
+msgid "Jorn Baayen"
+msgstr "Jorn Baayen"
+
+#: xmms/about.c:41
+msgid "James M. Cape"
+msgstr "James M. Cape"
+
+#: xmms/about.c:42
+msgid "Anders Carlsson (effect plugins)"
+msgstr "Anders Carlsson (effect plugins)"
+
+#: xmms/about.c:43
+msgid "Chun-Chung Chen (xfont patch)"
+msgstr "Chun-Chung Chen (xfont patch)"
+
+#: xmms/about.c:44
+msgid "Tim Ferguson (joystick plugin)"
+msgstr "Tim Ferguson (joystick plugin)"
+
+#: xmms/about.c:45
+msgid "Ben Gertzfield"
+msgstr "Ben Gertzfield"
+
+#: xmms/about.c:46
+msgid "Vesa Halttunen"
+msgstr "Vesa Halttunen"
+
+#: xmms/about.c:47
+msgid "Logan Hanks"
+msgstr "Logan Hanks"
+
+#: xmms/about.c:48
+msgid "Eric L. Hernes (FreeBSD patches)"
+msgstr "Eric L. Hernes (FreeBSD patcher)"
+
+#: xmms/about.c:49
+msgid "Ville Herva"
+msgstr "Ville Herva"
+
+#: xmms/about.c:50
+msgid "higway (MMX)"
+msgstr "higway (MMX)"
+
+#: xmms/about.c:51
+#, fuzzy
+msgid "Michael Hipp and others (original MPG123 engine)"
+msgstr "Michael Hipp og andre (MPG123 engine)"
+
+#: xmms/about.c:53
+msgid "Olle Hallnas (compiling fixes)"
+msgstr "Olle Hällnäs (compiling fixes)"
+
+#: xmms/about.c:54
+msgid "David Jacoby"
+msgstr "David Jacoby"
+
+#: xmms/about.c:55
+msgid "Osamu Kayasono (3DNow!/MMX)"
+msgstr "Osamu Kayasono (3DNow!/MMX)"
+
+#: xmms/about.c:56
+msgid "Lyle B Kempler"
+msgstr "Lyle B Kempler"
+
+#: xmms/about.c:57
+msgid "J. Nick Koston (MikMod plugin)"
+msgstr "J. Nick Koston (MikMod plugin)"
+
+#: xmms/about.c:58
+msgid "Aaron Lehmann"
+msgstr "Aaron Lehmann"
+
+#: xmms/about.c:59
+msgid "Johan Levin (echo + stereo plugin)"
+msgstr "Johan Levin (echo + stereo plugin)"
+
+#: xmms/about.c:60
+msgid "Eric Lindvall"
+msgstr "Eric Lindvall"
+
+#: xmms/about.c:61 xmms/about.c:152
+msgid "Colin Marquardt"
+msgstr "Colin Marquardt"
+
+#: xmms/about.c:62
+msgid "Willem Monsuwe"
+msgstr "Willem Monsuwe"
+
+#: xmms/about.c:63
+msgid "Gian-Carlo Pascutto"
+msgstr "Gian-Carlo Pascutto"
+
+#: xmms/about.c:64
+msgid "John Riddoch (Solaris plugin)"
+msgstr "John Riddoch (Solaris-plugin)"
+
+#: xmms/about.c:65
+msgid "Josip Rodin"
+msgstr "Josip Rodin"
+
+#: xmms/about.c:66
+msgid "Pablo Saratxaga (i18n)"
+msgstr "Pablo Saratxaga (i18n)"
+
+#: xmms/about.c:67
+msgid "Carl van Schaik (pro logic plugin)"
+msgstr "Carl van Schaik (pro logic plugin)"
+
+#: xmms/about.c:69
+msgid "Joerg Schuler"
+msgstr "Jörg Schuler"
+
+#: xmms/about.c:70
+msgid "Charles Sielski (irman plugin)"
+msgstr "Charles Sielski (irman plugin)"
+
+#: xmms/about.c:71 xmms/about.c:180
+msgid "Espen Skoglund"
+msgstr "Espen Skoglund"
+
+#: xmms/about.c:72
+msgid "Matthieu Sozeau (ALSA plugin)"
+msgstr "Matthieu Sozeau (ALSA-plugin)"
+
+#: xmms/about.c:73
+msgid "Kimura Takuhiro (3DNow!)"
+msgstr "Kimura Takuhiro (3DNow!)"
+
+#: xmms/about.c:74
+msgid "Zinx Verituse"
+msgstr "Zinx Verituse"
+
+#: xmms/about.c:75
+msgid "Ryan Weaver (RPMs among other things)"
+msgstr "Ryan Weaver (RPMer og andre ting)"
+
+#: xmms/about.c:76
+msgid "Chris Wilson"
+msgstr "Chris Wilson"
+
+#: xmms/about.c:77
+msgid "Dave Yearke"
+msgstr "Dave Yearke"
+
+#: xmms/about.c:78
+msgid "Stephan K. Zitz"
+msgstr "Stephan K. Zitz"
+
+#: xmms/about.c:80
+msgid "Default skin:"
+msgstr "Standard-skin:"
+
+#: xmms/about.c:81
+msgid "Leonard \"Blayde\" Tan"
+msgstr "Leonard \"Blayde\" Tan"
+
+#: xmms/about.c:82
+msgid "Robin Sylvestre (Equalizer and Playlist)"
+msgstr "Robin Sylvestre (equalizer og spilleliste)"
+
+#: xmms/about.c:83
+msgid "Thomas Nilsson (New titles and cleanups)"
+msgstr "Thomas Nilsson (Nye titler og opprydding)"
+
+#: xmms/about.c:85
+msgid "Homepage and Graphics:"
+msgstr "Hjemmeside og grafikk:"
+
+#: xmms/about.c:86 xmms/about.c:204
+msgid "Thomas Nilsson"
+msgstr "Thomas Nilsson"
+
+#: xmms/about.c:88
+msgid "Support and Docs:"
+msgstr "Brukerstøtte og dok.:"
+
+#: xmms/about.c:90 xmms/about.c:203
+msgid "Olle Hallnas"
+msgstr "Olle Hällnäs"
+
+#: xmms/about.c:96
+msgid "Afrikaans:"
+msgstr "Afrikaans:"
+
+#: xmms/about.c:98
+msgid "Schalk W. Cronje"
+msgstr "Schalk W. Cronjé "
+
+#: xmms/about.c:99
+msgid "Albanian:"
+msgstr "Albansk:"
+
+#: xmms/about.c:100
+msgid "Naim Daka"
+msgstr "Naim Daka"
+
+#: xmms/about.c:101
+msgid "Azerbaijani:"
+msgstr "Aserbajansk:"
+
+#: xmms/about.c:103
+msgid "Metin Amiroff"
+msgstr "Metin Amiroff"
+
+#: xmms/about.c:105
+msgid "Vasif Ismailoglu"
+msgstr "Vasif Ismailoglu"
+
+#: xmms/about.c:106
+msgid "Basque:"
+msgstr "Baskisk:"
+
+#: xmms/about.c:108
+msgid "Inigo Salvador Azurmendi"
+msgstr "Iñigo Salvador Azurmendi"
+
+#: xmms/about.c:109
+msgid "Belarusian:"
+msgstr "Hviterussisk:"
+
+#: xmms/about.c:110
+msgid "Smaliakou Zmicer"
+msgstr "Smaliakou Zmicer"
+
+#: xmms/about.c:111
+msgid "Bosnian:"
+msgstr "Bosnisk:"
+
+#: xmms/about.c:113
+msgid "Amila Akagic"
+msgstr "Amila Akagic"
+
+#: xmms/about.c:114
+msgid "Grabovica Eldin"
+msgstr "Grabovica Eldin"
+
+#: xmms/about.c:114
+msgid "Vedran Ljubovic"
+msgstr "Vedran Ljubovic"
+
+#: xmms/about.c:115
+msgid "Brazilian Portuguese:"
+msgstr "Brasiliansk-portugisisk:"
+
+#: xmms/about.c:116
+msgid "Juan Carlos Castro y Castro"
+msgstr "Juan Carlos Castro y Castro"
+
+#: xmms/about.c:117
+msgid "Bulgarian:"
+msgstr "Bulgarsk:"
+
+#: xmms/about.c:118
+msgid "Boyan Ivanov"
+msgstr "Boyan Ivanov"
+
+#: xmms/about.c:118
+msgid "Yovko D. Lambrev"
+msgstr "Yovko D. Lambrev"
+
+#: xmms/about.c:119
+msgid "Catalan:"
+msgstr "Katalansk:"
+
+#: xmms/about.c:120
+msgid "Albert Astals Cid"
+msgstr "Albert Astals Cid"
+
+#: xmms/about.c:120
+msgid "Quico Llach"
+msgstr "Quico Llach"
+
+#: xmms/about.c:120 xmms/about.c:199
+msgid "Jordi Mallach"
+msgstr "Jordi Mallach"
+
+#: xmms/about.c:121
+msgid "Chinese:"
+msgstr "Kinesisk:"
+
+#: xmms/about.c:122
+msgid "Chun-Chung Chen"
+msgstr "Chun-Chung Chen"
+
+#: xmms/about.c:122
+msgid "Jouston Huang"
+msgstr "Jouston Huang"
+
+#: xmms/about.c:122
+msgid "Andrew Lee"
+msgstr "Andrew Lee"
+
+#: xmms/about.c:123
+msgid "Chih-Wei Huang"
+msgstr "Chih-Wei Huang"
+
+#: xmms/about.c:123
+msgid "Shiyu Tang"
+msgstr "Shiyu Tang"
+
+#: xmms/about.c:123
+msgid "Danny Zeng"
+msgstr "Danny Zeng"
+
+#: xmms/about.c:124
+msgid "Croatian:"
+msgstr "Kroatisk:"
+
+#: xmms/about.c:125
+msgid "Vlatko Kosturjak"
+msgstr "Vlatko Kosturjak"
+
+#: xmms/about.c:125
+msgid "Vladimir Vuksan"
+msgstr "Vladimir Vuksan"
+
+#: xmms/about.c:126
+msgid "Czech:"
+msgstr "Tsjekkisk:"
+
+#: xmms/about.c:128
+msgid "Vladimir Marek"
+msgstr "Vladimír Marek"
+
+#: xmms/about.c:129
+msgid "Radek Vybiral"
+msgstr "Radek Vybiral"
+
+#: xmms/about.c:130
+msgid "Danish:"
+msgstr "Dansk:"
+
+#: xmms/about.c:131
+msgid "Nikolaj Berg Amondsen"
+msgstr "Nikolaj Berg Amondsen"
+
+#: xmms/about.c:131
+msgid "Troels Liebe Bentsen"
+msgstr "Troels Liebe Bentsen"
+
+#: xmms/about.c:132
+msgid "Kenneth Christiansen"
+msgstr "Kenneth Christiansen"
+
+#: xmms/about.c:132
+msgid "Keld Simonsen"
+msgstr "Keld Simonsen"
+
+#: xmms/about.c:133
+msgid "Dutch:"
+msgstr "Nederlandsk:"
+
+#: xmms/about.c:134
+msgid "Bart Coppens"
+msgstr "Bart Coppens"
+
+#: xmms/about.c:134
+msgid "Wilmer van der Gaast"
+msgstr "Wilmer van der Gaast"
+
+#: xmms/about.c:135
+msgid "Tom Laermans"
+msgstr "Tom Laermans"
+
+#: xmms/about.c:136
+msgid "Esperanto:"
+msgstr "Esperanto:"
+
+#: xmms/about.c:137
+msgid "D. Dale Gulledge"
+msgstr "D. Dale Gulledge"
+
+#: xmms/about.c:138
+msgid "Estonian:"
+msgstr "Estlandsk:"
+
+#: xmms/about.c:139
+msgid "Marek Laane"
+msgstr "Marek Laane"
+
+#: xmms/about.c:140
+msgid "Finnish:"
+msgstr "Finsk:"
+
+#: xmms/about.c:141
+msgid "Thomas Backlund"
+msgstr "Thomas Backlund"
+
+#: xmms/about.c:141
+msgid "Matias Griese"
+msgstr "Matias Griese"
+
+#: xmms/about.c:142
+msgid "French:"
+msgstr "Fransk:"
+
+#
+#: xmms/about.c:143
+msgid "Arnaud Boissinot"
+msgstr "Arnaud Boissinot"
+
+#: xmms/about.c:143
+msgid "Eric Fernandez-Bellot"
+msgstr "Eric Fernandez-Bellot"
+
+#: xmms/about.c:144
+msgid "Galician:"
+msgstr "Galician:"
+
+#: xmms/about.c:146
+msgid "Alberto Garcia"
+msgstr "Alberto García"
+
+#: xmms/about.c:148
+msgid "David Fernandez Vaamonde"
+msgstr "David Fernández Vaamonde"
+
+#: xmms/about.c:149
+msgid "Georgian:"
+msgstr "Georgisk:"
+
+#: xmms/about.c:150
+msgid "Aiet Kolkhi"
+msgstr "Aiet Kolkhi"
+
+#: xmms/about.c:151
+msgid "German:"
+msgstr "Tysk:"
+
+#: xmms/about.c:152
+msgid "Stefan Siegel"
+msgstr "Stefan Siegel"
+
+#: xmms/about.c:153
+msgid "Greek:"
+msgstr "Gresk:"
+
+#: xmms/about.c:154
+msgid "Kyritsis Athanasios"
+msgstr "Kyritsis Athanasios"
+
+#: xmms/about.c:155
+msgid "Hungarian:"
+msgstr "Ungarsk:"
+
+#: xmms/about.c:156
+msgid "Arpad Biro"
+msgstr "Arpad Biro"
+
+#: xmms/about.c:157
+msgid "Indonesian:"
+msgstr "Indonesisk:"
+
+#: xmms/about.c:158
+msgid "Budi Rachmanto"
+msgstr "Budi Rachmanto"
+
+#: xmms/about.c:159
+msgid "Irish:"
+msgstr "Irsk:"
+
+#: xmms/about.c:160
+msgid "Alastair McKinstry"
+msgstr "Alastair McKinstry"
+
+#: xmms/about.c:161
+msgid "Italian:"
+msgstr "Italiensk:"
+
+#: xmms/about.c:162
+msgid "Paolo Lorenzin"
+msgstr "Paolo Lorenzin"
+
+#: xmms/about.c:162
+msgid "Daniele Pighin"
+msgstr "Daniele Pighin"
+
+#: xmms/about.c:163
+msgid "Japanese:"
+msgstr "Japansk:"
+
+#: xmms/about.c:164
+msgid "Hiroshi Takekawa"
+msgstr "Hiroshi Takekawa"
+
+#: xmms/about.c:165
+msgid "Korean:"
+msgstr "Koreansk:"
+
+#: xmms/about.c:166
+msgid "Jaegeum Choe"
+msgstr "Jaegeum Choe"
+
+#: xmms/about.c:166
+msgid "Sang-Jin Hwang"
+msgstr "Sang-Jin Hwang"
+
+#: xmms/about.c:166
+msgid "Byeong-Chan Kim"
+msgstr "Byeong-Chan Kim"
+
+#: xmms/about.c:167
+msgid "Man-Yong Lee"
+msgstr "Man-Yong Lee"
+
+#: xmms/about.c:168
+msgid "Lithuanian:"
+msgstr "Lithuanian:"
+
+#: xmms/about.c:169
+msgid "Gediminas Paulauskas"
+msgstr "Gediminas Paulauskas"
+
+#: xmms/about.c:170
+msgid "Latvian:"
+msgstr "Latvisk:"
+
+#: xmms/about.c:172
+msgid "Juris Kudins"
+msgstr "Juris Kudins"
+
+#: xmms/about.c:173
+msgid "Vitauts Stochka"
+msgstr "Vitauts Stochka"
+
+#: xmms/about.c:174
+msgid "Malay:"
+msgstr "Malasisk:"
+
+#: xmms/about.c:175
+msgid "Muhammad Najmi Ahmad Zabidi"
+msgstr "Muhammad Najmi Ahmad Zabidi"
+
+#: xmms/about.c:176
+msgid "Norwegian:"
+msgstr "Norsk:"
+
+#: xmms/about.c:178
+msgid "Andreas Bergstrom"
+msgstr "Andreas Bergstrøm"
+
+#: xmms/about.c:179
+msgid "Terje Bjerkelia"
+msgstr "Terje Bjerkelia"
+
+#: xmms/about.c:179
+msgid "Roy-Magne Mo"
+msgstr "Roy-Magne Mo"
+
+#: xmms/about.c:181
+msgid "Polish:"
+msgstr "Polsk:"
+
+#: xmms/about.c:182
+msgid "Grzegorz Kowal"
+msgstr "Grzegorz Kowal"
+
+#: xmms/about.c:183
+msgid "Portuguese:"
+msgstr "Portugisisk:"
+
+#: xmms/about.c:184
+msgid "Jorge Costa"
+msgstr "Jorge Costa"
+
+#: xmms/about.c:185
+msgid "Romanian:"
+msgstr "Rumensk:"
+
+#: xmms/about.c:186
+msgid "Florin Grad"
+msgstr "Florin Grad"
+
+#: xmms/about.c:188
+msgid "Misu Moldovan"
+msgstr "Misu Moldovan"
+
+#: xmms/about.c:189
+msgid "Russian:"
+msgstr "Russisk:"
+
+#: xmms/about.c:190
+msgid "Valek Filippov"
+msgstr "Valek Filippov"
+
+#: xmms/about.c:190
+msgid "Alexandr P. Kovalenko"
+msgstr "Alexandr P. Kovalenko"
+
+#: xmms/about.c:191
+msgid "Maxim Koshelev"
+msgstr "Maxim Koshelev"
+
+#: xmms/about.c:191
+msgid "Aleksey Smirnov"
+msgstr "Aleksey Smirnov"
+
+#: xmms/about.c:192
+msgid "Serbian:"
+msgstr "Serbisk:"
+
+#: xmms/about.c:193
+msgid "Tomislav Jankovic"
+msgstr "Tomislav Jankovic"
+
+#: xmms/about.c:194
+msgid "Slovak:"
+msgstr "Slovakisk:"
+
+#: xmms/about.c:195
+msgid "Pavol Cvengros"
+msgstr "Pavol Cvengros"
+
+#: xmms/about.c:196
+msgid "Slovenian:"
+msgstr "Slovensk:"
+
+#: xmms/about.c:197
+msgid "Tadej Panjtar"
+msgstr "Tadej Panjtar"
+
+#: xmms/about.c:197
+msgid "Tomas Hornocek"
+msgstr "Tomas Hornocek"
+
+#: xmms/about.c:197
+msgid "Jan Matis"
+msgstr "Jan Matis"
+
+#: xmms/about.c:198
+msgid "Spanish:"
+msgstr "Spansk:"
+
+#: xmms/about.c:199
+msgid "Fabian Mandelbaum"
+msgstr "Fabian Mandelbaum"
+
+#: xmms/about.c:201
+msgid "Juan Manuel Garcia Molina"
+msgstr "Juan Manuel García Molina"
+
+#: xmms/about.c:202
+msgid "Swedish:"
+msgstr "Svensk:"
+
+#: xmms/about.c:203
+msgid "David Hedbor"
+msgstr "David Hedbor"
+
+#: xmms/about.c:204
+msgid "Christian Rose"
+msgstr "Christian Rose"
+
+#: xmms/about.c:204
+msgid "Fuad Sabanovic"
+msgstr "Fuad Sabanovic"
+
+#: xmms/about.c:205
+msgid "Tajik:"
+msgstr "Tadsjikisk:"
+
+#: xmms/about.c:206
+msgid "Roger Kovacs"
+msgstr "Roger Kovacs"
+
+#: xmms/about.c:206
+msgid "Dilshod Marupov"
+msgstr "Dilshod Marupov"
+
+#: xmms/about.c:207
+msgid "Thai:"
+msgstr "Thailandsk:"
+
+#: xmms/about.c:208
+msgid "Pramote Khuwijitjaru"
+msgstr "Pramote Khuwijitjaru"
+
+#: xmms/about.c:208
+msgid "Supphachoke Suntiwichaya"
+msgstr "Supphachoke Suntiwichaya"
+
+#: xmms/about.c:209
+msgid "Turkish:"
+msgstr "Tyrkisk:"
+
+#: xmms/about.c:210
+msgid "Nazmi Savga"
+msgstr "Nazmi Savga"
+
+#: xmms/about.c:212
+msgid "Omer Fadil Usta"
+msgstr "Ömer Fadil Usta"
+
+#: xmms/about.c:213
+msgid "Ukrainian:"
+msgstr "Ukrainsk:"
+
+#: xmms/about.c:214
+msgid "Dmytro Koval'ov"
+msgstr "Dmytro Koval'ov"
+
+#: xmms/about.c:215
+msgid "Uzbek:"
+msgstr "Uzbekistansk:"
+
+#: xmms/about.c:216
+msgid "Mashrab Kuvatov"
+msgstr "Mashrab Kuvatov"
+
+#: xmms/about.c:217
+msgid "Vietnamese:"
+msgstr "Vietnamesisk:"
+
+#: xmms/about.c:218
+msgid "Trinh Minh Thanh"
+msgstr "Trinh Minh Thanh"
+
+#: xmms/about.c:219
+msgid "Walloon:"
+msgstr "Vallonsk:"
+
+#: xmms/about.c:220
+msgid "Lucyin Mahin"
+msgstr "Lucyin Mahin"
+
+#: xmms/about.c:220
+msgid "Pablo Saratxaga"
+msgstr "Pablo Saratxaga"
+
+#: xmms/about.c:221
+msgid "Welsh:"
+msgstr "Walisisk:"
+
+#: xmms/about.c:222
+msgid "Rhoslyn Prys"
+msgstr "Rhoslyn Prys"
+
+#: xmms/about.c:299 xmms/main.c:3042
+msgid "About XMMS"
+msgstr "Om XMMS"
+
+#: xmms/about.c:328
+#, c-format
+msgid "XMMS %s - Cross platform multimedia player"
+msgstr "XMMS %s - Multiplatform multimediaspiller"
+
+#: xmms/about.c:335
+msgid "Copyright (C) 1997-2004 4Front Technologies and The XMMS Team"
+msgstr "Copyright (C) 1997-2004 4Front Technologies og The XMMS Team"
+
+#: xmms/about.c:345
+msgid "Credits"
+msgstr "Credits"
+
+#: xmms/about.c:350
+msgid "Translators"
+msgstr "Oversettere"
+
+#: xmms/eq_slider.c:114
+msgid "PREAMP"
+msgstr "PREAMP"
+
+#: xmms/eq_slider.c:114
+msgid "60HZ"
+msgstr "60HZ"
+
+#: xmms/eq_slider.c:114
+msgid "170HZ"
+msgstr "170HZ"
+
+#: xmms/eq_slider.c:115
+msgid "310HZ"
+msgstr "310HZ"
+
+#: xmms/eq_slider.c:115
+msgid "600HZ"
+msgstr "600HZ"
+
+#: xmms/eq_slider.c:115
+msgid "1KHZ"
+msgstr "1KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "3KHZ"
+msgstr "3KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "6KHZ"
+msgstr "6KHZ"
+
+#: xmms/eq_slider.c:116
+msgid "12KHZ"
+msgstr "12KHZ"
+
+#: xmms/eq_slider.c:117
+msgid "14KHZ"
+msgstr "14KHZ"
+
+#: xmms/eq_slider.c:117
+msgid "16KHZ"
+msgstr "16KHZ"
+
+#: xmms/equalizer.c:132
+#, fuzzy
+msgid "Load"
+msgstr "/Last inn"
+
+#: xmms/equalizer.c:134 xmms/equalizer.c:146 xmms/equalizer.c:153
+#, fuzzy
+msgid "Preset"
+msgstr "Forhåndsinstillinger"
+
+#: xmms/equalizer.c:135 xmms/equalizer.c:147 xmms/equalizer.c:154
+#, fuzzy
+msgid "Auto-load preset"
+msgstr "/Last inn/Auto-forhåndsinnstilling"
+
+#: xmms/equalizer.c:138
+msgid "Zero"
+msgstr ""
+
+#: xmms/equalizer.c:140
+#, fuzzy
+msgid "From file"
+msgstr "/Last inn/Fra fil"
+
+#: xmms/equalizer.c:141
+#, fuzzy
+msgid "From WinAMP EQF file"
+msgstr "/Last inn/Fra WinAMP EQF-fil"
+
+#: xmms/equalizer.c:142
+#, fuzzy
+msgid "Import"
+msgstr "/Importér"
+
+#: xmms/equalizer.c:143
+#, fuzzy
+msgid "WinAMP Presets"
+msgstr "/Importér/WinAMP forhåndsinstillinger"
+
+#: xmms/equalizer.c:144 xmms/playlistwin.c:1212 xmms/util.c:1026
+msgid "Save"
+msgstr "Lagre"
+
+#: xmms/equalizer.c:150
+#, fuzzy
+msgid "To file"
+msgstr "Last filer"
+
+#: xmms/equalizer.c:151
+#, fuzzy
+msgid "To WinAMP EQF file"
+msgstr "/Lagre/Til WinAMP EQF-fil"
+
+#: xmms/equalizer.c:152 xmms/equalizer.c:1816 xmms/equalizer.c:1832
+msgid "Delete"
+msgstr "Slett"
+
+#: xmms/equalizer.c:155 xmms/equalizer.c:2001
+msgid "Configure Equalizer"
+msgstr "Konfigurer equalizer"
+
+#: xmms/equalizer.c:891
+msgid "XMMS Equalizer"
+msgstr "XMMS-equalizer"
+
+#: xmms/equalizer.c:1577
+msgid "Presets"
+msgstr "Forhåndsinstillinger"
+
+#: xmms/equalizer.c:1646
+msgid "Load preset"
+msgstr "Last inn forhåndsinnstilling"
+
+#: xmms/equalizer.c:1666
+msgid "Load auto-preset"
+msgstr "Last inn auto-forhåndsinnstilling"
+
+#: xmms/equalizer.c:1702 xmms/equalizer.c:1710
+msgid "Load equalizer preset"
+msgstr "Last inn equalizer-forhåndsinnstilling"
+
+#: xmms/equalizer.c:1721
+msgid "Import equalizer presets"
+msgstr "Importér equalizer-forhåndsinnstilling"
+
+#: xmms/equalizer.c:1733
+msgid "Save preset"
+msgstr "Lagre forhåndsinnstilling"
+
+#: xmms/equalizer.c:1755
+msgid "Save auto-preset"
+msgstr "Lagre auto-forhåndsinnstilling"
+
+#: xmms/equalizer.c:1791 xmms/equalizer.c:1801
+msgid "Save equalizer preset"
+msgstr "Lagre equilizer-forhåndsinnstilling"
+
+#: xmms/equalizer.c:1812
+msgid "Delete preset"
+msgstr "Slett forhåndsinnstilling"
+
+#: xmms/equalizer.c:1828
+msgid "Delete auto-preset"
+msgstr "Slett auto-forhåndsinnstilling"
+
+#: xmms/equalizer.c:2022
+msgid "Directory preset file:"
+msgstr "Katalog forhåndsatt fil:"
+
+#: xmms/equalizer.c:2030
+msgid "File preset extension:"
+msgstr "Forhåndsatt filutvidelse:"
+
+#: xmms/equalizer.c:2037
+msgid ""
+"If \"Auto\" is enabled on the equalizer, xmms will try to load equalizer "
+"presets like this:\n"
+"1: Look for a preset file in the directory of the file we are about to "
+"play.\n"
+"2: Look for a directory preset file in the same directory.\n"
+"3: Look for a preset saved with the \"auto-load\" feature\n"
+"4: Finally, try to load the \"default\" preset"
+msgstr ""
+"Hvis \"Auto\" er påslått på equalizeren, vil xmms prøve å laste equalizer "
+"forhåndsinnstilling på denne måten:\n"
+"1: Se etter en forhåndsatt fil i katalogen til filen som vi er i ferd med å "
+"spille.\n"
+"2: Se etter en katalog forhåndsatt fil i den samme katalogen.\n"
+"3: Se etter en forhåndslagret med \"auto-load\" muligheten\n"
+"4: Til slutt, prøv å laste forhåndsvalget \"standardvalg\""
+
+#: xmms/input.c:217
+msgid "No output plugin"
+msgstr "Ingen output-plugin"
+
+#: xmms/input.c:218
+msgid "No output plugin has been selected"
+msgstr "Ingen output-plugin er valgt"
+
+#: xmms/input.c:432
+msgid "No input plugin recognized this file"
+msgstr "Ingen input-plugin gjenkjente denne filen"
+
+#: xmms/input.c:435
+#, c-format
+msgid "Input plugin: %s"
+msgstr "Input-plugin: %s"
+
+#: xmms/main.c:1417
+msgid "Jump to time"
+msgstr "Hopp til tidspunkt"
+
+#: xmms/main.c:1426
+msgid "Jump to:"
+msgstr "Hopp til:"
+
+#: xmms/main.c:1442
+msgid "minutes:seconds"
+msgstr "minutter:sekunder"
+
+#: xmms/main.c:1449
+msgid "Track length:"
+msgstr "Sanglengde:"
+
+#: xmms/main.c:1463 xmms/main.c:1883
+msgid "Jump"
+msgstr "Hopp"
+
+#: xmms/main.c:1540 xmms/main.c:1830
+msgid "Queue"
+msgstr "Legg i kø"
+
+#: xmms/main.c:1545
+msgid "Unqueue"
+msgstr "Fjern fra kø"
+
+#: xmms/main.c:1820
+msgid "Jump to file"
+msgstr "Hopp til fil"
+
+#: xmms/main.c:1842
+msgid "Files"
+msgstr "Filer"
+
+#: xmms/main.c:1855
+msgid "Search: "
+msgstr "Søk: "
+
+#: xmms/main.c:1984 xmms/playlistwin.c:877
+msgid "Select directory to add:"
+msgstr "Velg katalog som skal legges til:"
+
+#: xmms/main.c:2048
+msgid "Enter location to play:"
+msgstr "Skriv inn adresse som skal spilles:"
+
+#: xmms/main.c:2173
+#, c-format
+msgid "SEEK TO: %d:%-2.2d/%d:%-2.2d (%d%%)"
+msgstr "SØK TIL: %d:%-2.2d/%d:%-2.2d (%d%%)"
+
+#: xmms/main.c:2199 xmms/main.c:2550
+#, c-format
+msgid "VOLUME: %d%%"
+msgstr "LYDSTYRKE: %d%%"
+
+#: xmms/main.c:2236 xmms/main.c:2556
+#, c-format
+msgid "BALANCE: %d%% LEFT"
+msgstr "BALANSE: %d%% VENSTRE"
+
+#: xmms/main.c:2241 xmms/main.c:2560
+msgid "BALANCE: CENTER"
+msgstr "BALANCS: SENTER"
+
+#: xmms/main.c:2246 xmms/main.c:2564
+#, c-format
+msgid "BALANCE: %d%% RIGHT"
+msgstr "BALANSE: %d%% HØYRE"
+
+#: xmms/main.c:2383
+msgid "OPTIONS MENU"
+msgstr "OPSJONSMENY"
+
+#: xmms/main.c:2391
+msgid "DISABLE ALWAYS ON TOP (N/A)"
+msgstr "ALLTID I FORGRUNNEN: PÅ (N/A)"
+
+#: xmms/main.c:2395
+msgid "ENABLE ALWAYS ON TOP (N/A)"
+msgstr "ALLTID I FORGRUNNEN: AV (N/A)"
+
+#: xmms/main.c:2400
+msgid "DISABLE ALWAYS ON TOP"
+msgstr "ALLTID I FORGRUNNEN: PÅ"
+
+#: xmms/main.c:2404
+msgid "ENABLE ALWAYS ON TOP"
+msgstr "ALLTID I FORGRUNNEN: AV"
+
+#: xmms/main.c:2409
+msgid "FILE INFO BOX"
+msgstr "FILINFOBOKS"
+
+#: xmms/main.c:2415
+msgid "DISABLE DOUBLESIZE"
+msgstr "DOBBEL STØRRELSE: PÅ"
+
+#: xmms/main.c:2419
+msgid "ENABLE DOUBLESIZE"
+msgstr "DOBBEL STØRRELSE: AV"
+
+#: xmms/main.c:2424
+msgid "VISUALIZATION MENU"
+msgstr "VISUALISERINGSMENY"
+
+#: xmms/main.c:2963 xmms/prefswin.c:993
+msgid "Preferences"
+msgstr "Innstillinger"
+
+#: xmms/main.c:2964
+#, fuzzy
+msgid "Skin Browser"
+msgstr "/Skin-leter"
+
+#: xmms/main.c:2965
+#, fuzzy
+msgid "Reload skin"
+msgstr "/Last skin på nytt"
+
+#: xmms/main.c:2969
+#, fuzzy
+msgid "No Playlist Advance"
+msgstr "/Ikke gå videre i spillelisten"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Elapsed"
+msgstr "/Spilt tid"
+
+#: xmms/main.c:2972
+#, fuzzy
+msgid "Time Remaining"
+msgstr "/Gjenstående tid"
+
+#: xmms/main.c:2976
+#, fuzzy
+msgid "Always On Top"
+msgstr "/Alltid i forgrunnen"
+
+#: xmms/main.c:2977
+#, fuzzy
+msgid "Show on all desktops"
+msgstr "/Vis på alle skrivebord"
+
+#: xmms/main.c:2978
+#, fuzzy
+msgid "WindowShade Mode"
+msgstr "/WindowShade-modus"
+
+#: xmms/main.c:2979
+#, fuzzy
+msgid "Playlist WindowShade Mode"
+msgstr "/Spilleliste WindowShade-modus"
+
+#: xmms/main.c:2980
+#, fuzzy
+msgid "Equalizer WindowShade Mode"
+msgstr "/Equalizer WindowShade-modus"
+
+#: xmms/main.c:2981
+#, fuzzy
+msgid "DoubleSize"
+msgstr "/Dobbel størrelse"
+
+#: xmms/main.c:2982
+#, fuzzy
+msgid "Easy Move"
+msgstr "/Enkel vindusflytting"
+
+#: xmms/main.c:2990
+msgid "File Info"
+msgstr "Filinfo"
+
+#: xmms/main.c:2991
+#, fuzzy
+msgid "Jump To File"
+msgstr "/Hopp til fil"
+
+#: xmms/main.c:2992
+#, fuzzy
+msgid "Jump To Time"
+msgstr "/Hopp til tidspunkt"
+
+#: xmms/main.c:2993
+#, fuzzy
+msgid "Autoscroll Song Name"
+msgstr "/Autoscrolling av sangnavn"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Analyzer"
+msgstr "/Analysemodus"
+
+#: xmms/main.c:3000
+#, fuzzy
+msgid "Scope"
+msgstr "/Scopemodus"
+
+#: xmms/main.c:3000
+msgid "Off"
+msgstr ""
+
+#: xmms/main.c:3001 xmms/main.c:3004
+msgid "Normal"
+msgstr ""
+
+#: xmms/main.c:3001
+msgid "Fire"
+msgstr ""
+
+#: xmms/main.c:3001
+#, fuzzy
+msgid "Vertical Lines"
+msgstr "/Analysemodus/Vertikale linjer"
+
+#: xmms/main.c:3002
+#, fuzzy
+msgid "Lines"
+msgstr "Linje ut"
+
+#: xmms/main.c:3002
+msgid "Bars"
+msgstr ""
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Dot Scope"
+msgstr "/Scopemodus/Punkt-scope"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Line Scope"
+msgstr "Linje ut"
+
+#: xmms/main.c:3003
+#, fuzzy
+msgid "Solid Scope"
+msgstr "/Scopemodus/Solid-scope"
+
+#: xmms/main.c:3004
+msgid "Smooth"
+msgstr ""
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Full (~50 fps)"
+msgstr "/Oppdateringsrate/Full (~50 fps)"
+
+#: xmms/main.c:3006
+#, fuzzy
+msgid "Half (~25 fps)"
+msgstr "/Oppdateringsrate/Halv (~25 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Quarter (~13 fps)"
+msgstr "/Oppdateringsrate/En fjerdedel (~13 fps)"
+
+#: xmms/main.c:3007
+#, fuzzy
+msgid "Eighth (~6 fps)"
+msgstr "/Oppdateringsrate/En åttendedel (~6 fps)"
+
+#: xmms/main.c:3010
+msgid "Slowest"
+msgstr ""
+
+#: xmms/main.c:3010
+#, fuzzy
+msgid "Slow"
+msgstr "Slow Jam"
+
+#: xmms/main.c:3010
+msgid "Medium"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fast"
+msgstr ""
+
+#: xmms/main.c:3011
+msgid "Fastest"
+msgstr ""
+
+#: xmms/main.c:3014
+#, fuzzy
+msgid "Visualization Mode"
+msgstr "/Visualisieringsmodus"
+
+#: xmms/main.c:3016
+#, fuzzy
+msgid "Analyzer Mode"
+msgstr "/Analysemodus"
+
+#: xmms/main.c:3022
+msgid "Peaks"
+msgstr ""
+
+#: xmms/main.c:3023
+#, fuzzy
+msgid "Scope Mode"
+msgstr "/Scopemodus"
+
+#: xmms/main.c:3025
+#, fuzzy
+msgid "WindowShade VU Mode"
+msgstr "/WindowShade VU-modus"
+
+#: xmms/main.c:3027
+#, fuzzy
+msgid "Refresh Rate"
+msgstr "/Oppdateringsrate"
+
+#: xmms/main.c:3029
+#, fuzzy
+msgid "Analyzer Falloff"
+msgstr "/Analyse fallhastighet"
+
+#: xmms/main.c:3031
+#, fuzzy
+msgid "Peaks Falloff"
+msgstr "/Toppunkt fallhastighet"
+
+#: xmms/main.c:3033 xmms/prefswin.c:1234
+msgid "Visualization plugins"
+msgstr "Visualiserings-plugins"
+
+#: xmms/main.c:3044
+#, fuzzy
+msgid "Play File"
+msgstr "/Avspill fil"
+
+#: xmms/main.c:3045
+#, fuzzy
+msgid "Play Directory"
+msgstr "/Avspill katalog"
+
+#: xmms/main.c:3046
+#, fuzzy
+msgid "Play Location"
+msgstr "/Avspill adresse"
+
+#: xmms/main.c:3047 xmms/playlistwin.c:294
+#, fuzzy
+msgid "View File Info"
+msgstr "/Vis filinfo"
+
+#: xmms/main.c:3049 xmms/prefswin.c:1426
+msgid "Main Window"
+msgstr "Hovedvindu"
+
+#: xmms/main.c:3050
+#, fuzzy
+msgid "Playlist Editor"
+msgstr "/Spilleliste-editor"
+
+#: xmms/main.c:3051
+#, fuzzy
+msgid "Graphical EQ"
+msgstr "/Grafisk EQ"
+
+#: xmms/main.c:3054
+#, fuzzy
+msgid "Playback"
+msgstr "/Avspilling"
+
+#: xmms/main.c:3056
+#, fuzzy
+msgid "Previous"
+msgstr "Forrige"
+
+#: xmms/main.c:3062
+#, fuzzy
+msgid "Back 5 Seconds"
+msgstr "/Avspilling/Tilbake 5 sekunder"
+
+#: xmms/main.c:3063
+#, fuzzy
+msgid "Fwd 5 Seconds"
+msgstr "/Avspilling/Fremover 5 Sekunden"
+
+#: xmms/main.c:3064
+#, fuzzy
+msgid "Start of List"
+msgstr "/Avspilling/Begynnelsen av listen"
+
+#: xmms/main.c:3065
+#, fuzzy
+msgid "10 Tracks Back"
+msgstr "/Avspilling/10 spor tilbake"
+
+#: xmms/main.c:3066
+#, fuzzy
+msgid "10 Tracks Fwd"
+msgstr "/Avspilling/10 spor fremover"
+
+#: xmms/main.c:3068
+#, fuzzy
+msgid "Jump to Time"
+msgstr "Hopp til tidspunkt"
+
+#: xmms/main.c:3069
+#, fuzzy
+msgid "Jump to File"
+msgstr "Hopp til fil"
+
+#: xmms/main.c:3070
+#, fuzzy
+msgid "Clear Queue"
+msgstr "/Avspilling/Slett kø"
+
+#: xmms/main.c:3071
+#, fuzzy
+msgid "Visualization"
+msgstr "/Visualisering"
+
+#: xmms/main.c:3073
+#, fuzzy
+msgid "Exit"
+msgstr "/Avslutt"
+
+#: xmms/main.c:3657
+msgid "Couldn't open audio"
+msgstr "Kunne ikke åpne audio"
+
+#: xmms/main.c:3658
+msgid ""
+"Please check that:\n"
+"\n"
+"Your soundcard is configured properly\n"
+"You have the correct output plugin selected\n"
+"No other program is blocking the soundcard"
+msgstr ""
+"Sjekk at:\n"
+"\n"
+"Lydkortet er korrekt konfigurert\n"
+"Den riktige output-plugin er valgt\n"
+"Ingen andre program blokkerer lydkortet"
+
+#: xmms/main.c:3892
+#, c-format
+msgid ""
+"Usage: xmms [options] [files] ...\n"
+"\n"
+"Options:\n"
+"--------\n"
+msgstr ""
+"Bruk: xmms [opsjoner] [filer] ...\n"
+"\n"
+"Opsjoner:\n"
+"---------\n"
+
+#: xmms/main.c:3897
+#, c-format
+msgid "Display this text and exit."
+msgstr "Skriv ut denne teksten og avslutt"
+
+#: xmms/main.c:3900
+#, c-format
+msgid "Select XMMS session (Default: 0)"
+msgstr "Velg XMMS-sesjon (Standardvalg: 0)"
+
+#: xmms/main.c:3903
+#, c-format
+msgid "Skip backwards in playlist"
+msgstr "Hopp bakover i spillelisten"
+
+#: xmms/main.c:3906
+#, c-format
+msgid "Start playing current playlist"
+msgstr "Start avspilling av spillelisten"
+
+#: xmms/main.c:3909
+#, c-format
+msgid "Pause current song"
+msgstr "Sett avspillingen i pausemodus"
+
+#: xmms/main.c:3912
+#, c-format
+msgid "Stop current song"
+msgstr "Stopp avspilling"
+
+#: xmms/main.c:3915
+#, c-format
+msgid "Pause if playing, play otherwise"
+msgstr "Sett i pausemodus hvis det spilles, ellers begynn avspilling"
+
+#: xmms/main.c:3918
+#, c-format
+msgid "Skip forward in playlist"
+msgstr "Hopp fremover i spillelisten"
+
+#: xmms/main.c:3921
+#, c-format
+msgid "Don't clear the playlist"
+msgstr "Ikke slett den gamle spillelisten"
+
+#: xmms/main.c:3924
+#, c-format
+msgid "Show the main window."
+msgstr "Vis hovedvinduet."
+
+#: xmms/main.c:3927
+#, c-format
+msgid "Previous session ID"
+msgstr "Forrige sesjons-id"
+
+#: xmms/main.c:3930
+#, c-format
+msgid "Print version number and exit."
+msgstr "Skriv ut versjonsinfo og avslutt"
+
+#: xmms/main.c:4203
+#, fuzzy
+msgid ""
+"\n"
+"Segmentation fault\n"
+"\n"
+"You've probably found a bug in XMMS, sorry for that\n"
+msgstr ""
+"\n"
+"Segmentation fault\n"
+"\n"
+"Du har antakeligvis funnet en feil i XMMS, vær så vennlig\n"
+"å gå til http://bugs.xmms.org og fyll ut en\n"
+"feilmelding.\n"
+"\n"
+
+#: xmms/playlist.c:604
+#, c-format
+msgid "ADDING FILES: %d"
+msgstr ""
+
+#: xmms/playlistwin.c:270
+#, fuzzy
+msgid "Sort List"
+msgstr "/Sorter liste"
+
+#: xmms/playlistwin.c:271 xmms/playlistwin.c:276
+#, fuzzy
+msgid "By Title"
+msgstr "Tittel"
+
+#: xmms/playlistwin.c:272 xmms/playlistwin.c:277
+#, fuzzy
+msgid "By Filename"
+msgstr "Filnavn:"
+
+#: xmms/playlistwin.c:273 xmms/playlistwin.c:278
+#, fuzzy
+msgid "By Path + Filename"
+msgstr "/Sorter liste/Etter filsti og filnavn"
+
+#: xmms/playlistwin.c:274 xmms/playlistwin.c:279
+#, fuzzy
+msgid "By Date"
+msgstr "Dato"
+
+#: xmms/playlistwin.c:275
+#, fuzzy
+msgid "Sort Selection"
+msgstr "/Sorter utvalg"
+
+#: xmms/playlistwin.c:281
+#, fuzzy
+msgid "Randomize List"
+msgstr "/Stokk om listen"
+
+#: xmms/playlistwin.c:282
+#, fuzzy
+msgid "Reverse List"
+msgstr "/Reverser listen"
+
+#: xmms/playlistwin.c:287
+#, fuzzy
+msgid "Remove Dead Files"
+msgstr "/Fjern ikke-eksisterende filer"
+
+#: xmms/playlistwin.c:288
+#, fuzzy
+msgid "Physically Delete Files"
+msgstr "/Fysisk slett filer"
+
+#: xmms/playlistwin.c:295
+#, fuzzy
+msgid "Queue - Unqueue"
+msgstr "/Legg til - fjern fra kø"
+
+#: xmms/playlistwin.c:297 xmms/util.c:954 xmms/util.c:959
+msgid "Add"
+msgstr "Legg til"
+
+#: xmms/playlistwin.c:298
+#, fuzzy
+msgid "File"
+msgstr "Filer"
+
+#: xmms/playlistwin.c:299
+#, fuzzy
+msgid "Directory"
+msgstr "Katalog:"
+
+#: xmms/playlistwin.c:300
+msgid "Url"
+msgstr ""
+
+#: xmms/playlistwin.c:301
+msgid "Cancel Adding Files"
+msgstr ""
+
+#: xmms/playlistwin.c:302
+#, fuzzy
+msgid "Remove"
+msgstr "/Fjern"
+
+#: xmms/playlistwin.c:303
+#, fuzzy
+msgid "Selected"
+msgstr "/Fjern/Valgte"
+
+#: xmms/playlistwin.c:304
+msgid "Crop"
+msgstr ""
+
+#: xmms/playlistwin.c:305
+msgid "All"
+msgstr ""
+
+#: xmms/playlistwin.c:306
+msgid "Misc"
+msgstr ""
+
+#: xmms/playlistwin.c:307
+#, fuzzy
+msgid "Selection"
+msgstr "/Valgte"
+
+#: xmms/playlistwin.c:309
+#, fuzzy
+msgid "Select All"
+msgstr "/Valgte/Velg alle"
+
+#: xmms/playlistwin.c:310
+#, fuzzy
+msgid "Select None"
+msgstr "/Valgte"
+
+#: xmms/playlistwin.c:311
+#, fuzzy
+msgid "Invert Selection"
+msgstr "/Sorter utvalg"
+
+#: xmms/playlistwin.c:313
+#, fuzzy
+msgid "Read Extended Info"
+msgstr "/Valgte/Les ekstra informasjon"
+
+#: xmms/playlistwin.c:315
+#, fuzzy
+msgid "Sort"
+msgstr "/Sorter"
+
+#: xmms/playlistwin.c:317
+#, fuzzy
+msgid "Load List"
+msgstr "Last filer"
+
+#: xmms/playlistwin.c:318
+#, fuzzy
+msgid "Save List"
+msgstr "Lagre spilleliste"
+
+#: xmms/playlistwin.c:319
+#, fuzzy
+msgid "New List"
+msgstr "/Spilleliste/Ny"
+
+#: xmms/playlistwin.c:850
+msgid "Enter URL to add:"
+msgstr "Skriv inn URL som skal legges til:"
+
+#: xmms/playlistwin.c:938
+msgid "Unable to write playlist!"
+msgstr "Kan ikke lagre spilleliste!"
+
+#: xmms/playlistwin.c:941
+#, c-format
+msgid "Error writing playlist \"%s\": %s"
+msgstr "Feil ved skriving av spilleliste \"%s\": %s"
+
+#: xmms/playlistwin.c:994
+msgid "File exists!"
+msgstr "Filen eksisterer!"
+
+#: xmms/playlistwin.c:997
+#, c-format
+msgid "%s already exists."
+msgstr "%s eksisterer allerede."
+
+#: xmms/playlistwin.c:1008
+msgid "Overwrite"
+msgstr "Overskriv"
+
+#: xmms/playlistwin.c:1075
+#, c-format
+msgid "Unknown file type for %s"
+msgstr "Ukjent filtype for %s"
+
+#: xmms/playlistwin.c:1077
+msgid "Unable to save playlist"
+msgstr "Kan ikke lagre spilleliste"
+
+#: xmms/playlistwin.c:1157
+msgid "Load playlist"
+msgstr "Last inn spillelliste"
+
+#: xmms/playlistwin.c:1209
+msgid "Save playlist"
+msgstr "Lagre spilleliste"
+
+#: xmms/playlistwin.c:1233
+msgid "Save options"
+msgstr "Lagre innstillinger"
+
+#: xmms/playlistwin.c:1237
+msgid "Determine file type:"
+msgstr "Avgjør filtype:"
+
+#: xmms/playlistwin.c:1241
+#, fuzzy
+msgid "By extension"
+msgstr "/Etter filendelse"
+
+#: xmms/playlistwin.c:1708
+#, c-format
+msgid "Failed to delete \"%s\": %s."
+msgstr "Klarte ikke å slette \"%s\": %s."
+
+#: xmms/playlistwin.c:1729
+#, c-format
+msgid "%d of %d files successfully deleted."
+msgstr "%d av %d filer ble slettet."
+
+#: xmms/playlistwin.c:1734
+msgid "XMMS: Files deleted"
+msgstr "XMMS: Filer slettet"
+
+#: xmms/playlistwin.c:1771
+msgid "XMMS: Delete files?"
+msgstr "XMMS: Slette filer?"
+
+#: xmms/playlistwin.c:1782
+#, c-format
+msgid "Really delete %d files?"
+msgstr "Virkelig slette %d filer?"
+
+#: xmms/playlistwin.c:1786
+#, c-format
+msgid "Really delete: \"%s\"?"
+msgstr "Virkelig slette: \"%s\"?"
+
+#: xmms/playlistwin.c:2508
+msgid "XMMS Playlist"
+msgstr "XMMS spilleliste"
+
+#: xmms/prefswin.c:141
+msgid "Effects plugins"
+msgstr "Effekt-plugins"
+
+#: xmms/prefswin.c:505
+msgid ""
+"Realtime priority is a way for XMMS to get a higher\n"
+"priority  for CPU time.  This might give less \"skips\".\n"
+"\n"
+"This requires that XMMS is run with root privileges and\n"
+"may, although it's very unusual, lock up your computer.\n"
+"Running XMMS with root privileges might also have other\n"
+"security implications.\n"
+"\n"
+"Using this feature is not recommended.\n"
+"To activate this you need to restart XMMS."
+msgstr ""
+"Realtime prioritet er en måte å sørge for at XMMS får \n"
+"høyere prioritet på prosessortid.  Dette kan gjøre at \n"
+"avspillingen av lydfiler ikke blir \"hakkete\".\n"
+"\n"
+"Dette krever at XMMS kjøres med rootbruker-privilegier og\n"
+"kan i sjeldne tilfeller låse maskinen din.  Å kjøre XMMS som \n"
+"root kan også medføre andre sikkerhetsproblemer.\n"
+"\n"
+"Du er herved blitt advart.  For å aktivere dette må du starte\n"
+"XMMS på nytt."
+
+#: xmms/prefswin.c:698
+msgid "Select playlist font:"
+msgstr "Velg skrifttype for spilleliste:"
+
+#: xmms/prefswin.c:707
+msgid "Select main window font:"
+msgstr "Velg skrifttype for hovedvindu:"
+
+#: xmms/prefswin.c:1014
+msgid "Input Plugins"
+msgstr "Input-plugins"
+
+#: xmms/prefswin.c:1022
+msgid "Input plugins"
+msgstr "Input-plugins"
+
+#: xmms/prefswin.c:1041 xmms/prefswin.c:1079 xmms/prefswin.c:1140
+#: xmms/prefswin.c:1195 xmms/prefswin.c:1255
+msgid "Configure"
+msgstr "Konfigurer"
+
+#: xmms/prefswin.c:1053 xmms/prefswin.c:1155 xmms/prefswin.c:1210
+#: xmms/prefswin.c:1270
+msgid "Enable plugin"
+msgstr "Benytt plugin"
+
+#: xmms/prefswin.c:1062
+msgid "Output Plugin"
+msgstr "Output-plugin"
+
+#: xmms/prefswin.c:1088
+msgid "Audio I/O Plugins"
+msgstr "Audio-I/O-plugins"
+
+#: xmms/prefswin.c:1094 xmms/prefswin.c:1163
+msgid "Effects Plugins"
+msgstr "Effekt-plugins"
+
+#: xmms/prefswin.c:1119
+msgid "Move up (called earlier)"
+msgstr ""
+
+#: xmms/prefswin.c:1125
+msgid "Move down (called later)"
+msgstr ""
+
+#: xmms/prefswin.c:1169 xmms/prefswin.c:1218
+msgid "General Plugins"
+msgstr "Generelle plugins"
+
+#: xmms/prefswin.c:1175
+msgid "General plugins"
+msgstr "Generelle plugins"
+
+#: xmms/prefswin.c:1226 xmms/prefswin.c:1278
+msgid "Visualization Plugins"
+msgstr "Visualiserings-plugins"
+
+#: xmms/prefswin.c:1293
+msgid "Read info on"
+msgstr "Les sanginfo"
+
+#: xmms/prefswin.c:1295
+msgid "play"
+msgstr "avspilling"
+
+#: xmms/prefswin.c:1296
+msgid "Read song title and length only when starting to play"
+msgstr "Les sangtittel og -lengde først ved avspilling"
+
+#: xmms/prefswin.c:1298
+msgid "demand"
+msgstr "på oppfordring"
+
+#: xmms/prefswin.c:1299
+msgid "Read song title and length when the song is visible in the playlist"
+msgstr "Les sangtittel og -lengde når sangen vises i spillelisten"
+
+#: xmms/prefswin.c:1301
+msgid "load"
+msgstr "ved lasting"
+
+#: xmms/prefswin.c:1303
+msgid ""
+"Read song title and length as soon as the song is loaded to the playlist"
+msgstr ""
+"Les sangtittel og -lengde med en gang sangen blir lastet i spillelisten"
+
+#: xmms/prefswin.c:1306
+msgid "Allow multiple instances"
+msgstr "Tillat multiple instanser"
+
+#: xmms/prefswin.c:1310
+msgid "Convert %20 to space"
+msgstr "Konverter %20 til mellomrom"
+
+#: xmms/prefswin.c:1314
+msgid "Always show clutterbar"
+msgstr "Vis alltid cluttebar"
+
+#: xmms/prefswin.c:1316
+msgid ""
+"The \"clutterbar\" is the row of buttons at the left side of the main window"
+msgstr "\"Clutterbar\" er raden med knapper til venstre i hovedvinduet"
+
+#: xmms/prefswin.c:1318
+msgid "Convert underscore to space"
+msgstr "Konverter understreking til mellomrom"
+
+#: xmms/prefswin.c:1320
+msgid "Save window positions"
+msgstr "Lagre vindusposisjoner"
+
+#: xmms/prefswin.c:1324
+msgid "Dim titlebar when inactive"
+msgstr "Nedjuster tittellingen når inaktiv"
+
+#: xmms/prefswin.c:1328
+msgid "Show numbers in playlist"
+msgstr "Vis nummer i spillelisten"
+
+#: xmms/prefswin.c:1332
+msgid "Sort \"Jump to file\" alphabetically"
+msgstr "Sorter \"Hopp til fil\" alfabetisk"
+
+#: xmms/prefswin.c:1336
+msgid "Equalizer doublesize linked"
+msgstr "Dobbel størrelse også for equalizer"
+
+#: xmms/prefswin.c:1340
+msgid "Use realtime priority when available"
+msgstr "Benytt realtime-prioritet hvis tilgjengelig"
+
+#: xmms/prefswin.c:1344
+msgid "Run XMMS with higher priority (not recommended)"
+msgstr "Kjør XMMS med høyere prioritet (ikke anbefalt)"
+
+#: xmms/prefswin.c:1347
+msgid "Smooth title scroll"
+msgstr "Jevn tittelscrolling"
+
+#: xmms/prefswin.c:1354
+msgid "Pause between songs for"
+msgstr "Pause mellom sanger i"
+
+#: xmms/prefswin.c:1359
+msgid "seconds"
+msgstr "sekunder"
+
+#: xmms/prefswin.c:1365
+msgid "Snap windows at"
+msgstr "Beveg vinduer"
+
+#: xmms/prefswin.c:1370
+msgid "pixels"
+msgstr "pixler"
+
+#: xmms/prefswin.c:1375
+msgid "Show window manager decorations"
+msgstr "Vis vindushåndterer-dekorasjoner"
+
+#: xmms/prefswin.c:1379
+msgid "Use '\\' as a directory delimiter"
+msgstr "Benytt '\\' som katalogskiller"
+
+#: xmms/prefswin.c:1381
+msgid ""
+"Recommended if you want to load playlists that was created in MS Windows"
+msgstr ""
+
+#: xmms/prefswin.c:1385
+msgid "Mouse Wheel adjusts Volume by (%)"
+msgstr "Mus-hjulet justerer vulumet med (%)"
+
+#: xmms/prefswin.c:1394
+msgid "Use meta-data in playlists"
+msgstr "Bruk metadata i spillelister"
+
+#: xmms/prefswin.c:1433
+msgid "Use X font"
+msgstr "Bruk X font"
+
+#: xmms/prefswin.c:1448
+msgid "Fonts"
+msgstr "Fonter"
+
+#: xmms/prefswin.c:1454 xmms/prefswin.c:1471
+msgid "Title"
+msgstr "Tittel"
+
+#: xmms/prefswin.c:1652 xmms/prefswin.c:1684
+msgid " (enabled)"
+msgstr " (påslått)"
+
+#: xmms/prefswin.c:1716
+msgid " (disabled)"
+msgstr " (avslått)"
+
+#: xmms/skinwin.c:85
+msgid "Skin selector"
+msgstr "Skin-velger"
+
+#: xmms/skinwin.c:96
+msgid "Skins"
+msgstr "Skins"
+
+#: xmms/skinwin.c:116
+msgid "Select random skin on play"
+msgstr "Velg tilfeldig skin ved avspilling"
+
+#: xmms/skinwin.c:276
+msgid "(none)"
+msgstr "(ingen)"
+
+#: xmms/util.c:651
+msgid "Enqueue"
+msgstr "Enqueue"
+
+#: xmms/util.c:938
+msgid "Play files"
+msgstr "Spill filer"
+
+#: xmms/util.c:942
+msgid "Load files"
+msgstr "Last filer"
+
+#: xmms/util.c:947
+msgid "Add selected files"
+msgstr "Legg til valgte filer"
+
+#: xmms/util.c:948
+msgid "Add all files in directory"
+msgstr "Legg til alle filer i katalogen"
+
+#, fuzzy
+#~ msgid "Downmix to stereo"
+#~ msgstr "Joint Stereo"
+
+#, fuzzy
+#~ msgid "Vorbis Tag:"
+#~ msgstr "Ogg Vorbis-tag:"
+
+#, fuzzy
+#~ msgid "FLAC Info:"
+#~ msgstr "CD-info"
+
+#~ msgid "Select the directory where you want to store the MPEG streams:"
+#~ msgstr "Velg katalog for lagring av MPEG-strømmene:"
+
+#~ msgid "MPG123 Configuration"
+#~ msgstr "MPG123-konfigurasjon"
+
+#~ msgid "Stereo (if available)"
+#~ msgstr "Stereo (hvis tilgjengelig)"
+
+#~ msgid "Down sample:"
+#~ msgstr "Nedsampling:"
+
+#~ msgid "Decoder"
+#~ msgstr "Dekoder"
+
+#~ msgid "SHOUT/Icecast:"
+#~ msgstr "SHOUT/Icecast:"
+
+#~ msgid "Enable Icecast Metadata UDP Channel"
+#~ msgstr "Slå på Icecast metadata UDP kanal"
+
+#~ msgid "Disable ID3V2 tags"
+#~ msgstr "Slå av ID3V2-tags"
+
+#~ msgid "ID3 format:"
+#~ msgstr "ID3-format:"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to read from file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Kunne ikke skrive til filen: %s"
+
+#~ msgid "Couldn't write tag!"
+#~ msgstr "Kunne ikke oppdatere tag!"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to write to file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Kunne ikke skrive til filen: %s"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Unable to open file: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Kan ikke åpne fil: %s"
+
+#~ msgid "No tag to remove!"
+#~ msgstr "Det er ingen tag som kan fjernes!"
+
+#~ msgid "Couldn't remove tag!"
+#~ msgstr "Kunne ikke fjerne tag!"
+
+#~ msgid "ID3 Tag:"
+#~ msgstr "ID3-tag:"
+
+#~ msgid "Remove ID3"
+#~ msgstr "Fjern ID3"
+
+#~ msgid "MPEG Info:"
+#~ msgstr "MPEG-info:"
+
+#, c-format
+#~ msgid ""
+#~ "%d frames\n"
+#~ "Filesize: %lu B"
+#~ msgstr ""
+#~ "%d rammer\n"
+#~ "Filstørrelse: %lu B"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s:%d"
+#~ msgstr "Kunne ikke koble opp til vert %s:%d"
+
+#, c-format
+#~ msgid "Couldn't look up host %s"
+#~ msgstr "Kunne ikke finne vert %s"
+
+#, c-format
+#~ msgid "LOOKING UP %s"
+#~ msgstr "LETER ETTER %s"
+
+#, c-format
+#~ msgid "Couldn't connect to host %s"
+#~ msgstr "Kunne ikke koble opp til vert %s"
+
+#~ msgid "CONNECTED: WAITING FOR REPLY"
+#~ msgstr "OPPKOBLET: VENTER PÅ SVAR"
+
+#, c-format
+#~ msgid ""
+#~ "Couldn't connect to host %s\n"
+#~ "Server reported: %s"
+#~ msgstr ""
+#~ "Kunne ikke koble opp til vert %s\n"
+#~ "Tjeneren rapporterte: %s"
+
+#~ msgid "Blues"
+#~ msgstr "Blues"
+
+#~ msgid "Classic Rock"
+#~ msgstr "Classic Rock"
+
+#~ msgid "Country"
+#~ msgstr "Country"
+
+#~ msgid "Dance"
+#~ msgstr "Dance"
+
+#~ msgid "Disco"
+#~ msgstr "Disco"
+
+#~ msgid "Funk"
+#~ msgstr "Funk"
+
+#~ msgid "Grunge"
+#~ msgstr "Grunge"
+
+#~ msgid "Hip-Hop"
+#~ msgstr "Hip-Hop"
+
+#~ msgid "Jazz"
+#~ msgstr "Jazz"
+
+#~ msgid "Metal"
+#~ msgstr "Metal"
+
+#~ msgid "New Age"
+#~ msgstr "New Age"
+
+#~ msgid "Oldies"
+#~ msgstr "Oldies"
+
+#~ msgid "Other"
+#~ msgstr "Other"
+
+#~ msgid "Pop"
+#~ msgstr "Pop"
+
+#~ msgid "R&B"
+#~ msgstr "R&B"
+
+#~ msgid "Rap"
+#~ msgstr "Rap"
+
+#~ msgid "Reggae"
+#~ msgstr "Reggae"
+
+#~ msgid "Rock"
+#~ msgstr "Rock"
+
+#~ msgid "Techno"
+#~ msgstr "Techno"
+
+#~ msgid "Industrial"
+#~ msgstr "Industrial"
+
+#~ msgid "Alternative"
+#~ msgstr "Alternative"
+
+#~ msgid "Ska"
+#~ msgstr "Ska"
+
+#~ msgid "Death Metal"
+#~ msgstr "Death Metal"
+
+#~ msgid "Pranks"
+#~ msgstr "Pranks"
+
+#~ msgid "Soundtrack"
+#~ msgstr "Soundtrack"
+
+#~ msgid "Euro-Techno"
+#~ msgstr "Euro-Techno"
+
+#~ msgid "Ambient"
+#~ msgstr "Ambient"
+
+#~ msgid "Trip-Hop"
+#~ msgstr "Trip-Hop"
+
+#~ msgid "Vocal"
+#~ msgstr "Vocal"
+
+#~ msgid "Jazz+Funk"
+#~ msgstr "Jazz+Funk"
+
+#~ msgid "Fusion"
+#~ msgstr "Fusion"
+
+#~ msgid "Trance"
+#~ msgstr "Trance"
+
+#~ msgid "Classical"
+#~ msgstr "Classical"
+
+#~ msgid "Instrumental"
+#~ msgstr "Instrumental"
+
+#~ msgid "Acid"
+#~ msgstr "Acid"
+
+#~ msgid "House"
+#~ msgstr "House"
+
+#~ msgid "Game"
+#~ msgstr "Game"
+
+#~ msgid "Sound Clip"
+#~ msgstr "Sound Clip"
+
+#~ msgid "Gospel"
+#~ msgstr "Gospel"
+
+#~ msgid "Noise"
+#~ msgstr "Noise"
+
+#~ msgid "AlternRock"
+#~ msgstr "AlternRock"
+
+#~ msgid "Bass"
+#~ msgstr "Bass"
+
+#~ msgid "Soul"
+#~ msgstr "Soul"
+
+#~ msgid "Punk"
+#~ msgstr "Punk"
+
+#~ msgid "Space"
+#~ msgstr "Space"
+
+#~ msgid "Meditative"
+#~ msgstr "Meditative"
+
+#~ msgid "Instrumental Pop"
+#~ msgstr "Instrumental Pop"
+
+#~ msgid "Instrumental Rock"
+#~ msgstr "Instrumental Rock"
+
+#~ msgid "Ethnic"
+#~ msgstr "Ethnic"
+
+#~ msgid "Gothic"
+#~ msgstr "Gothic"
+
+#~ msgid "Darkwave"
+#~ msgstr "Darkwave"
+
+#~ msgid "Techno-Industrial"
+#~ msgstr "Techno-Industrial"
+
+#~ msgid "Electronic"
+#~ msgstr "Electronic"
+
+#~ msgid "Pop-Folk"
+#~ msgstr "Pop-Folk"
+
+#~ msgid "Eurodance"
+#~ msgstr "Eurodance"
+
+#~ msgid "Dream"
+#~ msgstr "Dream"
+
+#~ msgid "Southern Rock"
+#~ msgstr "Southern Rock"
+
+#~ msgid "Comedy"
+#~ msgstr "Comedy"
+
+#~ msgid "Cult"
+#~ msgstr "Cult"
+
+#~ msgid "Gangsta Rap"
+#~ msgstr "Gangsta Rap"
+
+#~ msgid "Top 40"
+#~ msgstr "Top 40"
+
+#~ msgid "Christian Rap"
+#~ msgstr "Christian Rap"
+
+#~ msgid "Pop/Funk"
+#~ msgstr "Pop/Funk"
+
+#~ msgid "Jungle"
+#~ msgstr "Jungle"
+
+#~ msgid "Native American"
+#~ msgstr "Native American"
+
+#~ msgid "Cabaret"
+#~ msgstr "Cabaret"
+
+#~ msgid "New Wave"
+#~ msgstr "New Wave"
+
+#~ msgid "Psychedelic"
+#~ msgstr "Psychedelic"
+
+#~ msgid "Rave"
+#~ msgstr "Rave"
+
+#~ msgid "Showtunes"
+#~ msgstr "Showtunes"
+
+#~ msgid "Trailer"
+#~ msgstr "Trailer"
+
+#~ msgid "Lo-Fi"
+#~ msgstr "Lo-Fi"
+
+#~ msgid "Tribal"
+#~ msgstr "Tribal"
+
+#~ msgid "Acid Punk"
+#~ msgstr "Acid Punk"
+
+#~ msgid "Acid Jazz"
+#~ msgstr "Acid Jazz"
+
+#~ msgid "Polka"
+#~ msgstr "Polka"
+
+#~ msgid "Retro"
+#~ msgstr "Retro"
+
+#~ msgid "Musical"
+#~ msgstr "Musical"
+
+#~ msgid "Rock & Roll"
+#~ msgstr "Rock & Roll"
+
+#~ msgid "Hard Rock"
+#~ msgstr "Hard Rock"
+
+#~ msgid "Folk"
+#~ msgstr "Folk"
+
+#~ msgid "Folk/Rock"
+#~ msgstr "Folk/Rock"
+
+#~ msgid "National Folk"
+#~ msgstr "National Folk"
+
+#~ msgid "Swing"
+#~ msgstr "Swing"
+
+#~ msgid "Fast-Fusion"
+#~ msgstr "Fast-Fusion"
+
+#~ msgid "Bebob"
+#~ msgstr "Bebob"
+
+#~ msgid "Latin"
+#~ msgstr "Latin"
+
+#~ msgid "Revival"
+#~ msgstr "Revival"
+
+#~ msgid "Celtic"
+#~ msgstr "Celtic"
+
+#~ msgid "Bluegrass"
+#~ msgstr "Bluegrass"
+
+#~ msgid "Avantgarde"
+#~ msgstr "Avantgarde"
+
+#~ msgid "Gothic Rock"
+#~ msgstr "Gothic Rock"
+
+#~ msgid "Progressive Rock"
+#~ msgstr "Progressive Rock"
+
+#~ msgid "Psychedelic Rock"
+#~ msgstr "Psychedelic Rock"
+
+#~ msgid "Symphonic Rock"
+#~ msgstr "Symphonic Rock"
+
+#~ msgid "Slow Rock"
+#~ msgstr "Slow Rock"
+
+#~ msgid "Big Band"
+#~ msgstr "Big Band"
+
+#~ msgid "Chorus"
+#~ msgstr "Chorus"
+
+#~ msgid "Easy Listening"
+#~ msgstr "Easy Listening"
+
+#~ msgid "Acoustic"
+#~ msgstr "Acoustic"
+
+#~ msgid "Humour"
+#~ msgstr "Humour"
+
+#~ msgid "Speech"
+#~ msgstr "Speech"
+
+#~ msgid "Chanson"
+#~ msgstr "Chanson"
+
+#~ msgid "Opera"
+#~ msgstr "Opera"
+
+#~ msgid "Chamber Music"
+#~ msgstr "Chamber Music"
+
+#~ msgid "Sonata"
+#~ msgstr "Sonata"
+
+#~ msgid "Symphony"
+#~ msgstr "Symphony"
+
+#~ msgid "Booty Bass"
+#~ msgstr "Booty Bass"
+
+#~ msgid "Primus"
+#~ msgstr "Primus"
+
+#~ msgid "Porn Groove"
+#~ msgstr "Porn Groove"
+
+#~ msgid "Satire"
+#~ msgstr "Satire"
+
+#~ msgid "Slow Jam"
+#~ msgstr "Slow Jam"
+
+#~ msgid "Club"
+#~ msgstr "Club"
+
+#~ msgid "Tango"
+#~ msgstr "Tango"
+
+#~ msgid "Samba"
+#~ msgstr "Samba"
+
+#~ msgid "Folklore"
+#~ msgstr "Folklore"
+
+#~ msgid "Ballad"
+#~ msgstr "Ballad"
+
+#~ msgid "Power Ballad"
+#~ msgstr "Power Ballad"
+
+#~ msgid "Rhythmic Soul"
+#~ msgstr "Rhythmic Soul"
+
+#~ msgid "Freestyle"
+#~ msgstr "Freestyle"
+
+#~ msgid "Duet"
+#~ msgstr "Duet"
+
+#~ msgid "Punk Rock"
+#~ msgstr "Punk Rock"
+
+#~ msgid "Drum Solo"
+#~ msgstr "Drum Solo"
+
+#~ msgid "A Cappella"
+#~ msgstr "A Cappella"
+
+#~ msgid "Euro-House"
+#~ msgstr "Euro-House"
+
+#~ msgid "Dance Hall"
+#~ msgstr "Dance Hall"
+
+#~ msgid "Goa"
+#~ msgstr "Goa"
+
+#~ msgid "Drum & Bass"
+#~ msgstr "Drum & Bass"
+
+#~ msgid "Club-House"
+#~ msgstr "Club-House"
+
+#~ msgid "Hardcore"
+#~ msgstr "Hardcore"
+
+#~ msgid "Terror"
+#~ msgstr "Terror"
+
+#~ msgid "Indie"
+#~ msgstr "Indie"
+
+#~ msgid "BritPop"
+#~ msgstr "BritPop"
+
+#, fuzzy
+#~ msgid "Afro Punk"
+#~ msgstr "Acid Punk"
+
+#~ msgid "Polsk Punk"
+#~ msgstr "Polsk Punk"
+
+#~ msgid "Beat"
+#~ msgstr "Beat"
+
+#~ msgid "Christian Gangsta Rap"
+#~ msgstr "Christian Gangsta Rap"
+
+#~ msgid "Heavy Metal"
+#~ msgstr "Heavy Metal"
+
+#~ msgid "Black Metal"
+#~ msgstr "Black Metal"
+
+#~ msgid "Crossover"
+#~ msgstr "Crossover"
+
+#~ msgid "Contemporary Christian"
+#~ msgstr "Contemporary Christian"
+
+#~ msgid "Christian Rock"
+#~ msgstr "Christian Rock"
+
+#~ msgid "Merengue"
+#~ msgstr "Merengue"
+
+#~ msgid "Salsa"
+#~ msgstr "Salsa"
+
+#~ msgid "Thrash Metal"
+#~ msgstr "Thrash Metal"
+
+#~ msgid "Anime"
+#~ msgstr "Anime"
+
+#~ msgid "JPop"
+#~ msgstr "JPop"
+
+#~ msgid "Synthpop"
+#~ msgstr "Synthpop"
+
+#, fuzzy
+#~ msgid "Art Rock"
+#~ msgstr "Hard Rock"
+
+#, fuzzy
+#~ msgid "Big Beat"
+#~ msgstr "Big Band"
+
+#, fuzzy
+#~ msgid "Downtempo"
+#~ msgstr "Nedsampling:"
+
+#, fuzzy
+#~ msgid "Eclectic"
+#~ msgstr "Electronic"
+
+#, fuzzy
+#~ msgid "Electro"
+#~ msgstr "Electronic"
+
+#, fuzzy
+#~ msgid "Electroclash"
+#~ msgstr "Electronic"
+
+#, fuzzy
+#~ msgid "Illbient"
+#~ msgstr "Ambient"
+
+#, fuzzy
+#~ msgid "Industro-Goth"
+#~ msgstr "Industrial"
+
+#, fuzzy
+#~ msgid "Jam Band"
+#~ msgstr "Big Band"
+
+#, fuzzy
+#~ msgid "Leftfield"
+#~ msgstr "Ben Gertzfield"
+
+#, fuzzy
+#~ msgid "Lounge"
+#~ msgstr "Grunge"
+
+#, fuzzy
+#~ msgid "Math Rock"
+#~ msgstr "Gothic Rock"
+
+#, fuzzy
+#~ msgid "Post-Punk"
+#~ msgstr "Polsk Punk"
+
+#, fuzzy
+#~ msgid "Post-Rock"
+#~ msgstr "Rock"
+
+#, fuzzy
+#~ msgid "Psytrance"
+#~ msgstr "Trance"
+
+#, fuzzy
+#~ msgid "Space Rock"
+#~ msgstr "Space"
+
+#, fuzzy
+#~ msgid "Trop Rock"
+#~ msgstr "Hard Rock"
+
+#, fuzzy
+#~ msgid "Neoclassical"
+#~ msgstr "Classical"
+
+#, fuzzy
+#~ msgid "Audio Theatre"
+#~ msgstr "Audio-enhet:"
+
+#, fuzzy
+#~ msgid "Indie Rock"
+#~ msgstr "Indie"
+
+#, fuzzy
+#~ msgid "G-Funk"
+#~ msgstr "Funk"
+
+#, fuzzy
+#~ msgid "Garage Rock"
+#~ msgstr "Hard Rock"
+
+#, fuzzy
+#~ msgid "Psybient"
+#~ msgstr "Ambient"
+
+#~ msgid "About MPEG Layer 1/2/3 plugin"
+#~ msgstr "Om MPEG Layer 1/2/3 plugin"
+
+#~ msgid ""
+#~ "mpg123 decoding engine by Michael Hipp <mh@mpg123.de>\n"
+#~ "Plugin by The XMMS team"
+#~ msgstr ""
+#~ "mpg123 dekodingsmotor av Michael Hipp <mh@mpg123.de>\n"
+#~ "Plugin av XMMS-teamet"
+
+#, c-format
+#~ msgid "MPEG Layer 1/2/3 Player %s"
+#~ msgstr "MPEG Layer 1/2/3 Player %s"
+
+#~ msgid "Select the directory where you want to store the Ogg Vorbis streams:"
+#~ msgstr "Velg katalog for lagring av Ogg Vorbis-strømmene:"
+
+#~ msgid "Ogg Vorbis Configuration"
+#~ msgstr "Ogg Vorbis-konfigurasjon"
+
+#~ msgid "Ogg Vorbis Tags:"
+#~ msgstr "Ogg Vorbis-tags:"
+
+#~ msgid "ReplayGain Settings:"
+#~ msgstr "ReplayGain-innstillinger:"
+
+#~ msgid "Enable Clipping Prevention"
+#~ msgstr "Enable Clipping Prevention"
+
+#~ msgid "Enable ReplayGain"
+#~ msgstr "Enable ReplayGain"
+
+#~ msgid "ReplayGain Type:"
+#~ msgstr "ReplayGain type:"
+
+#~ msgid "use Track Gain/Peak"
+#~ msgstr "bruk «Track Gain/Peak»"
+
+#~ msgid "use Album Gain/Peak"
+#~ msgstr "bruk «Album Gain/Peak»"
+
+#~ msgid "Enable 6dB Boost + Hard Limiting"
+#~ msgstr "Enable 6dB Boost + Hard Limiting"
+
+#~ msgid "ReplayGain"
+#~ msgstr "ReplayGain"
+
+#, fuzzy
+#~ msgid "Channels"
+#~ msgstr "Kanaler:"
+
+#, c-format
+#~ msgid ""
+#~ "An error occurred:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Det oppstod en feil:\n"
+#~ "%s"
+
+#~ msgid "Error!"
+#~ msgstr "Feil!"
+
+#~ msgid "Failed to modify tag"
+#~ msgstr "Kunne ikke endre tag"
+
+#~ msgid "Ogg Vorbis Tag:"
+#~ msgstr "Ogg Vorbis-tag:"
+
+#~ msgid "Date:"
+#~ msgstr "Dato:"
+
+#~ msgid "Description:"
+#~ msgstr "Beskrivelse:"
+
+#~ msgid "Location:"
+#~ msgstr "Adresse:"
+
+#~ msgid "Version:"
+#~ msgstr "Versjon:"
+
+#~ msgid "ISRC number:"
+#~ msgstr "ISRC-nummer:"
+
+#~ msgid "Organization:"
+#~ msgstr "Organisasjon:"
+
+#~ msgid "Copyright:"
+#~ msgstr "Opphavsrett:"
+
+#~ msgid "Remove Tag"
+#~ msgstr "Fjern ID3-tag"
+
+#~ msgid "Ogg Vorbis Info:"
+#~ msgstr "Ogg Vorbis-informasjon:"
+
+#, c-format
+#~ msgid "Nominal bitrate: %d kbps"
+#~ msgstr "Nominell bitrate: %d kb/s"
+
+#, c-format
+#~ msgid "Ogg Vorbis Player %s"
+#~ msgstr "Ogg Vorbis-spiller %s"
+
+#~ msgid "About Ogg Vorbis Plugin"
+#~ msgstr "Om Ogg Vorbis-plugin"
+
+#~ msgid ""
+#~ "Ogg Vorbis Plugin by the Xiph.org Foundation\n"
+#~ "\n"
+#~ "Original code by\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Contributions from\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Haavard Kvaalen <havardk@xmms.org>\n"
+#~ "Gian-Carlo Pascutto <gcp@sjeng.org>\n"
+#~ "\n"
+#~ "Visit the Xiph.org Foundation at http://www.xiph.org/\n"
+#~ msgstr ""
+#~ "Ogg Vorbis-plugin av Xiph.org Foundation\n"
+#~ "\n"
+#~ "Original kode av\n"
+#~ "Tony Arcieri <bascule@inferno.tusculum.edu>\n"
+#~ "Med hjelp fra\n"
+#~ "Chris Montgomery <monty@xiph.org>\n"
+#~ "Peter Alm <peter@xmms.org>\n"
+#~ "Michael Smith <msmith@labyrinth.edu.au>\n"
+#~ "Jack Moffitt <jack@icecast.org>\n"
+#~ "Jorn Baayen <jorn@nl.linux.org>\n"
+#~ "Håvard Kvålen <havardk@xmms.org>\n"
+#~ "Gian-Carlo Pascutto <gcp@sjeng.org>\n"
+#~ "\n"
+#~ "Besøk Xiph.org Foundation på http://www.xiph.org/\n"
+
+#~ msgid "CD Index:"
+#~ msgstr "CD Index:"
+
+#~ msgid "Use CD Index"
+#~ msgstr "Benytt CD Index"
+
+#~ msgid "CD Index server:"
+#~ msgstr "CD Index tjener:"
+
+#~ msgid "Automatic detection"
+#~ msgstr "Automatisk oppdagelse"
+
+#~ msgid "3DNow! optimized decoder"
+#~ msgstr "3DNow! optimisert dekoder"
+
+#~ msgid "MMX optimized decoder"
+#~ msgstr "MMX optimisert dekoder"
+
+#~ msgid "FPU decoder"
+#~ msgstr "FPU dekoder"
+
+#~ msgid "X Multimedia System"
+#~ msgstr "X Multimedia System"
+
+#~ msgid "Latitude"
+#~ msgstr "Breddegrad"
+
+#~ msgid "Longitude"
+#~ msgstr "Lengdegrad"
+
+#~ msgid "Description"
+#~ msgstr "Beskrivelse"
+
+#~ msgid "CDDB"
+#~ msgstr "CDDB"
+
+#~ msgid "Unable to connect to CDDB-server"
+#~ msgstr "Fikk ikke kontakt med CDDB-server"
+
+#, fuzzy
+#~ msgid "No site information available"
+#~ msgstr "Stereo (hvis tilgjengelig)"
+
+#~ msgid "CDDB servers"
+#~ msgstr "CDDB tjenere"
+
+#~ msgid "Get server list"
+#~ msgstr "Hent tjenerliste"
+
+#~ msgid "/Load/Preset"
+#~ msgstr "/Last inn/Forhåndsinnstilling"
+
+#~ msgid "/Load/Default"
+#~ msgstr "/Last inn/Standardverdier"
+
+#~ msgid "/Load/-"
+#~ msgstr "/Last inn/-"
+
+#~ msgid "/Load/Zero"
+#~ msgstr "/Last inn/Nuller"
+
+#~ msgid "/Save"
+#~ msgstr "/Lagre"
+
+#~ msgid "/Save/Preset"
+#~ msgstr "/Lagre/Forhåndsinnstilling"
+
+#~ msgid "/Save/Auto-load preset"
+#~ msgstr "/Lagre/Auto-forhåndsinnstilling"
+
+#~ msgid "/Save/Default"
+#~ msgstr "/Lagre/Standardverdier"
+
+#~ msgid "/Save/-"
+#~ msgstr "/Lagre/-"
+
+#~ msgid "/Save/To file"
+#~ msgstr "/Lagre/Til fil"
+
+#~ msgid "/Delete"
+#~ msgstr "/Slett"
+
+#~ msgid "/Delete/Preset"
+#~ msgstr "/Slett/Forhåndsinnstilling"
+
+#~ msgid "/Delete/Auto-load preset"
+#~ msgstr "/Slett/Auto-forhåndsinnstilling"
+
+#~ msgid "/Configure Equalizer"
+#~ msgstr "/Konfigurer equalizer"
+
+#~ msgid "/Preferences"
+#~ msgstr "/Instillinger"
+
+#~ msgid "/-"
+#~ msgstr "/-"
+
+#~ msgid "/Repeat"
+#~ msgstr "/Gjenta"
+
+#~ msgid "/Shuffle"
+#~ msgstr "/Omstokk"
+
+#~ msgid "/File Info"
+#~ msgstr "/Filinfo"
+
+#~ msgid "/Visualization Mode/Analyzer"
+#~ msgstr "/Visualisieringsmodus/Analyserer"
+
+#~ msgid "/Visualization Mode/Scope"
+#~ msgstr "/Visualisieringsmodus/Scope"
+
+#~ msgid "/Visualization Mode/Off"
+#~ msgstr "/Visualisieringsmodus/Av"
+
+#~ msgid "/Analyzer Mode/Normal"
+#~ msgstr "/Analysemodus/Normal"
+
+#~ msgid "/Analyzer Mode/Fire"
+#~ msgstr "/Analysemodus/Ild"
+
+#~ msgid "/Analyzer Mode/-"
+#~ msgstr "/Analysemodus/-"
+
+#~ msgid "/Analyzer Mode/Lines"
+#~ msgstr "/Analysemodus/Linjen"
+
+#~ msgid "/Analyzer Mode/Bars"
+#~ msgstr "/Analysemodus/Stolper"
+
+#~ msgid "/Analyzer Mode/Peaks"
+#~ msgstr "/Analysemodus/Toppunkt"
+
+#~ msgid "/Scope Mode/Line Scope"
+#~ msgstr "/Scopemodus/Linje-scope"
+
+#~ msgid "/WindowShade VU Mode/Normal"
+#~ msgstr "/WindowShade VU-modus/Normal"
+
+#~ msgid "/WindowShade VU Mode/Smooth"
+#~ msgstr "/WindowShade VU-modus/Glatt"
+
+#~ msgid "/Analyzer Falloff/Slowest"
+#~ msgstr "/Analyse fallhastighet/Meget langsom"
+
+#~ msgid "/Analyzer Falloff/Slow"
+#~ msgstr "/Analyse fallhastighet/Langsom"
+
+#~ msgid "/Analyzer Falloff/Medium"
+#~ msgstr "/Analyse fallhastighet/Middels"
+
+#~ msgid "/Analyzer Falloff/Fast"
+#~ msgstr "/Analyse fallhastighet/Rask"
+
+#~ msgid "/Analyzer Falloff/Fastest"
+#~ msgstr "/Analyse fallhastighet/Meget rask"
+
+#~ msgid "/Peaks Falloff/Slowest"
+#~ msgstr "/Toppunkt fallhastighet/Meget langom"
+
+#~ msgid "/Peaks Falloff/Slow"
+#~ msgstr "/Toppunkt fallhastighet/Langsom"
+
+#~ msgid "/Peaks Falloff/Medium"
+#~ msgstr "/Toppunkt fallhastighet/Middels"
+
+#~ msgid "/Peaks Falloff/Fast"
+#~ msgstr "/Toppunkt fallhastighet/Rask"
+
+#~ msgid "/Peaks Falloff/Fastest"
+#~ msgstr "/Toppunkt fallhastighet/Meget rask"
+
+#~ msgid "/Visualization plugins"
+#~ msgstr "/Visualisierings-plugin"
+
+#~ msgid "/About XMMS"
+#~ msgstr "/Om XMMS"
+
+#~ msgid "/Main Window"
+#~ msgstr "/Hovedvindu"
+
+#~ msgid "/Options"
+#~ msgstr "/Opsjoner"
+
+#~ msgid "/Playback/Previous"
+#~ msgstr "/Avspilling/Forrige"
+
+#~ msgid "/Playback/Play"
+#~ msgstr "/Avspilling/Spill"
+
+#~ msgid "/Playback/Pause"
+#~ msgstr "/Avspilling/Pause"
+
+#~ msgid "/Playback/Stop"
+#~ msgstr "/Avspilling/Stopp"
+
+#~ msgid "/Playback/Next"
+#~ msgstr "/Avspilling/Neste"
+
+#~ msgid "/Playback/-"
+#~ msgstr "/Avspilling/-"
+
+#~ msgid "/Playback/Jump to Time"
+#~ msgstr "/Avspilling/Hopp til tidspunkt"
+
+#~ msgid "/Playback/Jump to File"
+#~ msgstr "/Avspilling/Hopp til fil"
+
+#~ msgid "GLib does not support threads."
+#~ msgstr "Glib støtter ikke tråder."
+
+#, c-format
+#~ msgid ""
+#~ "Sorry, your GTK+ version (%d.%d.%d) doesn't work with XMMS.\n"
+#~ "Please use GTK+ %s or newer.\n"
+#~ msgstr ""
+#~ "Beklager, din GTK+ versjon (%d.%d.%d) virker ikke med XMMS.\n"
+#~ "Du trenger GTK+ %s eller nyere.\n"
+
+#~ msgid "/Sort List/By Title"
+#~ msgstr "/Sorter liste/Etter tittel"
+
+#~ msgid "/Sort List/By Filename"
+#~ msgstr "/Sorter liste/Etter filnavn"
+
+#
+#~ msgid "/Sort List/By Date"
+#~ msgstr "/Sorter liste/Etter dato"
+
+#~ msgid "/Sort Selection/By Title"
+#~ msgstr "/Sorter utvalg/Etter tittel"
+
+#~ msgid "/Sort Selection/By Filename"
+#~ msgstr "/Sorter utvalg/Etter filnavn"
+
+#~ msgid "/Sort Selection/By Path + Filename"
+#~ msgstr "/Sorter utvalg/Etter filsti og filnavn"
+
+#
+#~ msgid "/Sort Selection/By Date"
+#~ msgstr "/Sorter utvalg/Etter dato"
+
+#~ msgid "/Add"
+#~ msgstr "/Legg til"
+
+#~ msgid "/Add/File"
+#~ msgstr "/Legg til/Fil"
+
+#~ msgid "/Add/Directory"
+#~ msgstr "/Legg til/Katalog"
+
+#~ msgid "/Add/Url"
+#~ msgstr "/Legg til/Url"
+
+#~ msgid "/Remove/Crop"
+#~ msgstr "/Fjern/Ikke-valgte"
+
+#~ msgid "/Remove/All"
+#~ msgstr "/Fjern/Alle"
+
+#~ msgid "/Remove/Misc"
+#~ msgstr "/Fjern/Diverse"
+
+#~ msgid "/Selection/Select None"
+#~ msgstr "/Valgte/Velg ingen"
+
+#~ msgid "/Selection/Invert Selection"
+#~ msgstr "/Valgte/Inverter valgte"
+
+#~ msgid "/Selection/-"
+#~ msgstr "/Valgte/-"
+
+#~ msgid "/Playlist"
+#~ msgstr "/Spilleliste"
+
+#~ msgid "/Playlist/Load List"
+#~ msgstr "/Spilleliste/Last"
+
+#~ msgid "/Playlist/Save List"
+#~ msgstr "/Spilleliste/Lagre"
+
+#~ msgid "Use fontsets (Enable for multi-byte charset support)"
+#~ msgstr "Bruke fontsett (Slå på for multi-byte tegnsettstøtte)"
+
+#~ msgid "Lookup failed"
+#~ msgstr "Oppslag feilet"
+
+#, fuzzy
+#~ msgid "Failed to connect"
+#~ msgstr "Kunne ikke endre tag"
+
+#~ msgid "xmms applet"
+#~ msgstr "XMMS-applet"
+
+#~ msgid "Copyright (C) Anders Carlsson 1999), Hiroshi Takekawa 2001"
+#~ msgstr "Copyright (C) Anders Carlsson 1999, Hiroshi Takekawa 2001"
+
+#~ msgid ""
+#~ "A simple xmms gnome panel applet by Anders Carlsson.\n"
+#~ "Some code is from wmxmms by Mikael Alm.\n"
+#~ "Tooltip support by Hiroshi Takekawa."
+#~ msgstr ""
+#~ "En enkel XMMS Gnome-applet av Anders Carlsson.\n"
+#~ "En del kode hentet fra wmxmms av Mikael Alm.\n"
+#~ "Tooltips-støtte av Hiroshi Takekawa."
+
+#~ msgid "About..."
+#~ msgstr "Om..."
+
+#~ msgid ""
+#~ "The SHA-1 hash function failed to properly\n"
+#~ "generate a test key.  As such, Xmms will\n"
+#~ "not be able to contact a CD Index server.\n"
+#~ msgstr ""
+#~ "SHA-1 hash funksjonen klarte ikke å\n"
+#~ "generere en testnøkkel. pga. dette vil ikke Xmms\n"
+#~ "kunne kontakte en CD-index tjener.\n"
+
+#~ msgid "Samplerate: %ld Hz"
+#~ msgstr "Samplerate: %ld Hz"
+
+#~ msgid "User defined:"
+#~ msgstr "Brukerdefinert:"
+
+#~ msgid "Mixer device"
+#~ msgstr "Mikser-enhet"
+
+#~ msgid "XMMS"
+#~ msgstr "XMMS"
+
+#~ msgid ""
+#~ "Sorry, threads isn't supported on your platform.\n"
+#~ "\n"
+#~ "If you're on a libc5 based linux system and installed GLIB & GTK+ before "
+#~ "you\n"
+#~ "installed LinuxThreads you need to recompile GLIB & GTK+\n"
+#~ msgstr ""
+#~ "Beklager, tråder er ikke støttet på din maskinvare.\n"
+#~ "\n"
+#~ "Dersom du har et libc5 basert Linuxsystem og installerte GLIB og GTK+ før "
+#~ "du\n"
+#~ "installerte LinuxThreads, så må du rekompilere GLIB og GTK+.\n"
+#~ "\n"
+
+#~ msgid "Transparent playlist window"
+#~ msgstr "Transparent spillelistevindu"

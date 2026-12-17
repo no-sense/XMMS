@@ -1,0 +1,669 @@
+/*  XMMS - Cross-platform multimedia player
+ *  Copyright (C) 1998-2003  Peter Alm, Mikael Alm, Olle Hallnas,
+ *                           Thomas Nilsson and 4Front Technologies
+ *  Copyright (C) 1999-2003  Haavard Kvaalen
+ *
+ *  This program is free software; you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation; either version 2 of the License, or
+ *  (at your option) any later version.
+ *
+ *  This program is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License
+ *  along with this program; if not, write to the Free Software
+ *  Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
+ */
+#include "xmms.h"
+#include "fft.h"
+#include "libxmms/titlestring.h"
+#include "libxmms/util.h"
+#include "libxmms/xconvert.h"
+#ifdef HAVE_MPRIS
+#include "mpris.h"
+#endif
+
+static pthread_mutex_t vis_mutex = PTHREAD_MUTEX_INITIALIZER;
+
+struct vis_node
+{
+    int    time;
+    int    nch;
+    int    length;  /* number of samples per channel */
+    gint16 data[2][512];
+};
+
+struct InputPluginData* ip_data;
+static GList*           vis_list        = NULL;
+
+static gchar*           input_info_text = NULL;
+static GMutex           info_text_lock;
+static GMutex           iplugins_lock;  /* disabled_iplugins vs. the playlist add worker */
+extern PlayStatus*      mainwin_playstatus;
+
+void         input_add_vis_pcm(int time, AFormat fmt, int nch, int length, void* ptr);
+InputVisType input_get_vis_type();
+void         input_set_info(char* t, int len, int r, int f, int nch);
+void         input_set_info_text(gchar* text);
+
+InputPlugin* get_current_input_plugin(void)
+{
+    return ip_data->current_input_plugin;
+}
+
+void set_current_input_plugin(InputPlugin* ip)
+{
+    ip_data->current_input_plugin = ip;
+}
+
+GList* get_input_list(void)
+{
+    return ip_data->input_list;
+}
+
+static void free_vis_data(void)
+{
+    GList* node;
+    pthread_mutex_lock(&vis_mutex);
+    node = vis_list;
+
+    while (node)
+    {
+        g_free(node->data);
+        node = g_list_next(node);
+    }
+
+    g_list_free(vis_list);
+    vis_list = NULL;
+    pthread_mutex_unlock(&vis_mutex);
+}
+
+static gint16 sample_to_s16(AFormat fmt, const guint8* p)
+{
+    switch (fmt)
+    {
+    case FMT_U8:
+        return (gint16) ((p[0] ^ 0x80) << 8);
+    case FMT_S8:
+        return (gint16) (p[0] << 8);
+    case FMT_U16_LE:
+        return (gint16) (GUINT16_FROM_LE(*(const guint16*) p) ^ 0x8000);
+    case FMT_U16_BE:
+        return (gint16) (GUINT16_FROM_BE(*(const guint16*) p) ^ 0x8000);
+    case FMT_U16_NE:
+        return (gint16) (*(const guint16*) p ^ 0x8000);
+    case FMT_S16_LE:
+        return GINT16_FROM_LE(*(const gint16*) p);
+    case FMT_S16_BE:
+        return GINT16_FROM_BE(*(const gint16*) p);
+    case FMT_S16_NE:
+        return *(const gint16*) p;
+    case FMT_S32_LE:
+        return (gint16) (p[3] << 8 | p[2]);
+    case FMT_S32_BE:
+        return (gint16) (p[0] << 8 | p[1]);
+    case FMT_S32_NE:
+#ifdef WORDS_BIGENDIAN
+        return (gint16) (p[0] << 8 | p[1]);
+#else
+        return (gint16) (p[3] << 8 | p[2]);
+#endif
+    }
+
+    return 0;
+}
+
+static void convert_to_s16_ne(AFormat fmt, gpointer ptr, gint16* left, gint16* right,
+                              int nch, int max)
+{
+    int     i;
+    guint8* p   = ptr;
+    int     bps = xmms_format_bytes(fmt);
+
+    for (i = 0; i < max; i++, p += (bps * nch))
+    {
+        left[i] = right[i] = sample_to_s16(fmt, p);
+
+        if (nch > 1)
+        {
+            right[i] = sample_to_s16(fmt, p + bps);
+        }
+    }
+}
+
+InputVisType input_get_vis_type()
+{
+    return INPUT_VIS_OFF;
+}
+
+void input_add_vis_pcm(int time, AFormat fmt, int nch, int length, void* ptr)
+{
+    struct vis_node* vis_node;
+    int              bps = xmms_format_bytes(fmt);
+    int              max;
+
+    if (nch < 1 || bps == 0)
+    {
+        return;
+    }
+
+    max              = length / (nch * bps);
+    max              = CLAMP(max, 0, 512);
+
+    vis_node         = g_malloc0(sizeof(*vis_node));
+    vis_node->time   = time;
+    vis_node->nch    = MIN(nch, 2);
+    vis_node->length = max;
+    convert_to_s16_ne(fmt, ptr, vis_node->data[0], vis_node->data[1], nch, max);
+
+    pthread_mutex_lock(&vis_mutex);
+    vis_list = g_list_append(vis_list, vis_node);
+    pthread_mutex_unlock(&vis_mutex);
+}
+
+gboolean input_check_file(gchar* filename)
+{
+    GList*       node;
+    InputPlugin* ip;
+    gboolean     ret = FALSE;
+
+    g_mutex_lock(&iplugins_lock);
+    node = get_input_list();
+
+    while (node)
+    {
+        ip = (InputPlugin*) node->data;
+
+        if (ip && !g_list_find(disabled_iplugins, ip) &&
+            ip->is_our_file(filename))
+        {
+            ret = TRUE;
+            break;
+        }
+
+        node = node->next;
+    }
+
+    g_mutex_unlock(&iplugins_lock);
+    return ret;
+}
+
+/* Main thread only (Preferences) */
+void input_set_plugin_enabled(InputPlugin* ip, gboolean enabled)
+{
+    g_mutex_lock(&iplugins_lock);
+
+    if (!enabled)
+    {
+        disabled_iplugins = g_list_append(disabled_iplugins, ip);
+    }
+    else if (g_list_find(disabled_iplugins, ip))
+    {
+        disabled_iplugins = g_list_remove(disabled_iplugins, ip);
+    }
+
+    g_mutex_unlock(&iplugins_lock);
+}
+
+void input_play(char* filename)
+{
+    GList*       node;
+    InputPlugin* ip;
+
+    node = get_input_list();
+
+    if (get_current_output_plugin() == NULL)
+    {
+        xmms_show_message(_("No output plugin"),
+                          _("No output plugin has been selected"),
+                          _("Ok"), FALSE, NULL, NULL);
+        mainwin_stop_pushed();
+        return;
+    }
+
+    while (node)
+    {
+        ip = node->data;
+
+        if (ip && !g_list_find(disabled_iplugins, ip) &&
+            ip->is_our_file(filename))
+        {
+            set_current_input_plugin(ip);
+            ip->output       = get_current_output_plugin();
+            ip->play_file(filename);
+            ip_data->playing = TRUE;
+            return;
+        }
+
+        node = node->next;
+    }
+
+    /* We set the playing flag even if no inputplugin
+     * recognizes the file. This way we are sure it will be skipped. */
+    ip_data->playing = TRUE;
+    set_current_input_plugin(NULL);
+}
+
+void input_seek(int time)
+{
+    if (ip_data->playing && get_current_input_plugin())
+    {
+        free_vis_data();
+        get_current_input_plugin()->seek(time);
+#ifdef HAVE_MPRIS
+        mpris_seeked();
+#endif
+    }
+}
+
+void input_stop(void)
+{
+    if (ip_data->playing && get_current_input_plugin())
+    {
+        ip_data->playing = FALSE;
+
+        if (ip_data->paused)
+        {
+            input_pause();
+        }
+
+        if (get_current_input_plugin()->stop)
+        {
+            get_current_input_plugin()->stop();
+        }
+
+        free_vis_data();
+        ip_data->paused = FALSE;
+
+        input_set_info_text(NULL);
+    }
+
+    ip_data->playing = FALSE;
+}
+
+void input_pause(void)
+{
+    if (get_input_playing() && get_current_input_plugin())
+    {
+        ip_data->paused = !ip_data->paused;
+
+        if (ip_data->paused)
+        {
+            playstatus_set_status(mainwin_playstatus, STATUS_PAUSE);
+        }
+        else
+        {
+            playstatus_set_status(mainwin_playstatus, STATUS_PLAY);
+        }
+
+        get_current_input_plugin()->pause(ip_data->paused);
+    }
+}
+
+gint input_get_time(void)
+{
+    gint time;
+
+    if (get_input_playing() && get_current_input_plugin())
+    {
+        time = get_current_input_plugin()->get_time();
+    }
+    else
+    {
+        time = -1;
+    }
+
+    return time;
+}
+
+void input_set_eq(int on, float preamp, float* bands)
+{
+    if (ip_data->playing)
+    {
+        if (get_current_input_plugin() && get_current_input_plugin()->set_eq)
+        {
+            get_current_input_plugin()->set_eq(on, preamp, bands);
+        }
+    }
+}
+
+void input_get_song_info(gchar* filename, gchar** title, gint* length)
+{
+    GList*       node;
+    InputPlugin* ip = NULL;
+
+    node = get_input_list();
+
+    while (node)
+    {
+        ip = (InputPlugin*) node->data;
+
+        if (!g_list_find(disabled_iplugins, ip) &&
+            ip->is_our_file(filename))
+        {
+            break;
+        }
+
+        node = node->next;
+    }
+
+    if (ip && node && ip->get_song_info)
+    {
+        ip->get_song_info(filename, title, length);
+    }
+    else
+    {
+        gchar*      dir, * ext;
+        TitleInput* input;
+
+        XMMS_NEW_TITLEINPUT(input);
+
+        /* %f: name without extension, %e: extension, %F: directory ending in / */
+        dir              = g_path_get_dirname(filename);
+        input->file_name = g_path_get_basename(filename);
+        ext              = strrchr((gchar*) input->file_name, '.');
+
+        if (ext && ext != input->file_name)
+        {
+            *ext++ = '\0';
+        }
+        else
+        {
+            ext = NULL;
+        }
+
+        input->file_ext  = ext;
+        input->file_path = g_str_has_suffix(dir, "/") ? g_strdup(dir) : g_strconcat(dir, "/", NULL);
+        g_free(dir);
+
+        (*title) = xmms_get_titlestring(xmms_get_gentitle_format(),
+                                        input);
+
+        if ((*title) == NULL)
+        {
+            (*title) = g_strdup(input->file_name);
+        }
+
+        (*length) = -1;
+        g_free((gchar*) input->file_name);
+        g_free(input->file_path);
+        g_free(input);
+    }
+}
+
+static void input_general_file_info_box(char* filename, InputPlugin* ip)
+{
+    GtkWidget* window, * vbox;
+    GtkWidget* label, * filename_hbox, * filename_entry;
+    GtkWidget* bbox, * cancel;
+
+    char*      title, * iplugin;
+
+    window = gtk_window_new(GTK_WINDOW_TOPLEVEL);
+    gtk_window_set_resizable(GTK_WINDOW(window), FALSE);
+    title  = g_strdup_printf(_("File Info - %s"), g_basename(filename));
+    gtk_window_set_title(GTK_WINDOW(window), title);
+    g_free(title);
+    gtk_container_set_border_width(GTK_CONTAINER(window), 10);
+
+    vbox = gtk_vbox_new(FALSE, 10);
+    gtk_container_add(GTK_CONTAINER(window), vbox);
+
+    filename_hbox = gtk_hbox_new(FALSE, 5);
+    gtk_box_pack_start(GTK_BOX(vbox), filename_hbox, FALSE, TRUE, 0);
+
+    label          = gtk_label_new(_("Filename:"));
+    gtk_box_pack_start(GTK_BOX(filename_hbox), label, FALSE, TRUE, 0);
+    filename_entry = gtk_entry_new();
+    gtk_entry_set_text(GTK_ENTRY(filename_entry), filename);
+    gtk_editable_set_editable(GTK_EDITABLE(filename_entry), FALSE);
+    gtk_box_pack_start(GTK_BOX(filename_hbox), filename_entry, TRUE, TRUE, 0);
+
+    if (ip)
+    {
+        if (ip->description)
+        {
+            iplugin = ip->description;
+        }
+        else
+        {
+            iplugin = ip->filename;
+        }
+    }
+    else
+    {
+        iplugin = _("No input plugin recognized this file");
+    }
+
+    title = g_strdup_printf(_("Input plugin: %s"), iplugin);
+
+    label = gtk_label_new(title);
+    gtk_misc_set_alignment(GTK_MISC(label), 0, 0.5);
+    gtk_label_set_justify(GTK_LABEL(label), GTK_JUSTIFY_LEFT);
+    g_free(title);
+    gtk_box_pack_start(GTK_BOX(vbox), label, FALSE, TRUE, 0);
+
+    bbox = gtk_hbutton_box_new();
+    gtk_button_box_set_layout(GTK_BUTTON_BOX(bbox), GTK_BUTTONBOX_END);
+    gtk_box_pack_start(GTK_BOX(vbox), bbox, FALSE, FALSE, 0);
+
+    cancel = gtk_button_new_with_label(_("Close"));
+    g_signal_connect_swapped(G_OBJECT(cancel), "clicked",
+                             G_CALLBACK(gtk_widget_destroy),
+                             G_OBJECT(window));
+    gtk_widget_set_can_default(cancel, TRUE);
+    gtk_box_pack_start(GTK_BOX(bbox), cancel, TRUE, TRUE, 0);
+
+    gtk_widget_show_all(window);
+}
+
+void input_file_info_box(gchar* filename)
+{
+    GList*       node;
+    InputPlugin* ip;
+
+    node = get_input_list();
+
+    while (node)
+    {
+        ip = (InputPlugin*) node->data;
+
+        if (!g_list_find(disabled_iplugins, ip) && ip->is_our_file(filename))
+        {
+            if (ip->file_info_box)
+            {
+                ip->file_info_box(filename);
+            }
+            else
+            {
+                input_general_file_info_box(filename, ip);
+            }
+
+            return;
+        }
+
+        node = node->next;
+    }
+
+    input_general_file_info_box(filename, NULL);
+}
+
+GList* input_scan_dir(gchar* dir)
+{
+    GList*       node, * ret = NULL;
+    InputPlugin* ip;
+
+    g_mutex_lock(&iplugins_lock);
+    node = get_input_list();
+
+    while (node && !ret)
+    {
+        ip = (InputPlugin*) node->data;
+
+        if (ip && ip->scan_dir && !g_list_find(disabled_iplugins, ip))
+        {
+            ret = ip->scan_dir(dir);
+        }
+
+        node = g_list_next(node);
+    }
+
+    g_mutex_unlock(&iplugins_lock);
+    return ret;
+}
+
+void input_get_volume(int* l, int* r)
+{
+    *l = -1;
+    *r = -1;
+
+    if (get_input_playing())
+    {
+        if (get_current_input_plugin() &&
+            get_current_input_plugin()->get_volume)
+        {
+            get_current_input_plugin()->get_volume(l, r);
+            return;
+        }
+    }
+
+    output_get_volume(l, r);
+}
+
+void input_set_volume(int l, int r)
+{
+    if (get_input_playing())
+    {
+        if (get_current_input_plugin() &&
+            get_current_input_plugin()->set_volume)
+        {
+            get_current_input_plugin()->set_volume(l, r);
+            return;
+        }
+    }
+
+    output_set_volume(l, r);
+}
+
+gboolean get_input_playing(void)
+{
+    return ip_data->playing;
+}
+
+gboolean get_input_paused(void)
+{
+    return ip_data->paused;
+}
+
+void input_update_vis(int time)
+{
+    GList*           node;
+    struct vis_node* vis   = NULL;
+    gboolean         found = FALSE;
+
+    pthread_mutex_lock(&vis_mutex);
+    node = vis_list;
+
+    while (g_list_next(node) && !found)
+    {
+        struct vis_node* visnext = node->next->data;
+        vis = node->data;
+
+        if (!(vis->time < time))
+        {
+            break;
+        }
+
+        vis_list = g_list_remove_link(vis_list, node);
+        g_list_free_1(node);
+
+        if (visnext->time >= time)
+        {
+            found = TRUE;
+            break;
+        }
+
+        g_free(vis);
+        node = vis_list;
+    }
+
+    pthread_mutex_unlock(&vis_mutex);
+
+    if (found)
+    {
+        vis_send_data(vis->data, vis->nch, vis->length);
+        g_free(vis);
+    }
+    else
+    {
+        vis_send_data(NULL, 0, 0);
+    }
+}
+
+gchar* input_get_info_text(void)
+{
+    gchar* rtn;
+    g_mutex_lock(&info_text_lock);
+    rtn = g_strdup(input_info_text);
+    g_mutex_unlock(&info_text_lock);
+
+    return rtn;
+}
+
+static gboolean input_info_text_idle(gpointer data)
+{
+    (void) data;
+    mainwin_set_info_text();
+    return FALSE;
+}
+
+void input_set_info_text(gchar* text)
+{
+    g_mutex_lock(&info_text_lock);
+
+    if (input_info_text)
+    {
+        g_free(input_info_text);
+    }
+
+    if (text)
+    {
+        input_info_text = g_strdup(text);
+    }
+    else
+    {
+        input_info_text = NULL;
+    }
+
+    g_mutex_unlock(&info_text_lock);
+
+    /* schedule mainwin_set_info_text() */
+    gdk_threads_add_idle(input_info_text_idle, NULL);
+}
+
+void input_about(gint index)
+{
+    InputPlugin* ip;
+
+    ip = g_list_nth(ip_data->input_list, index)->data;
+
+    if (ip && ip->about)
+    {
+        ip->about();
+    }
+}
+
+void input_configure(gint index)
+{
+    InputPlugin* ip;
+
+    ip = g_list_nth(ip_data->input_list, index)->data;
+
+    if (ip && ip->configure)
+    {
+        ip->configure();
+    }
+}

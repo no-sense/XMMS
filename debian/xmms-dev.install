@@ -1,0 +1,4 @@
+usr/bin/xmms-config
+usr/include/xmms
+usr/lib/*/libxmms.so
+usr/share/aclocal/xmms.m4

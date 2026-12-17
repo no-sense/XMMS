@@ -1,0 +1,23 @@
+[Desktop Entry]
+Name=XMMS
+GenericName=Audio Player
+Comment=X Multimedia System
+Comment[az]=X Multimedya Sistemi
+Comment[ca]=Sistema Multimèdia per a X
+Comment[cs]=Multimediální přehrávač
+Comment[es]=Sistema Multimedia para X
+Comment[gl]=Sistema Multimedia para X
+Comment[hr]=X Multimedijski Sustav
+Comment[nl]=X Multimedia Systeem
+Comment[nn]=X Multimedia-system
+Comment[pt_BR]=X Multimedia System
+Comment[ro]=X MultiMedia Sistem
+Comment[th]=ระบบมัลติมีเดียบน X
+Comment[tr]=X Multimedya Sistem
+Comment[zh_TW]=X 多媒體系統
+Exec=xmms %U
+Icon=xmms_48
+Categories=AudioVideo;Audio;Player;GTK;
+MimeType=audio/x-scpls;audio/x-mpegurl;audio/mpegurl;audio/mp3;audio/x-mp3;audio/mpeg;audio/x-mpeg;audio/x-wav;audio/flac;audio/x-flac;audio/ogg;audio/x-vorbis+ogg;application/x-ogg;
+Terminal=false
+Type=Application

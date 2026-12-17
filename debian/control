@@ -1,0 +1,64 @@
+Source: xmms
+Section: sound
+Priority: optional
+Maintainer: Eric Koldeweij <eric.koldeweij@aimvalley.com>
+Build-Depends: debhelper-compat (= 13),
+               autopoint,
+               gettext,
+               pkg-config,
+               libtool,
+               libgtk-3-dev (>= 3.10),
+               libglib2.0-dev,
+               libx11-dev,
+               libsm-dev,
+               libice-dev,
+               zlib1g-dev,
+               libasound2-dev [linux-any],
+               libpulse-dev,
+               libsamplerate0-dev (>= 0.1.9),
+               libavformat-dev,
+               libavcodec-dev,
+               libavutil-dev,
+               libgl-dev
+Standards-Version: 4.6.2
+Homepage: http://www.xmms.org/
+Rules-Requires-Root: no
+
+Package: xmms
+Architecture: any
+Depends: libxmms (= ${binary:Version}), ${shlibs:Depends}, ${misc:Depends}
+Recommends: unzip
+Description: X Multimedia System, a skinnable audio player (GTK+ 3 port)
+ XMMS is a classic Winamp style audio player with skin support, a
+ playlist editor, an equalizer and plugins for input, output, effects
+ and visualization.
+ .
+ This version has been ported to GTK+ 3 and adds PulseAudio output and
+ an FFmpeg input plugin.  Included plugins: FFmpeg (MP3, Ogg Vorbis,
+ FLAC, Opus, AAC, WMA and more, from files and HTTP(S) streams), WAV,
+ CD audio and tone generator input; PulseAudio, ALSA, OSS and disk
+ writer output; echo, stereo and voice removal effects; and several
+ visualization and general plugins.
+
+Package: libxmms
+Section: libs
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: X Multimedia System - shared library
+ libxmms is the helper library shared by the XMMS player, its plugins
+ and external programs.  It provides the remote control API used to
+ drive a running XMMS through its control socket, access to the XMMS
+ configuration file, song title formatting, sample format conversion
+ and a few small GTK+ 3 dialog helpers.
+
+Package: xmms-dev
+Section: libdevel
+Architecture: any
+Depends: libxmms (= ${binary:Version}), libgtk-3-dev, ${misc:Depends}
+Suggests: xmms
+Description: X Multimedia System - development files
+ Headers, the xmms-config script and the autoconf macro needed to
+ build plugins for XMMS and programs that control XMMS through
+ libxmms.

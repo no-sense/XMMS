@@ -1,0 +1,6 @@
+usr/bin/xmms
+usr/lib/*/xmms
+usr/share/locale
+usr/share/man/man1/xmms.1
+usr/share/applications/xmms.desktop
+usr/share/pixmaps

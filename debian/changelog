@@ -1,0 +1,6 @@
+xmms (1.3.0) unstable; urgency=medium
+
+  * GTK+ 3 port of XMMS 1.2.10, with new PulseAudio output and FLAC input
+    plugins, ID3v2.4 support and various fixes.  See ChangeLog.
+
+ -- Eric Koldeweij <eric.koldeweij@aimvalley.com>  Fri, 20 Nov 2026 18:41:32 +0100
